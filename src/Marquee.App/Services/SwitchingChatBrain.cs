@@ -19,8 +19,7 @@ public sealed class SwitchingChatBrain(RulesChatBrain rules, HttpClient http) : 
         {
             using var message = new HttpRequestMessage(
                 HttpMethod.Post,
-                $"https://generativelanguage.googleapis.com/v1beta/models/{GeminiGate.Model}:generateContent");
-            message.Headers.TryAddWithoutValidation("x-goog-api-key", GeminiKey.Value);
+                $"https://generativelanguage.googleapis.com/v1beta/models/{GeminiGate.Model}:generateContent?key={Uri.EscapeDataString(GeminiKey.Value)}");
             message.Content = new StringContent(Prompt(grounded), Encoding.UTF8, "application/json");
             using var response = await http.SendAsync(message, cancellationToken);
             var body = await response.Content.ReadAsStringAsync(cancellationToken);

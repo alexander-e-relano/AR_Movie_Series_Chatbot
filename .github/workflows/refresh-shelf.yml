@@ -47,8 +47,9 @@ jobs:
             git push
           fi
 
-      - name: Inject GEMINI_API_KEY
+      - name: Inject Gemini key
         env:
+          AR_MOVIE_SERIES_CHATBOT_API_KEY: ${{ secrets.AR_MOVIE_SERIES_CHATBOT_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/inject-gemini-key.py
 

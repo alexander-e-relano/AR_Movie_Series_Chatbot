@@ -19,7 +19,8 @@ public class GeminiFallbackTests
     [InlineData(429, "{\"error\":{\"status\":\"RESOURCE_EXHAUSTED\",\"message\":\"Quota exceeded\"}}")]
     [InlineData(200, "{\"error\":{\"message\":\"quota\"}}")]
     [InlineData(503, "unavailable")]
-    [InlineData(403, "{\"error\":{\"status\":\"PERMISSION_DENIED\"}}")]
+    [InlineData(401, "{\"error\":{\"status\":\"UNAUTHENTICATED\",\"message\":\"API key not valid\"}}")]
+    [InlineData(403, "{\"error\":{\"status\":\"PERMISSION_DENIED\",\"message\":\"Requests from this referrer are blocked.\"}}")]
     public void QuotaAndErrorsFallBackToRules(int status, string body)
     {
         Assert.True(GeminiGate.ShouldFallBack("test-key", status, body));
