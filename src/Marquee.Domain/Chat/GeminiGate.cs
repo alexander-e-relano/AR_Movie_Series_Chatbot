@@ -5,7 +5,7 @@ namespace Marquee.Domain.Chat;
 
 public static partial class GeminiGate
 {
-    public const string Model = "gemini-2.5-flash";
+    public const string Model = "gemini-3.5-flash-lite";
 
     public static bool HasKey(string? apiKey) => !string.IsNullOrWhiteSpace(apiKey);
 
