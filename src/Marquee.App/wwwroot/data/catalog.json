@@ -108,7 +108,7 @@
     },
     {
       "id": "12-angry-men-1957-film",
-      "title": "12 Angry Men (1957 film)",
+      "title": "12 Angry Men",
       "kind": "Movie",
       "year": 1957,
       "genres": [
@@ -156,7 +156,7 @@
     },
     {
       "id": "13th-film",
-      "title": "13th (film)",
+      "title": "13th",
       "kind": "Movie",
       "year": 2016,
       "genres": [
@@ -492,7 +492,7 @@
     },
     {
       "id": "a-beautiful-mind-film",
-      "title": "A Beautiful Mind (film)",
+      "title": "A Beautiful Mind",
       "kind": "Movie",
       "year": 2001,
       "genres": [
@@ -853,7 +853,7 @@
     },
     {
       "id": "a-silent-voice-film",
-      "title": "A Silent Voice (film)",
+      "title": "A Silent Voice",
       "kind": "Movie",
       "year": 2016,
       "genres": [
@@ -964,7 +964,7 @@
     },
     {
       "id": "about-time-2013-film",
-      "title": "About Time (2013 film)",
+      "title": "About Time",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -1120,7 +1120,7 @@
     },
     {
       "id": "akira-1988-film",
-      "title": "Akira (1988 film)",
+      "title": "Akira",
       "kind": "Movie",
       "year": 1988,
       "genres": [
@@ -1168,7 +1168,7 @@
     },
     {
       "id": "aladdin-1992-disney-film",
-      "title": "Aladdin (1992 Disney film)",
+      "title": "Aladdin",
       "kind": "Movie",
       "year": 1992,
       "genres": [
@@ -1388,7 +1388,7 @@
     },
     {
       "id": "alice-in-wonderland-1951-film",
-      "title": "Alice in Wonderland (1951 film)",
+      "title": "Alice in Wonderland",
       "kind": "Movie",
       "year": 1951,
       "genres": [
@@ -1442,7 +1442,7 @@
     },
     {
       "id": "alien-film",
-      "title": "Alien (film)",
+      "title": "Alien",
       "kind": "Movie",
       "year": 1979,
       "genres": [
@@ -1505,7 +1505,7 @@
     },
     {
       "id": "aliens-film",
-      "title": "Aliens (film)",
+      "title": "Aliens",
       "kind": "Movie",
       "year": 1986,
       "genres": [
@@ -1666,7 +1666,7 @@
     },
     {
       "id": "all-the-president-s-men-film",
-      "title": "All the President\u0027s Men (film)",
+      "title": "All the President\u0027s Men",
       "kind": "Movie",
       "year": 1976,
       "genres": [
@@ -1768,7 +1768,7 @@
     },
     {
       "id": "amour-2012-film",
-      "title": "Amour (2012 film)",
+      "title": "Amour",
       "kind": "Movie",
       "year": 2012,
       "genres": [
@@ -1807,7 +1807,7 @@
     },
     {
       "id": "amy-2015-film",
-      "title": "Amy (2015 film)",
+      "title": "Amy",
       "kind": "Movie",
       "year": 2015,
       "genres": [
@@ -2255,7 +2255,7 @@
     },
     {
       "id": "apollo-11-2019-film",
-      "title": "Apollo 11 (2019 film)",
+      "title": "Apollo 11",
       "kind": "Movie",
       "year": 2019,
       "genres": [
@@ -2295,7 +2295,7 @@
     },
     {
       "id": "apollo-13-film",
-      "title": "Apollo 13 (film)",
+      "title": "Apollo 13",
       "kind": "Movie",
       "year": 1995,
       "genres": [
@@ -2452,7 +2452,7 @@
     },
     {
       "id": "arrival-film",
-      "title": "Arrival (film)",
+      "title": "Arrival",
       "kind": "Movie",
       "year": 2016,
       "genres": [
@@ -2514,7 +2514,7 @@
     },
     {
       "id": "article-15-film",
-      "title": "Article 15 (film)",
+      "title": "Article 15",
       "kind": "Movie",
       "year": 2019,
       "genres": [
@@ -3139,7 +3139,7 @@
     },
     {
       "id": "barbie-film",
-      "title": "Barbie (film)",
+      "title": "Barbie",
       "kind": "Movie",
       "year": 2023,
       "genres": [
@@ -3299,7 +3299,7 @@
     },
     {
       "id": "batman-1989-film",
-      "title": "Batman (1989 film)",
+      "title": "Batman",
       "kind": "Movie",
       "year": 1989,
       "genres": [
@@ -3487,7 +3487,7 @@
     },
     {
       "id": "beauty-and-the-beast-1991-film",
-      "title": "Beauty and the Beast (1991 film)",
+      "title": "Beauty and the Beast",
       "kind": "Movie",
       "year": 1991,
       "genres": [
@@ -3706,7 +3706,7 @@
     },
     {
       "id": "belle-2021-film",
-      "title": "Belle (2021 film)",
+      "title": "Belle",
       "kind": "Movie",
       "year": 2021,
       "genres": [
@@ -3852,7 +3852,7 @@
     },
     {
       "id": "big-hero-6-film",
-      "title": "Big Hero 6 (film)",
+      "title": "Big Hero 6",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -4032,7 +4032,7 @@
     },
     {
       "id": "black-panther-film",
-      "title": "Black Panther (film)",
+      "title": "Black Panther",
       "kind": "Movie",
       "year": 2018,
       "genres": [
@@ -4092,7 +4092,7 @@
     },
     {
       "id": "blackfish-film",
-      "title": "Blackfish (film)",
+      "title": "Blackfish",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -4296,7 +4296,7 @@
     },
     {
       "id": "blonde-2022-film",
-      "title": "Blonde (2022 film)",
+      "title": "Blonde",
       "kind": "Movie",
       "year": 2022,
       "genres": [
@@ -4767,7 +4767,7 @@
     },
     {
       "id": "bonnie-and-clyde-film",
-      "title": "Bonnie and Clyde (film)",
+      "title": "Bonnie and Clyde",
       "kind": "Movie",
       "year": 1967,
       "genres": [
@@ -4985,7 +4985,7 @@
     },
     {
       "id": "brave-2012-film",
-      "title": "Brave (2012 film)",
+      "title": "Brave",
       "kind": "Movie",
       "year": 2012,
       "genres": [
@@ -5334,7 +5334,7 @@
     },
     {
       "id": "brown-sugar-2002-film",
-      "title": "Brown Sugar (2002 film)",
+      "title": "Brown Sugar",
       "kind": "Movie",
       "year": 2002,
       "genres": [
@@ -5386,7 +5386,7 @@
     },
     {
       "id": "buddy-2026-film",
-      "title": "Buddy (2026 film)",
+      "title": "Buddy",
       "kind": "Movie",
       "year": 2026,
       "genres": [
@@ -5427,7 +5427,7 @@
     },
     {
       "id": "buena-vista-social-club-film",
-      "title": "Buena Vista Social Club (film)",
+      "title": "Buena Vista Social Club",
       "kind": "Movie",
       "year": 1999,
       "genres": [
@@ -5573,7 +5573,7 @@
     },
     {
       "id": "call-me-by-your-name-film",
-      "title": "Call Me by Your Name (film)",
+      "title": "Call Me by Your Name",
       "kind": "Movie",
       "year": 2017,
       "genres": [
@@ -5835,7 +5835,7 @@
     },
     {
       "id": "carrie-1976-film",
-      "title": "Carrie (1976 film)",
+      "title": "Carrie",
       "kind": "Movie",
       "year": 1976,
       "genres": [
@@ -6232,7 +6232,7 @@
     },
     {
       "id": "challengers-film",
-      "title": "Challengers (film)",
+      "title": "Challengers",
       "kind": "Movie",
       "year": 2024,
       "genres": [
@@ -6392,7 +6392,7 @@
     },
     {
       "id": "chinatown-1974-film",
-      "title": "Chinatown (1974 film)",
+      "title": "Chinatown",
       "kind": "Movie",
       "year": 1974,
       "genres": [
@@ -6507,7 +6507,7 @@
     },
     {
       "id": "cinderella-1950-film",
-      "title": "Cinderella (1950 film)",
+      "title": "Cinderella",
       "kind": "Movie",
       "year": 1950,
       "genres": [
@@ -6714,7 +6714,7 @@
     },
     {
       "id": "city-of-god-2002-film",
-      "title": "City of God (2002 film)",
+      "title": "City of God",
       "kind": "Movie",
       "year": 2002,
       "genres": [
@@ -6762,7 +6762,7 @@
     },
     {
       "id": "clueless-film",
-      "title": "Clueless (film)",
+      "title": "Clueless",
       "kind": "Movie",
       "year": 1995,
       "genres": [
@@ -6823,7 +6823,7 @@
     },
     {
       "id": "coco-2017-film",
-      "title": "Coco (2017 film)",
+      "title": "Coco",
       "kind": "Movie",
       "year": 2017,
       "genres": [
@@ -7050,7 +7050,7 @@
     },
     {
       "id": "conclave-film",
-      "title": "Conclave (film)",
+      "title": "Conclave",
       "kind": "Movie",
       "year": 2024,
       "genres": [
@@ -7098,7 +7098,7 @@
     },
     {
       "id": "contact-1997-american-film",
-      "title": "Contact (1997 American film)",
+      "title": "Contact",
       "kind": "Movie",
       "year": 1997,
       "genres": [
@@ -7158,7 +7158,7 @@
     },
     {
       "id": "coraline-film",
-      "title": "Coraline (film)",
+      "title": "Coraline",
       "kind": "Movie",
       "year": 2009,
       "genres": [
@@ -7363,7 +7363,7 @@
     },
     {
       "id": "crazy-rich-asians-film",
-      "title": "Crazy Rich Asians (film)",
+      "title": "Crazy Rich Asians",
       "kind": "Movie",
       "year": 2018,
       "genres": [
@@ -7426,7 +7426,7 @@
     },
     {
       "id": "creed-film",
-      "title": "Creed (film)",
+      "title": "Creed",
       "kind": "Movie",
       "year": 2015,
       "genres": [
@@ -7748,7 +7748,7 @@
     },
     {
       "id": "deadpool-film",
-      "title": "Deadpool (film)",
+      "title": "Deadpool",
       "kind": "Movie",
       "year": 2016,
       "genres": [
@@ -8083,7 +8083,7 @@
     },
     {
       "id": "devdas-2002-hindi-film",
-      "title": "Devdas (2002 Hindi film)",
+      "title": "Devdas",
       "kind": "Movie",
       "year": 2002,
       "genres": [
@@ -8332,7 +8332,7 @@
     },
     {
       "id": "dig-2026-tv-series",
-      "title": "Dig (2026 TV series)",
+      "title": "Dig",
       "kind": "Series",
       "year": 2026,
       "genres": [
@@ -8684,7 +8684,7 @@
     },
     {
       "id": "drishyam-2015-film",
-      "title": "Drishyam (2015 film)",
+      "title": "Drishyam",
       "kind": "Movie",
       "year": 2015,
       "genres": [
@@ -8772,7 +8772,7 @@
     },
     {
       "id": "dumbo-1941-film",
-      "title": "Dumbo (1941 film)",
+      "title": "Dumbo",
       "kind": "Movie",
       "year": 1941,
       "genres": [
@@ -8826,7 +8826,7 @@
     },
     {
       "id": "dune-2021-film",
-      "title": "Dune (2021 film)",
+      "title": "Dune",
       "kind": "Movie",
       "year": 2021,
       "genres": [
@@ -8992,7 +8992,7 @@
     },
     {
       "id": "dunkirk-2017-film",
-      "title": "Dunkirk (2017 film)",
+      "title": "Dunkirk",
       "kind": "Movie",
       "year": 2017,
       "genres": [
@@ -9144,7 +9144,7 @@
     },
     {
       "id": "elemental-2023-film",
-      "title": "Elemental (2023 film)",
+      "title": "Elemental",
       "kind": "Movie",
       "year": 2023,
       "genres": [
@@ -9317,7 +9317,7 @@
     },
     {
       "id": "encanto-film",
-      "title": "Encanto (film)",
+      "title": "Encanto",
       "kind": "Movie",
       "year": 2021,
       "genres": [
@@ -9577,7 +9577,7 @@
     },
     {
       "id": "ex-machina-film",
-      "title": "Ex Machina (film)",
+      "title": "Ex Machina",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -9744,7 +9744,7 @@
     },
     {
       "id": "fallen-angels-1995-film",
-      "title": "Fallen Angels (1995 film)",
+      "title": "Fallen Angels",
       "kind": "Movie",
       "year": 1995,
       "genres": [
@@ -9852,7 +9852,7 @@
     },
     {
       "id": "fantasia-1940-film",
-      "title": "Fantasia (1940 film)",
+      "title": "Fantasia",
       "kind": "Movie",
       "year": 1940,
       "genres": [
@@ -9908,7 +9908,7 @@
     },
     {
       "id": "fantastic-mr-fox-film",
-      "title": "Fantastic Mr. Fox (film)",
+      "title": "Fantastic Mr. Fox",
       "kind": "Movie",
       "year": 2009,
       "genres": [
@@ -10003,7 +10003,7 @@
     },
     {
       "id": "fargo-1996-film",
-      "title": "Fargo (1996 film)",
+      "title": "Fargo",
       "kind": "Movie",
       "year": 1996,
       "genres": [
@@ -10214,7 +10214,7 @@
     },
     {
       "id": "fight-club-film",
-      "title": "Fight Club (film)",
+      "title": "Fight Club",
       "kind": "Movie",
       "year": 1999,
       "genres": [
@@ -10442,7 +10442,7 @@
     },
     {
       "id": "first-man-film",
-      "title": "First Man (film)",
+      "title": "First Man",
       "kind": "Movie",
       "year": 2018,
       "genres": [
@@ -10553,7 +10553,7 @@
     },
     {
       "id": "flee-film",
-      "title": "Flee (film)",
+      "title": "Flee",
       "kind": "Movie",
       "year": 2021,
       "genres": [
@@ -11014,7 +11014,7 @@
     },
     {
       "id": "friday-1995-film",
-      "title": "Friday (1995 film)",
+      "title": "Friday",
       "kind": "Movie",
       "year": 1995,
       "genres": [
@@ -11410,7 +11410,7 @@
     },
     {
       "id": "frozen-2013-film",
-      "title": "Frozen (2013 film)",
+      "title": "Frozen",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -11707,7 +11707,7 @@
     },
     {
       "id": "gandhi-film",
-      "title": "Gandhi (film)",
+      "title": "Gandhi",
       "kind": "Movie",
       "year": 1982,
       "genres": [
@@ -11797,7 +11797,7 @@
     },
     {
       "id": "ghost-in-the-shell-1995-film",
-      "title": "Ghost in the Shell (1995 film)",
+      "title": "Ghost in the Shell",
       "kind": "Movie",
       "year": 1995,
       "genres": [
@@ -11853,7 +11853,7 @@
     },
     {
       "id": "ghostbusters-1984-film",
-      "title": "Ghostbusters (1984 film)",
+      "title": "Ghostbusters",
       "kind": "Movie",
       "year": 1984,
       "genres": [
@@ -11916,7 +11916,7 @@
     },
     {
       "id": "gift-south-korean-tv-series",
-      "title": "Gift (South Korean TV series)",
+      "title": "Gift",
       "kind": "Series",
       "year": 2026,
       "genres": [
@@ -12010,7 +12010,7 @@
     },
     {
       "id": "gladiator-2000-film",
-      "title": "Gladiator (2000 film)",
+      "title": "Gladiator",
       "kind": "Movie",
       "year": 2000,
       "genres": [
@@ -12244,7 +12244,7 @@
     },
     {
       "id": "gone-girl-film",
-      "title": "Gone Girl (film)",
+      "title": "Gone Girl",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -12552,7 +12552,7 @@
     },
     {
       "id": "gravity-2013-film",
-      "title": "Gravity (2013 film)",
+      "title": "Gravity",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -12844,7 +12844,7 @@
     },
     {
       "id": "groundhog-day-film",
-      "title": "Groundhog Day (film)",
+      "title": "Groundhog Day",
       "kind": "Movie",
       "year": 1993,
       "genres": [
@@ -12967,7 +12967,7 @@
     },
     {
       "id": "guardians-of-the-galaxy-film",
-      "title": "Guardians of the Galaxy (film)",
+      "title": "Guardians of the Galaxy",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -13247,7 +13247,7 @@
     },
     {
       "id": "halloween-1978-film",
-      "title": "Halloween (1978 film)",
+      "title": "Halloween",
       "kind": "Movie",
       "year": 1978,
       "genres": [
@@ -13361,7 +13361,7 @@
     },
     {
       "id": "happy-together-1997-film",
-      "title": "Happy Together (1997 film)",
+      "title": "Happy Together",
       "kind": "Movie",
       "year": 1997,
       "genres": [
@@ -13583,7 +13583,7 @@
     },
     {
       "id": "harry-potter-and-the-chamber-of-secrets-film",
-      "title": "Harry Potter and the Chamber of Secrets (film)",
+      "title": "Harry Potter and the Chamber of Secrets",
       "kind": "Movie",
       "year": 2002,
       "genres": [
@@ -13763,7 +13763,7 @@
     },
     {
       "id": "harry-potter-and-the-goblet-of-fire-film",
-      "title": "Harry Potter and the Goblet of Fire (film)",
+      "title": "Harry Potter and the Goblet of Fire",
       "kind": "Movie",
       "year": 2005,
       "genres": [
@@ -13823,7 +13823,7 @@
     },
     {
       "id": "harry-potter-and-the-half-blood-prince-film",
-      "title": "Harry Potter and the Half-Blood Prince (film)",
+      "title": "Harry Potter and the Half-Blood Prince",
       "kind": "Movie",
       "year": 2009,
       "genres": [
@@ -13881,7 +13881,7 @@
     },
     {
       "id": "harry-potter-and-the-order-of-the-phoenix-film",
-      "title": "Harry Potter and the Order of the Phoenix (film)",
+      "title": "Harry Potter and the Order of the Phoenix",
       "kind": "Movie",
       "year": 2007,
       "genres": [
@@ -13940,7 +13940,7 @@
     },
     {
       "id": "harry-potter-and-the-philosopher-s-stone-film",
-      "title": "Harry Potter and the Philosopher\u0027s Stone (film)",
+      "title": "Harry Potter and the Philosopher\u0027s Stone",
       "kind": "Movie",
       "year": 2001,
       "genres": [
@@ -14001,7 +14001,7 @@
     },
     {
       "id": "harry-potter-and-the-prisoner-of-azkaban-film",
-      "title": "Harry Potter and the Prisoner of Azkaban (film)",
+      "title": "Harry Potter and the Prisoner of Azkaban",
       "kind": "Movie",
       "year": 2004,
       "genres": [
@@ -14125,7 +14125,7 @@
     },
     {
       "id": "heat-1995-film",
-      "title": "Heat (1995 film)",
+      "title": "Heat",
       "kind": "Movie",
       "year": 1995,
       "genres": [
@@ -14239,7 +14239,7 @@
     },
     {
       "id": "her-2013-film",
-      "title": "Her (2013 film)",
+      "title": "Her",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -14299,7 +14299,7 @@
     },
     {
       "id": "hercules-1997-film",
-      "title": "Hercules (1997 film)",
+      "title": "Hercules",
       "kind": "Movie",
       "year": 1997,
       "genres": [
@@ -14355,7 +14355,7 @@
     },
     {
       "id": "hero-2002-film",
-      "title": "Hero (2002 film)",
+      "title": "Hero",
       "kind": "Movie",
       "year": 2002,
       "genres": [
@@ -14992,7 +14992,7 @@
     },
     {
       "id": "howl-s-moving-castle-film",
-      "title": "Howl\u0027s Moving Castle (film)",
+      "title": "Howl\u0027s Moving Castle",
       "kind": "Movie",
       "year": 2004,
       "genres": [
@@ -15145,7 +15145,7 @@
     },
     {
       "id": "icarus-2017-film",
-      "title": "Icarus (2017 film)",
+      "title": "Icarus",
       "kind": "Movie",
       "year": 2017,
       "genres": [
@@ -15185,7 +15185,7 @@
     },
     {
       "id": "if-beale-street-could-talk-film",
-      "title": "If Beale Street Could Talk (film)",
+      "title": "If Beale Street Could Talk",
       "kind": "Movie",
       "year": 2018,
       "genres": [
@@ -15453,7 +15453,7 @@
     },
     {
       "id": "ink-2026-film",
-      "title": "Ink (2026 film)",
+      "title": "Ink",
       "kind": "Movie",
       "year": 2026,
       "genres": [
@@ -15546,7 +15546,7 @@
     },
     {
       "id": "inside-out-2015-film",
-      "title": "Inside Out (2015 film)",
+      "title": "Inside Out",
       "kind": "Movie",
       "year": 2015,
       "genres": [
@@ -15654,7 +15654,7 @@
     },
     {
       "id": "interstellar-film",
-      "title": "Interstellar (film)",
+      "title": "Interstellar",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -15773,7 +15773,7 @@
     },
     {
       "id": "ip-man-film",
-      "title": "Ip Man (film)",
+      "title": "Ip Man",
       "kind": "Movie",
       "year": 2008,
       "genres": [
@@ -15835,7 +15835,7 @@
     },
     {
       "id": "iron-man-2008-film",
-      "title": "Iron Man (2008 film)",
+      "title": "Iron Man",
       "kind": "Movie",
       "year": 2008,
       "genres": [
@@ -15896,7 +15896,7 @@
     },
     {
       "id": "isle-of-dogs-film",
-      "title": "Isle of Dogs (film)",
+      "title": "Isle of Dogs",
       "kind": "Movie",
       "year": 2018,
       "genres": [
@@ -16185,7 +16185,7 @@
     },
     {
       "id": "jai-bhim-film",
-      "title": "Jai Bhim (film)",
+      "title": "Jai Bhim",
       "kind": "Movie",
       "year": 2021,
       "genres": [
@@ -16305,7 +16305,7 @@
     },
     {
       "id": "jaws-film",
-      "title": "Jaws (film)",
+      "title": "Jaws",
       "kind": "Movie",
       "year": 1975,
       "genres": [
@@ -16458,7 +16458,7 @@
     },
     {
       "id": "john-wick-film",
-      "title": "John Wick (film)",
+      "title": "John Wick",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -16569,7 +16569,7 @@
     },
     {
       "id": "joker-2019-film",
-      "title": "Joker (2019 film)",
+      "title": "Joker",
       "kind": "Movie",
       "year": 2019,
       "genres": [
@@ -16623,7 +16623,7 @@
     },
     {
       "id": "joy-ride-2023-film",
-      "title": "Joy Ride (2023 film)",
+      "title": "Joy Ride",
       "kind": "Movie",
       "year": 2023,
       "genres": [
@@ -16718,7 +16718,7 @@
     },
     {
       "id": "juno-film",
-      "title": "Juno (film)",
+      "title": "Juno",
       "kind": "Movie",
       "year": 2007,
       "genres": [
@@ -16772,7 +16772,7 @@
     },
     {
       "id": "jurassic-park-film",
-      "title": "Jurassic Park (film)",
+      "title": "Jurassic Park",
       "kind": "Movie",
       "year": 1993,
       "genres": [
@@ -17477,7 +17477,7 @@
     },
     {
       "id": "king-richard-film",
-      "title": "King Richard (film)",
+      "title": "King Richard",
       "kind": "Movie",
       "year": 2021,
       "genres": [
@@ -17586,7 +17586,7 @@
     },
     {
       "id": "klaus-film",
-      "title": "Klaus (film)",
+      "title": "Klaus",
       "kind": "Movie",
       "year": 2019,
       "genres": [
@@ -18016,7 +18016,7 @@
     },
     {
       "id": "labyrinth-1986-film",
-      "title": "Labyrinth (1986 film)",
+      "title": "Labyrinth",
       "kind": "Movie",
       "year": 1986,
       "genres": [
@@ -18138,7 +18138,7 @@
     },
     {
       "id": "lady-bird-film",
-      "title": "Lady Bird (film)",
+      "title": "Lady Bird",
       "kind": "Movie",
       "year": 2017,
       "genres": [
@@ -18301,7 +18301,7 @@
     },
     {
       "id": "lawrence-of-arabia-film",
-      "title": "Lawrence of Arabia (film)",
+      "title": "Lawrence of Arabia",
       "kind": "Movie",
       "year": 1962,
       "genres": [
@@ -18638,7 +18638,7 @@
     },
     {
       "id": "little-women-2019-film",
-      "title": "Little Women (2019 film)",
+      "title": "Little Women",
       "kind": "Movie",
       "year": 2019,
       "genres": [
@@ -18695,7 +18695,7 @@
     },
     {
       "id": "logan-film",
-      "title": "Logan (film)",
+      "title": "Logan",
       "kind": "Movie",
       "year": 2017,
       "genres": [
@@ -18821,7 +18821,7 @@
     },
     {
       "id": "long-day-s-journey-into-night-2018-film",
-      "title": "Long Day\u0027s Journey into Night (2018 film)",
+      "title": "Long Day\u0027s Journey into Night",
       "kind": "Movie",
       "year": 2018,
       "genres": [
@@ -18927,7 +18927,7 @@
     },
     {
       "id": "lost-in-translation-film",
-      "title": "Lost in Translation (film)",
+      "title": "Lost in Translation",
       "kind": "Movie",
       "year": 2003,
       "genres": [
@@ -19147,7 +19147,7 @@
     },
     {
       "id": "luca-2021-film",
-      "title": "Luca (2021 film)",
+      "title": "Luca",
       "kind": "Movie",
       "year": 2021,
       "genres": [
@@ -19421,7 +19421,7 @@
     },
     {
       "id": "malcolm-x-1992-film",
-      "title": "Malcolm X (1992 film)",
+      "title": "Malcolm X",
       "kind": "Movie",
       "year": 1992,
       "genres": [
@@ -19787,7 +19787,7 @@
     },
     {
       "id": "memento-film",
-      "title": "Memento (film)",
+      "title": "Memento",
       "kind": "Movie",
       "year": 2000,
       "genres": [
@@ -20041,7 +20041,7 @@
     },
     {
       "id": "minari-film",
-      "title": "Minari (film)",
+      "title": "Minari",
       "kind": "Movie",
       "year": 2020,
       "genres": [
@@ -20134,7 +20134,7 @@
     },
     {
       "id": "mission-impossible-film",
-      "title": "Mission: Impossible (film)",
+      "title": "Mission: Impossible",
       "kind": "Movie",
       "year": 1996,
       "genres": [
@@ -20242,7 +20242,7 @@
     },
     {
       "id": "moana-2016-film",
-      "title": "Moana (2016 film)",
+      "title": "Moana",
       "kind": "Movie",
       "year": 2016,
       "genres": [
@@ -20466,7 +20466,7 @@
     },
     {
       "id": "moneyball-film",
-      "title": "Moneyball (film)",
+      "title": "Moneyball",
       "kind": "Movie",
       "year": 2011,
       "genres": [
@@ -20723,7 +20723,7 @@
     },
     {
       "id": "moonlight-2016-film",
-      "title": "Moonlight (2016 film)",
+      "title": "Moonlight",
       "kind": "Movie",
       "year": 2016,
       "genres": [
@@ -20884,7 +20884,7 @@
     },
     {
       "id": "mulan-1998-film",
-      "title": "Mulan (1998 film)",
+      "title": "Mulan",
       "kind": "Movie",
       "year": 1998,
       "genres": [
@@ -21370,7 +21370,7 @@
     },
     {
       "id": "national-treasure-film",
-      "title": "National Treasure (film)",
+      "title": "National Treasure",
       "kind": "Movie",
       "year": 2004,
       "genres": [
@@ -21432,7 +21432,7 @@
     },
     {
       "id": "nausicaa-of-the-valley-of-the-wind-film",
-      "title": "Nausica\u00E4 of the Valley of the Wind (film)",
+      "title": "Nausica\u00E4 of the Valley of the Wind",
       "kind": "Movie",
       "year": 1984,
       "genres": [
@@ -21656,7 +21656,7 @@
     },
     {
       "id": "nightcrawler-film",
-      "title": "Nightcrawler (film)",
+      "title": "Nightcrawler",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -21768,7 +21768,7 @@
     },
     {
       "id": "nope-film",
-      "title": "Nope (film)",
+      "title": "Nope",
       "kind": "Movie",
       "year": 2022,
       "genres": [
@@ -21872,7 +21872,7 @@
     },
     {
       "id": "notting-hill-film",
-      "title": "Notting Hill (film)",
+      "title": "Notting Hill",
       "kind": "Movie",
       "year": 1999,
       "genres": [
@@ -22062,7 +22062,7 @@
     },
     {
       "id": "oldboy-2003-film",
-      "title": "Oldboy (2003 film)",
+      "title": "Oldboy",
       "kind": "Movie",
       "year": 2003,
       "genres": [
@@ -22448,7 +22448,7 @@
     },
     {
       "id": "oppenheimer-film",
-      "title": "Oppenheimer (film)",
+      "title": "Oppenheimer",
       "kind": "Movie",
       "year": 2023,
       "genres": [
@@ -22921,7 +22921,7 @@
     },
     {
       "id": "paddington-film",
-      "title": "Paddington (film)",
+      "title": "Paddington",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -23081,7 +23081,7 @@
     },
     {
       "id": "paprika-2006-film",
-      "title": "Paprika (2006 film)",
+      "title": "Paprika",
       "kind": "Movie",
       "year": 2006,
       "genres": [
@@ -23238,7 +23238,7 @@
     },
     {
       "id": "parasite-2019-film",
-      "title": "Parasite (2019 film)",
+      "title": "Parasite",
       "kind": "Movie",
       "year": 2019,
       "genres": [
@@ -23298,7 +23298,7 @@
     },
     {
       "id": "paris-is-burning-film",
-      "title": "Paris Is Burning (film)",
+      "title": "Paris Is Burning",
       "kind": "Movie",
       "year": 1990,
       "genres": [
@@ -23404,7 +23404,7 @@
     },
     {
       "id": "past-lives-film",
-      "title": "Past Lives (film)",
+      "title": "Past Lives",
       "kind": "Movie",
       "year": 2023,
       "genres": [
@@ -23560,7 +23560,7 @@
     },
     {
       "id": "persepolis-film",
-      "title": "Persepolis (film)",
+      "title": "Persepolis",
       "kind": "Movie",
       "year": 2007,
       "genres": [
@@ -23664,7 +23664,7 @@
     },
     {
       "id": "peter-pan-1953-film",
-      "title": "Peter Pan (1953 film)",
+      "title": "Peter Pan",
       "kind": "Movie",
       "year": 1953,
       "genres": [
@@ -23722,7 +23722,7 @@
     },
     {
       "id": "philadelphia-film",
-      "title": "Philadelphia (film)",
+      "title": "Philadelphia",
       "kind": "Movie",
       "year": 1993,
       "genres": [
@@ -23862,7 +23862,7 @@
     },
     {
       "id": "pink-2016-film",
-      "title": "Pink (2016 film)",
+      "title": "Pink",
       "kind": "Movie",
       "year": 2016,
       "genres": [
@@ -23907,7 +23907,7 @@
     },
     {
       "id": "pinocchio-1940-film",
-      "title": "Pinocchio (1940 film)",
+      "title": "Pinocchio",
       "kind": "Movie",
       "year": 1940,
       "genres": [
@@ -24021,7 +24021,7 @@
     },
     {
       "id": "pk-film",
-      "title": "PK (film)",
+      "title": "PK",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -24175,7 +24175,7 @@
     },
     {
       "id": "pocahontas-1995-film",
-      "title": "Pocahontas (1995 film)",
+      "title": "Pocahontas",
       "kind": "Movie",
       "year": 1995,
       "genres": [
@@ -24287,7 +24287,7 @@
     },
     {
       "id": "police-story-1985-film",
-      "title": "Police Story (1985 film)",
+      "title": "Police Story",
       "kind": "Movie",
       "year": 1985,
       "genres": [
@@ -24388,7 +24388,7 @@
     },
     {
       "id": "poor-things-film",
-      "title": "Poor Things (film)",
+      "title": "Poor Things",
       "kind": "Movie",
       "year": 2023,
       "genres": [
@@ -24772,7 +24772,7 @@
     },
     {
       "id": "pride-prejudice-2005-film",
-      "title": "Pride \u0026 Prejudice (2005 film)",
+      "title": "Pride \u0026 Prejudice",
       "kind": "Movie",
       "year": 2005,
       "genres": [
@@ -24948,7 +24948,7 @@
     },
     {
       "id": "prisoners-2013-film",
-      "title": "Prisoners (2013 film)",
+      "title": "Prisoners",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -25057,7 +25057,7 @@
     },
     {
       "id": "psycho-1960-film",
-      "title": "Psycho (1960 film)",
+      "title": "Psycho",
       "kind": "Movie",
       "year": 1960,
       "genres": [
@@ -25214,59 +25214,8 @@
       "notability": 56009
     },
     {
-      "id": "queen-slim",
-      "title": "Queen \u0026 Slim",
-      "kind": "Movie",
-      "year": 2019,
-      "genres": [
-        "Drama"
-      ],
-      "runtimeMinutes": 132,
-      "contentRating": "R",
-      "synopsis": "Queen \u0026 Slim is a 2019 American romantic road crime drama film directed by Melina Matsoukas (in her feature directorial debut) and with a screenplay by Lena Waithe from a story by James Frey and Waithe. The film tells the story of a young couple (Daniel Kaluuya and Jodie Turner-Smith) who go on the run after killing a police officer, in self-defense, in the heat of an argument during a traffic stop that had quickly escalated.",
-      "people": [
-        "Melina Matsoukas",
-        "Daniel Kaluuya",
-        "Bokeem Woodbine",
-        "Chlo\u00EB Sevigny",
-        "Jodie Turner-Smith",
-        "Lena Waithe"
-      ],
-      "trivia": [
-        {
-          "text": "Queen \u0026 Slim had its world premiere at the AFI Fest on November 14, 2019, and was theatrically released in the United States on November 27, 2019, by Universal Pictures.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_%26_Slim",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        },
-        {
-          "text": "Directed by Melina Matsoukas.",
-          "sourceUrl": "https://www.wikidata.org/wiki/Q60683357#P57",
-          "sourceName": "Wikidata",
-          "spoiler": false
-        },
-        {
-          "text": "Written by Lena Waithe.",
-          "sourceUrl": "https://www.wikidata.org/wiki/Q60683357#P58",
-          "sourceName": "Wikidata",
-          "spoiler": false
-        },
-        {
-          "text": "The listed running time is 132 minutes.",
-          "sourceUrl": "https://www.wikidata.org/wiki/Q60683357#P2047",
-          "sourceName": "Wikidata",
-          "spoiler": false
-        }
-      ],
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen_%26_Slim",
-      "wikidataUrl": "https://www.wikidata.org/wiki/Q60683357",
-      "synopsisFromWikipedia": true,
-      "aliases": [],
-      "notability": 31245
-    },
-    {
       "id": "queen-2014-film",
-      "title": "Queen (2014 film)",
+      "title": "Queen",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -25317,6 +25266,57 @@
         "Queen (2013 film)"
       ],
       "notability": 76593
+    },
+    {
+      "id": "queen-slim",
+      "title": "Queen \u0026 Slim",
+      "kind": "Movie",
+      "year": 2019,
+      "genres": [
+        "Drama"
+      ],
+      "runtimeMinutes": 132,
+      "contentRating": "R",
+      "synopsis": "Queen \u0026 Slim is a 2019 American romantic road crime drama film directed by Melina Matsoukas (in her feature directorial debut) and with a screenplay by Lena Waithe from a story by James Frey and Waithe. The film tells the story of a young couple (Daniel Kaluuya and Jodie Turner-Smith) who go on the run after killing a police officer, in self-defense, in the heat of an argument during a traffic stop that had quickly escalated.",
+      "people": [
+        "Melina Matsoukas",
+        "Daniel Kaluuya",
+        "Bokeem Woodbine",
+        "Chlo\u00EB Sevigny",
+        "Jodie Turner-Smith",
+        "Lena Waithe"
+      ],
+      "trivia": [
+        {
+          "text": "Queen \u0026 Slim had its world premiere at the AFI Fest on November 14, 2019, and was theatrically released in the United States on November 27, 2019, by Universal Pictures.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Queen_%26_Slim",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Melina Matsoukas.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q60683357#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Lena Waithe.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q60683357#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 132 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q60683357#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen_%26_Slim",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q60683357",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 31245
     },
     {
       "id": "queen-charlotte-a-bridgerton-story",
@@ -25717,7 +25717,7 @@
     },
     {
       "id": "ratatouille-film",
-      "title": "Ratatouille (film)",
+      "title": "Ratatouille",
       "kind": "Movie",
       "year": 2007,
       "genres": [
@@ -26234,7 +26234,7 @@
     },
     {
       "id": "roma-2018-film",
-      "title": "Roma (2018 film)",
+      "title": "Roma",
       "kind": "Movie",
       "year": 2018,
       "genres": [
@@ -26285,7 +26285,7 @@
     },
     {
       "id": "rose-2026-film",
-      "title": "Rose (2026 film)",
+      "title": "Rose",
       "kind": "Movie",
       "year": 2026,
       "genres": [
@@ -26331,7 +26331,7 @@
     },
     {
       "id": "rrr-film",
-      "title": "RRR (film)",
+      "title": "RRR",
       "kind": "Movie",
       "year": 2022,
       "genres": [
@@ -26431,7 +26431,7 @@
     },
     {
       "id": "rush-2013-film",
-      "title": "Rush (2013 film)",
+      "title": "Rush",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -26966,7 +26966,7 @@
     },
     {
       "id": "selma-film",
-      "title": "Selma (film)",
+      "title": "Selma",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -27853,7 +27853,7 @@
     },
     {
       "id": "sicario-2015-film",
-      "title": "Sicario (2015 film)",
+      "title": "Sicario",
       "kind": "Movie",
       "year": 2015,
       "genres": [
@@ -28262,7 +28262,7 @@
     },
     {
       "id": "sleeping-beauty-1959-film",
-      "title": "Sleeping Beauty (1959 film)",
+      "title": "Sleeping Beauty",
       "kind": "Movie",
       "year": 1959,
       "genres": [
@@ -28422,7 +28422,7 @@
     },
     {
       "id": "snow-white-and-the-seven-dwarfs-1937-film",
-      "title": "Snow White and the Seven Dwarfs (1937 film)",
+      "title": "Snow White and the Seven Dwarfs",
       "kind": "Movie",
       "year": 1937,
       "genres": [
@@ -28708,7 +28708,7 @@
     },
     {
       "id": "speed-1994-film",
-      "title": "Speed (1994 film)",
+      "title": "Speed",
       "kind": "Movie",
       "year": 1994,
       "genres": [
@@ -28769,7 +28769,7 @@
     },
     {
       "id": "spider-man-2002-film",
-      "title": "Spider-Man (2002 film)",
+      "title": "Spider-Man",
       "kind": "Movie",
       "year": 2002,
       "genres": [
@@ -29122,7 +29122,7 @@
     },
     {
       "id": "spotlight-film",
-      "title": "Spotlight (film)",
+      "title": "Spotlight",
       "kind": "Movie",
       "year": 2015,
       "genres": [
@@ -29288,7 +29288,7 @@
     },
     {
       "id": "stand-by-me-film",
-      "title": "Stand by Me (film)",
+      "title": "Stand by Me",
       "kind": "Movie",
       "year": 1986,
       "genres": [
@@ -30123,7 +30123,7 @@
     },
     {
       "id": "sunset-boulevard-film",
-      "title": "Sunset Boulevard (film)",
+      "title": "Sunset Boulevard",
       "kind": "Movie",
       "year": 1950,
       "genres": [
@@ -30217,7 +30217,7 @@
     },
     {
       "id": "superman-1978-film",
-      "title": "Superman (1978 film)",
+      "title": "Superman",
       "kind": "Movie",
       "year": 1978,
       "genres": [
@@ -30320,7 +30320,7 @@
     },
     {
       "id": "suzume-film",
-      "title": "Suzume (film)",
+      "title": "Suzume",
       "kind": "Movie",
       "year": 2022,
       "genres": [
@@ -30644,7 +30644,7 @@
     },
     {
       "id": "tangled-2010-film",
-      "title": "Tangled (2010 film)",
+      "title": "Tangled",
       "kind": "Movie",
       "year": 2010,
       "genres": [
@@ -30764,7 +30764,7 @@
     },
     {
       "id": "tarzan-1999-film",
-      "title": "Tarzan (1999 film)",
+      "title": "Tarzan",
       "kind": "Movie",
       "year": 1999,
       "genres": [
@@ -30938,7 +30938,7 @@
     },
     {
       "id": "tenet-film",
-      "title": "Tenet (film)",
+      "title": "Tenet",
       "kind": "Movie",
       "year": 2020,
       "genres": [
@@ -31341,7 +31341,7 @@
     },
     {
       "id": "the-avengers-2012-film",
-      "title": "The Avengers (2012 film)",
+      "title": "The Avengers",
       "kind": "Movie",
       "year": 2012,
       "genres": [
@@ -31401,7 +31401,7 @@
     },
     {
       "id": "the-batman-film",
-      "title": "The Batman (film)",
+      "title": "The Batman",
       "kind": "Movie",
       "year": 2022,
       "genres": [
@@ -31627,7 +31627,7 @@
     },
     {
       "id": "the-big-short-film",
-      "title": "The Big Short (film)",
+      "title": "The Big Short",
       "kind": "Movie",
       "year": 2015,
       "genres": [
@@ -31682,7 +31682,7 @@
     },
     {
       "id": "the-blind-side-film",
-      "title": "The Blind Side (film)",
+      "title": "The Blind Side",
       "kind": "Movie",
       "year": 2009,
       "genres": [
@@ -31773,7 +31773,7 @@
     },
     {
       "id": "the-bodyguard-1992-film",
-      "title": "The Bodyguard (1992 film)",
+      "title": "The Bodyguard",
       "kind": "Movie",
       "year": 1992,
       "genres": [
@@ -32072,7 +32072,7 @@
     },
     {
       "id": "the-color-purple-1985-film",
-      "title": "The Color Purple (1985 film)",
+      "title": "The Color Purple",
       "kind": "Movie",
       "year": 1985,
       "genres": [
@@ -32131,7 +32131,7 @@
     },
     {
       "id": "the-color-purple-2023-film",
-      "title": "The Color Purple (2023 film)",
+      "title": "The Color Purple",
       "kind": "Movie",
       "year": 2023,
       "genres": [
@@ -32360,7 +32360,7 @@
     },
     {
       "id": "the-debut-2026-film",
-      "title": "The Debut (2026 film)",
+      "title": "The Debut",
       "kind": "Movie",
       "year": 2026,
       "genres": [
@@ -32455,7 +32455,7 @@
     },
     {
       "id": "the-devil-wears-prada-film",
-      "title": "The Devil Wears Prada (film)",
+      "title": "The Devil Wears Prada",
       "kind": "Movie",
       "year": 2006,
       "genres": [
@@ -32631,7 +32631,7 @@
     },
     {
       "id": "the-exorcist-film",
-      "title": "The Exorcist (film)",
+      "title": "The Exorcist",
       "kind": "Movie",
       "year": 1973,
       "genres": [
@@ -32744,7 +32744,7 @@
     },
     {
       "id": "the-farewell-2019-film",
-      "title": "The Farewell (2019 film)",
+      "title": "The Farewell",
       "kind": "Movie",
       "year": 2019,
       "genres": [
@@ -32782,7 +32782,7 @@
     },
     {
       "id": "the-fault-in-our-stars-film",
-      "title": "The Fault in Our Stars (film)",
+      "title": "The Fault in Our Stars",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -32950,7 +32950,7 @@
     },
     {
       "id": "the-girl-who-leapt-through-time-2006-film",
-      "title": "The Girl Who Leapt Through Time (2006 film)",
+      "title": "The Girl Who Leapt Through Time",
       "kind": "Movie",
       "year": 2006,
       "genres": [
@@ -33395,7 +33395,7 @@
     },
     {
       "id": "the-grandmaster-film",
-      "title": "The Grandmaster (film)",
+      "title": "The Grandmaster",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -33443,7 +33443,7 @@
     },
     {
       "id": "the-green-mile-film",
-      "title": "The Green Mile (film)",
+      "title": "The Green Mile",
       "kind": "Movie",
       "year": 1999,
       "genres": [
@@ -33525,7 +33525,7 @@
     },
     {
       "id": "the-help-film",
-      "title": "The Help (film)",
+      "title": "The Help",
       "kind": "Movie",
       "year": 2011,
       "genres": [
@@ -33675,7 +33675,7 @@
     },
     {
       "id": "the-hunchback-of-notre-dame-1996-film",
-      "title": "The Hunchback of Notre Dame (1996 film)",
+      "title": "The Hunchback of Notre Dame",
       "kind": "Movie",
       "year": 1996,
       "genres": [
@@ -33733,7 +33733,7 @@
     },
     {
       "id": "the-hunger-games-film",
-      "title": "The Hunger Games (film)",
+      "title": "The Hunger Games",
       "kind": "Movie",
       "year": 2012,
       "genres": [
@@ -34126,7 +34126,7 @@
     },
     {
       "id": "the-joy-luck-club-film",
-      "title": "The Joy Luck Club (film)",
+      "title": "The Joy Luck Club",
       "kind": "Movie",
       "year": 1993,
       "genres": [
@@ -34185,7 +34185,7 @@
     },
     {
       "id": "the-jungle-book-1967-film",
-      "title": "The Jungle Book (1967 film)",
+      "title": "The Jungle Book",
       "kind": "Movie",
       "year": 1967,
       "genres": [
@@ -34604,7 +34604,7 @@
     },
     {
       "id": "the-little-mermaid-1989-film",
-      "title": "The Little Mermaid (1989 film)",
+      "title": "The Little Mermaid",
       "kind": "Movie",
       "year": 1989,
       "genres": [
@@ -35016,7 +35016,7 @@
     },
     {
       "id": "the-martian-film",
-      "title": "The Martian (film)",
+      "title": "The Martian",
       "kind": "Movie",
       "year": 2015,
       "genres": [
@@ -35304,7 +35304,7 @@
     },
     {
       "id": "the-motorcycle-diaries-film",
-      "title": "The Motorcycle Diaries (film)",
+      "title": "The Motorcycle Diaries",
       "kind": "Movie",
       "year": 2004,
       "genres": [
@@ -35353,7 +35353,7 @@
     },
     {
       "id": "the-mummy-1999-film",
-      "title": "The Mummy (1999 film)",
+      "title": "The Mummy",
       "kind": "Movie",
       "year": 1999,
       "genres": [
@@ -35446,7 +35446,7 @@
     },
     {
       "id": "the-namesake-film",
-      "title": "The Namesake (film)",
+      "title": "The Namesake",
       "kind": "Movie",
       "year": 2006,
       "genres": [
@@ -35492,7 +35492,7 @@
     },
     {
       "id": "the-neverending-story-film",
-      "title": "The NeverEnding Story (film)",
+      "title": "The NeverEnding Story",
       "kind": "Movie",
       "year": 1984,
       "genres": [
@@ -35687,7 +35687,7 @@
     },
     {
       "id": "the-nutty-professor-1996-film",
-      "title": "The Nutty Professor (1996 film)",
+      "title": "The Nutty Professor",
       "kind": "Movie",
       "year": 1996,
       "genres": [
@@ -36020,7 +36020,7 @@
     },
     {
       "id": "the-perks-of-being-a-wallflower-film",
-      "title": "The Perks of Being a Wallflower (film)",
+      "title": "The Perks of Being a Wallflower",
       "kind": "Movie",
       "year": 2012,
       "genres": [
@@ -36060,7 +36060,7 @@
     },
     {
       "id": "the-prestige-film",
-      "title": "The Prestige (film)",
+      "title": "The Prestige",
       "kind": "Movie",
       "year": 2006,
       "genres": [
@@ -36163,7 +36163,7 @@
     },
     {
       "id": "the-princess-bride-film",
-      "title": "The Princess Bride (film)",
+      "title": "The Princess Bride",
       "kind": "Movie",
       "year": 1987,
       "genres": [
@@ -36316,7 +36316,7 @@
     },
     {
       "id": "the-right-stuff-film",
-      "title": "The Right Stuff (film)",
+      "title": "The Right Stuff",
       "kind": "Movie",
       "year": 1983,
       "genres": [
@@ -36409,7 +36409,7 @@
     },
     {
       "id": "the-rock-film",
-      "title": "The Rock (film)",
+      "title": "The Rock",
       "kind": "Movie",
       "year": 1996,
       "genres": [
@@ -36556,7 +36556,7 @@
     },
     {
       "id": "the-secret-in-their-eyes-2009-film",
-      "title": "The Secret in Their Eyes (2009 film)",
+      "title": "The Secret in Their Eyes",
       "kind": "Movie",
       "year": 2009,
       "genres": [
@@ -36913,7 +36913,7 @@
     },
     {
       "id": "the-shining-film",
-      "title": "The Shining (film)",
+      "title": "The Shining",
       "kind": "Movie",
       "year": 1980,
       "genres": [
@@ -36963,7 +36963,7 @@
     },
     {
       "id": "the-silence-of-the-lambs-film",
-      "title": "The Silence of the Lambs (film)",
+      "title": "The Silence of the Lambs",
       "kind": "Movie",
       "year": 1991,
       "genres": [
@@ -37249,7 +37249,7 @@
     },
     {
       "id": "the-substance-film",
-      "title": "The Substance (film)",
+      "title": "The Substance",
       "kind": "Movie",
       "year": 2024,
       "genres": [
@@ -37467,7 +37467,7 @@
     },
     {
       "id": "the-theory-of-everything-2014-film",
-      "title": "The Theory of Everything (2014 film)",
+      "title": "The Theory of Everything",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -37528,7 +37528,7 @@
     },
     {
       "id": "the-thin-blue-line-1988-film",
-      "title": "The Thin Blue Line (1988 film)",
+      "title": "The Thin Blue Line",
       "kind": "Movie",
       "year": 1988,
       "genres": [
@@ -37576,7 +37576,7 @@
     },
     {
       "id": "the-thing-1982-film",
-      "title": "The Thing (1982 film)",
+      "title": "The Thing",
       "kind": "Movie",
       "year": 1982,
       "genres": [
@@ -38136,7 +38136,7 @@
     },
     {
       "id": "the-wizard-of-oz-1939-film",
-      "title": "The Wizard of Oz (1939 film)",
+      "title": "The Wizard of Oz",
       "kind": "Movie",
       "year": 1939,
       "genres": [
@@ -38201,7 +38201,7 @@
     },
     {
       "id": "the-wolf-of-wall-street-2013-film",
-      "title": "The Wolf of Wall Street (2013 film)",
+      "title": "The Wolf of Wall Street",
       "kind": "Movie",
       "year": 2013,
       "genres": [
@@ -38438,7 +38438,7 @@
     },
     {
       "id": "titanic-1997-film",
-      "title": "Titanic (1997 film)",
+      "title": "Titanic",
       "kind": "Movie",
       "year": 1997,
       "genres": [
@@ -39021,7 +39021,7 @@
     },
     {
       "id": "trinity-2026-tv-series",
-      "title": "Trinity (2026 TV series)",
+      "title": "Trinity",
       "kind": "Series",
       "year": 2026,
       "genres": [
@@ -39241,7 +39241,7 @@
     },
     {
       "id": "twilight-2008-film",
-      "title": "Twilight (2008 film)",
+      "title": "Twilight",
       "kind": "Movie",
       "year": 2008,
       "genres": [
@@ -39361,7 +39361,7 @@
     },
     {
       "id": "up-2009-film",
-      "title": "Up (2009 film)",
+      "title": "Up",
       "kind": "Movie",
       "year": 2009,
       "genres": [
@@ -39416,7 +39416,7 @@
     },
     {
       "id": "us-2019-film",
-      "title": "Us (2019 film)",
+      "title": "Us",
       "kind": "Movie",
       "year": 2019,
       "genres": [
@@ -39578,7 +39578,7 @@
     },
     {
       "id": "vertigo-film",
-      "title": "Vertigo (film)",
+      "title": "Vertigo",
       "kind": "Movie",
       "year": 1958,
       "genres": [
@@ -39938,7 +39938,7 @@
     },
     {
       "id": "warrior-2011-film",
-      "title": "Warrior (2011 film)",
+      "title": "Warrior",
       "kind": "Movie",
       "year": 2011,
       "genres": [
@@ -40349,7 +40349,7 @@
     },
     {
       "id": "whiplash-2014-film",
-      "title": "Whiplash (2014 film)",
+      "title": "Whiplash",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -40527,7 +40527,7 @@
     },
     {
       "id": "wild-tales-film",
-      "title": "Wild Tales (film)",
+      "title": "Wild Tales",
       "kind": "Movie",
       "year": 2014,
       "genres": [
@@ -40686,7 +40686,7 @@
     },
     {
       "id": "women-on-trial-2026-film",
-      "title": "Women on Trial (2026 film)",
+      "title": "Women on Trial",
       "kind": "Movie",
       "year": 2026,
       "genres": [
@@ -40738,7 +40738,7 @@
     },
     {
       "id": "wonder-woman-2017-film",
-      "title": "Wonder Woman (2017 film)",
+      "title": "Wonder Woman",
       "kind": "Movie",
       "year": 2017,
       "genres": [
@@ -40857,7 +40857,7 @@
     },
     {
       "id": "woodstock-film",
-      "title": "Woodstock (film)",
+      "title": "Woodstock",
       "kind": "Movie",
       "year": 1970,
       "genres": [
@@ -41343,7 +41343,7 @@
     },
     {
       "id": "zodiac-film",
-      "title": "Zodiac (film)",
+      "title": "Zodiac",
       "kind": "Movie",
       "year": 2007,
       "genres": [

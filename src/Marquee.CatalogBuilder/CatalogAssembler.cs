@@ -207,7 +207,7 @@ internal sealed partial class CatalogAssembler
             return null;
         }
 
-        var display = seed.CommonName ?? seed.WikipediaTitle;
+        var display = DisplayTitles.Clean(seed.CommonName ?? seed.WikipediaTitle);
         var aliases = new List<string>();
         if (!display.Equals(page.Title, StringComparison.OrdinalIgnoreCase))
         {

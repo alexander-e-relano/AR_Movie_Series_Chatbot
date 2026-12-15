@@ -7,6 +7,11 @@ var output = args.FirstOrDefault(argument => !argument.StartsWith('-'))
 var cache = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", ".cache"));
 Directory.CreateDirectory(Path.GetDirectoryName(output)!);
 
+if (args.Any(argument => string.Equals(argument, "--clean-titles", StringComparison.OrdinalIgnoreCase)))
+{
+    return await CleanTitlesAsync(output);
+}
+
 var refresh = args.Any(argument => string.Equals(argument, "--refresh", StringComparison.OrdinalIgnoreCase));
 var seeds = SeedLoader.Load().ToList();
 using var http = new CachedHttp(cache);
@@ -164,9 +169,9 @@ for (var index = 0; index < seriesSeeds.Length; index++)
 
 var skipped = new List<string>();
 var entries = new CatalogAssembler().Build(seeds, pages, entities, labels, shows, skipped);
-var document = existing is null
-    ? new CatalogDocument { GeneratedAt = DateTimeOffset.UtcNow, Entries = entries.OrderBy(entry => entry.Title, StringComparer.OrdinalIgnoreCase).ToArray() }
-    : CatalogMerge.Merge(existing, entries);
+var document = DisplayTitles.Apply(existing is null
+    ? new CatalogDocument { GeneratedAt = DateTimeOffset.UtcNow, Entries = entries.ToArray() }
+    : CatalogMerge.Merge(existing, entries));
 var errors = CatalogValidator.Validate(document);
 if (existing is not null && CatalogMerge.SameShelf(existing, document))
 {
@@ -196,6 +201,40 @@ if (errors.Count > 0)
 }
 
 return 0;
+
+static async Task<int> CleanTitlesAsync(string output)
+{
+    if (!File.Exists(output))
+    {
+        Console.WriteLine($"No catalog at {output}");
+        return 2;
+    }
+
+    await using var stream = File.OpenRead(output);
+    var existing = await JsonSerializer.DeserializeAsync(stream, CatalogJsonContext.Default.CatalogDocument)
+        ?? throw new InvalidOperationException("Catalog did not parse.");
+    var cleaned = DisplayTitles.Apply(existing) with { GeneratedAt = existing.GeneratedAt };
+    var errors = CatalogValidator.Validate(cleaned);
+    if (errors.Count > 0)
+    {
+        foreach (var error in errors.Take(20))
+        {
+            Console.WriteLine(error);
+        }
+
+        return 2;
+    }
+
+    if (CatalogMerge.SameShelf(existing, cleaned))
+    {
+        Console.WriteLine($"Titles already clean ({cleaned.Entries.Length} entries).");
+        return 0;
+    }
+
+    await File.WriteAllTextAsync(output, JsonSerializer.Serialize(cleaned, CatalogJsonContext.Default.CatalogDocument));
+    Console.WriteLine($"Cleaned display titles in {cleaned.Entries.Length} entries.");
+    return 0;
+}
 
 static IEnumerable<string> AlternateTitles(SeedTitle seed)
 {
