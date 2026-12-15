@@ -22,7 +22,7 @@
                 <article class="turn @(yours ? "you" : "clerk")">
                     @if (!yours)
                     {
-                        <span class="avatar" aria-hidden="true">MP</span>
+                        <img class="avatar-photo" src="img/clerk.webp" alt="Mr. Poopybutthole" width="64" height="64" />
                     }
                     <div class="bubble">
                         <span class="visually-hidden">@(yours ? "You said" : Persona.Name + " says")</span>
@@ -54,7 +54,7 @@
             @if (Session.IsBusy)
             {
                 <article class="turn clerk" aria-live="polite">
-                    <span class="avatar" aria-hidden="true">MP</span>
+                    <img class="avatar-photo" src="img/clerk.webp" alt="Mr. Poopybutthole" width="64" height="64" />
                     <div class="bubble typing">
                         <span class="visually-hidden">@Persona.Name is typing</span>
                         <span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>

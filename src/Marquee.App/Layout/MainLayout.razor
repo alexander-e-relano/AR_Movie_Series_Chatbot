@@ -3,25 +3,53 @@
 
 <a class="skip" href="#main">Skip to content</a>
 <div class="app-frame">
-    <aside class="rail">
-        <div>
-            <p class="brand">Counter 4</p>
-            <p class="persona">@Persona.Name</p>
-            <p class="role">@Persona.Role</p>
+    <aside id="side-rail" class="rail">
+        <div class="rail-top">
+            <div class="identity">
+                <span class="photo-wrap">
+                    <img class="clerk-photo" src="img/clerk.webp" alt="Mr. Poopybutthole" width="280" height="660" />
+                    <span class="status-dot" title="On the counter"></span>
+                </span>
+                <div class="rail-copy">
+                    <p class="brand">Counter 4</p>
+                    <p class="persona">@Persona.Name</p>
+                    <p class="role">@Persona.Role</p>
+                </div>
+            </div>
+            <button type="button" class="rail-toggle" aria-expanded="@(_collapsed ? "false" : "true")" aria-controls="side-rail" title="@(_collapsed ? "Expand menu" : "Collapse menu")" aria-label="@(_collapsed ? "Expand side menu" : "Collapse side menu")" @onclick="ToggleRail">
+                <svg class="icon chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h16" /><path d="M17 9l-3 3 3 3" /></svg>
+            </button>
         </div>
         <div class="rail-actions">
-            <button type="button" class="btn ghost" aria-pressed="@(_theme == ThemePreference.Light)" @onclick="ToggleTheme">
-                @(_theme == ThemePreference.Light ? "Light theme" : "Dark theme")
+            <button type="button" class="theme-switch" role="switch" aria-checked="@(_theme == ThemePreference.Light ? "true" : "false")" aria-label="Color theme" title="@(_theme == ThemePreference.Light ? "Light theme" : "Dark theme")" @onclick="ToggleTheme">
+                <span class="switch-track" aria-hidden="true">
+                    <svg class="icon sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" /><path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M18 6l-1.6 1.6M7.6 16.4 6 18" /></svg>
+                    <svg class="icon moon" viewBox="0 0 24 24"><path d="M16.5 3.8A8.2 8.2 0 1 0 20.2 16 6.4 6.4 0 0 1 16.5 3.8z" /></svg>
+                </span>
+                <span class="label">@(_theme == ThemePreference.Light ? "Light" : "Dark")</span>
             </button>
-            <button type="button" class="btn ghost" aria-pressed="@_spoilers" @onclick="ToggleSpoilers">
-                @(_spoilers ? "Spoilers shown" : "Spoilers hidden")
+            <button type="button" class="btn ghost" aria-pressed="@_spoilers" title="@(_spoilers ? "Spoilers shown" : "Spoilers hidden")" aria-label="@(_spoilers ? "Spoilers shown" : "Spoilers hidden")" @onclick="ToggleSpoilers">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6.5 6.5 12 6.5 21.5 12 21.5 12 17.5 17.5 12 17.5 2.5 12 2.5 12z" /><circle cx="12" cy="12" r="2.4" /></svg>
+                <span class="label">@(_spoilers ? "Spoilers shown" : "Spoilers hidden")</span>
             </button>
-            <button type="button" class="btn accent" @onclick="Surprise">Random fact</button>
+            <button type="button" class="btn solid" title="Random fact" aria-label="Random fact" @onclick="Surprise">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.5 4.8 4.8 1.5-4.8 1.5L12 16.1l-1.5-4.8L5.7 9.8l4.8-1.5z" /></svg>
+                <span class="label">Random fact</span>
+            </button>
         </div>
         <nav class="nav" aria-label="Primary">
-            <NavLink href="" Match="NavLinkMatch.All">Chat</NavLink>
-            <NavLink href="discover">Discover</NavLink>
-            <NavLink href="about">About</NavLink>
+            <NavLink href="" Match="NavLinkMatch.All" title="Chat" aria-label="Chat">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h14v8.5H8.5L5 18z" /></svg>
+                <span class="label">Chat</span>
+            </NavLink>
+            <NavLink href="discover" title="Discover" aria-label="Discover">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.2" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2" /></svg>
+                <span class="label">Discover</span>
+            </NavLink>
+            <NavLink href="about" title="About" aria-label="About">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 11v5M12 8h.01" /></svg>
+                <span class="label">About</span>
+            </NavLink>
         </nav>
     </aside>
     <div class="stage">
@@ -58,6 +86,7 @@
     private FactDialog? _dialog;
     private bool _spoilers;
     private string _theme = ThemePreference.Dark;
+    private bool _collapsed;
 
     protected override async Task OnInitializedAsync()
     {
@@ -78,6 +107,10 @@
             var prefersDark = await Js.InvokeAsync<bool>("marqueeTheme.prefersDark");
             _theme = ThemePreference.Resolve(stored, prefersDark);
             await Js.InvokeVoidAsync("marqueeTheme.apply", _theme);
+            var rail = await Js.InvokeAsync<string?>("marqueeRail.read");
+            _collapsed = RailPreference.IsCollapsed(rail);
+            await Js.InvokeVoidAsync("marqueeRail.apply", _collapsed);
+            StateHasChanged();
         }
     }
 
@@ -85,6 +118,12 @@
     {
         _theme = _theme == ThemePreference.Light ? ThemePreference.Dark : ThemePreference.Light;
         await Js.InvokeVoidAsync("marqueeTheme.apply", _theme);
+    }
+
+    private async Task ToggleRail()
+    {
+        _collapsed = !_collapsed;
+        await Js.InvokeVoidAsync("marqueeRail.apply", _collapsed);
     }
 
     private void OnPrefs()

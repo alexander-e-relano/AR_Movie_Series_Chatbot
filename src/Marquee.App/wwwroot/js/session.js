@@ -21,6 +21,15 @@ window.marqueeTheme = {
     document.documentElement.setAttribute("data-theme", theme);
     localStorage.setItem("marquee.theme", theme);
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "light" ? "#e7eef4" : "#1c2833");
+    if (meta) meta.setAttribute("content", theme === "light" ? "#f4f5f7" : "#0b0d11");
+  }
+};
+
+window.marqueeRail = {
+  read: () => localStorage.getItem("marquee.rail"),
+  apply: (collapsed) => {
+    const value = collapsed ? "collapsed" : "expanded";
+    document.documentElement.setAttribute("data-rail", value);
+    localStorage.setItem("marquee.rail", value);
   }
 };

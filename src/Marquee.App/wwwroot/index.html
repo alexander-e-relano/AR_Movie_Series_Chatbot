@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Mr. Poopybutthole, night clerk, recommends movies and series with sourced trivia and attributed lines." />
-    <meta name="theme-color" content="#1c2833" />
+    <meta name="theme-color" content="#0b0d11" />
     <script>
         (function () {
             try {
@@ -13,15 +13,17 @@
                 var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
                 var theme = stored === "dark" || stored === "light" ? stored : (prefersDark ? "dark" : "light");
                 document.documentElement.setAttribute("data-theme", theme);
+                var rail = localStorage.getItem("marquee.rail");
+                document.documentElement.setAttribute("data-rail", rail === "collapsed" ? "collapsed" : "expanded");
                 var meta = document.querySelector('meta[name="theme-color"]');
-                if (meta) meta.setAttribute("content", theme === "light" ? "#e7eef4" : "#1c2833");
+                if (meta) meta.setAttribute("content", theme === "light" ? "#f4f5f7" : "#0b0d11");
             } catch (e) { }
         })();
     </script>
     <title>Mr. Poopybutthole</title>
     <base href="/AR_Movie_Series_Chatbot/" />
     <link rel="preload" id="webassembly" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />

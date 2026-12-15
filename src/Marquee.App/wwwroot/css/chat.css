@@ -36,18 +36,14 @@
     margin-left: auto;
 }
 
-.avatar {
-    flex: 0 0 2.15rem;
-    width: 2.15rem;
-    height: 2.15rem;
+.avatar-photo {
+    flex: 0 0 2.35rem;
+    width: 2.35rem;
+    height: 2.35rem;
     border-radius: 50%;
-    display: grid;
-    place-items: center;
-    background: var(--accent);
-    color: var(--accent-ink);
-    font-family: var(--display);
-    font-size: 0.95rem;
-    letter-spacing: 0.03em;
+    object-fit: cover;
+    object-position: center 36%;
+    background: var(--bg-screen);
 }
 
 .bubble {
@@ -100,7 +96,7 @@
     border: 1px solid var(--line);
     background: var(--bg-raised);
     padding: 0.55rem 0.75rem;
-    border-radius: 0.7rem;
+    border-radius: 999px;
 }
 
 .card-row {

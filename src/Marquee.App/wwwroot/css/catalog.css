@@ -42,7 +42,8 @@
 .filters select {
     min-height: 44px;
     border: 1px solid var(--line);
-    background: var(--bg-raised);
+    background: var(--bg-screen);
+    border-radius: 0.75rem;
     padding: 0.4rem 0.65rem;
     text-transform: none;
     letter-spacing: 0;
@@ -60,17 +61,17 @@
 .catalog-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 0;
+    gap: 0.7rem;
 }
 
 .title-card {
     display: grid;
     grid-template-columns: 84px 1fr;
     gap: 0.85rem;
-    padding: 0.75rem 0;
-    background: transparent;
-    border: 0;
-    border-bottom: 1px solid var(--line);
+    padding: 0.7rem;
+    background: var(--bg-raised);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
     text-decoration: none;
     color: inherit;
 }
@@ -97,6 +98,7 @@
     aspect-ratio: 2 / 3;
     overflow: hidden;
     background: var(--poster-bottom);
+    border-radius: 0.7rem;
 }
 
 .poster-img,
@@ -166,7 +168,9 @@
 .iconic {
     margin: 0;
     padding: 0.8rem 0 0.8rem 0.9rem;
-    border-left: 4px solid var(--accent);
+    border-left: 4px solid var(--peri);
+    border-radius: 0.8rem;
+    background: var(--bg-raised);
 }
 
 .iconic p {
@@ -183,7 +187,8 @@
 
 .trivia li {
     background: var(--bg-raised);
-    border-left: 3px solid var(--accent);
+    border: 1px solid var(--line);
+    border-radius: 0.9rem;
     padding: 0.75rem 0.85rem;
 }
 
