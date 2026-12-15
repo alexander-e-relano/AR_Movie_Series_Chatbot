@@ -1,7 +1,7 @@
 @page "/title/{Id}"
 @implements IDisposable
 
-<PageTitle>@(_entry?.Title ?? "Title") · Rita Marlowe</PageTitle>
+<PageTitle>@(_entry?.Title ?? "Title") · @Persona.Name</PageTitle>
 
 @if (_entry is null)
 {
@@ -40,6 +40,19 @@ else
                 }
             </div>
         </div>
+        @if (IconicLines.Count > 0)
+        {
+            <section>
+                <h2>Iconic line</h2>
+                @foreach (var line in IconicLines)
+                {
+                    <blockquote class="iconic">
+                        <p>“@line.Quote”</p>
+                        <p class="source-note">@(string.IsNullOrWhiteSpace(line.Speaker) ? line.Work : $"{line.Speaker}, {line.Work}")</p>
+                    </blockquote>
+                }
+            </section>
+        }
         <section>
             <h2>Trivia</h2>
             <TriviaList Facts="VisibleFacts" />
@@ -72,6 +85,9 @@ else
         _entry?.Trivia.Where(fact => Preferences.SpoilersRevealed || !fact.Spoiler).ToArray() ?? [];
 
     private int HiddenSpoilers => _entry?.Trivia.Count(fact => fact.Spoiler) ?? 0;
+
+    private IReadOnlyList<MemeLine> IconicLines =>
+        _entry is null ? [] : MemeBank.LinesFor(_entry.Title, _entry.Aliases);
 
     private IReadOnlyList<TitleEntry> Neighbors => _entry is null
         ? []

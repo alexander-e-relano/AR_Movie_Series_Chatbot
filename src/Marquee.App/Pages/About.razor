@@ -1,10 +1,10 @@
 @page "/about"
 
-<PageTitle>About · Rita Marlowe</PageTitle>
+<PageTitle>About · @Persona.Name</PageTitle>
 
 <article class="about-page">
-    <h1>About the Marquee</h1>
-    <p>Rita Marlowe is the night clerk: warm like the person who used to know your usual rental, a little professorial when the history matters, and only playful with a fact she can point at. This version is a template of that voice. There is no language model and no API key in the app or the repository.</p>
+    <h1>Credits</h1>
+    <p>@Persona.Name is the night clerk: warm like the person who used to know your usual rental, a little professorial when the history matters, and playful when a line is famous enough to quote. The name nods at a Rick and Morty character. This page does not use that show's artwork or logo. The voice is a template. There is no language model and no API key in the app or the repository.</p>
     <p>The conversation sits behind <code>IChatBrain</code>. The rules brain is what you are talking to. A later version can swap in a model that still calls the same catalog and recommendation tools.</p>
 
     <section>
@@ -12,17 +12,17 @@
         <ul>
             <li>Series records and poster images: <a href="https://www.tvmaze.com/api" target="_blank" rel="noopener noreferrer">TVmaze</a>, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. TVmaze asks for a credit and a link, which this page is.</li>
             <li>Structured facts (people, years, runtime, awards, and the like): <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener noreferrer">Wikidata</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>. Each Wikidata note links the statement.</li>
-            <li>Lead text and quoted trivia: <a href="https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License" target="_blank" rel="noopener noreferrer">Wikipedia</a>, CC BY-SA 4.0. Quotes stay verbatim and link the article. If a sentence isn't in the source, it isn't on the card.</li>
+            <li>Lead text and quoted trivia: <a href="https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License" target="_blank" rel="noopener noreferrer">Wikipedia</a>, CC BY-SA 4.0. Quotes of articles stay verbatim and link the article. Iconic lines are labeled with the title they come from. If a sentence isn't in the source, it isn't on the card.</li>
         </ul>
-        <p>Nothing here is scraped from TMDB, OMDb, or IMDb. Movie posters are drawn in the app — title and year on a colored card — because those studios' poster art isn't licensed for this shelf. If a series image fails to load, you get the same card.</p>
+        <p>Nothing here is scraped from TMDB, OMDb, or IMDb. Movie posters are drawn in the app — title and year on a gray card — because those studios' poster art isn't licensed for this shelf. If a series image fails to load, you get the same card.</p>
     </section>
 
     <section>
         <h2>House rules</h2>
         <ul>
             <li>No spoilers unless you turn Reveal spoilers on. Synopses are the setup, not the ending.</li>
-            <li>Rita stays on movies and television and will redirect anything else.</li>
-            <li>Every trivia note shows its source. If she doesn't have one, she says she doesn't know.</li>
+            <li>He stays on movies and television and will redirect anything else.</li>
+            <li>Every trivia note shows its source. If he doesn't have one, he says he doesn't know. He won't invent a quote.</li>
             <li>Content ratings show when a source lists them. R, NC-17, TV-MA, and 18 stay off recommendations until you ask.</li>
         </ul>
     </section>

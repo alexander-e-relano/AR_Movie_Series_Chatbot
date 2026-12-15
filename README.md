@@ -1,6 +1,6 @@
 # The Marquee
 
-Rita Marlowe is a movie and series clerk you can talk to in the browser. She recommends by mood, genre, era, and runtime, finds something more like a title you name, and only tells trivia she can source.
+Mr. Poopybutthole is a movie and series clerk you can talk to in the browser. He recommends by mood, genre, era, and runtime, finds something more like a title you name, and only tells trivia he can source. Ask him to drop a meme for a real line attributed to its title.
 
 Live site: https://alexander-e-relano.github.io/AR_Movie_Series_Chatbot/
 

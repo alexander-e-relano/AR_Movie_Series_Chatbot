@@ -11,5 +11,6 @@ public enum IntentKind
     AboutTitle,
     Trivia,
     RandomFact,
+    Meme,
     RevealSpoilers
 }

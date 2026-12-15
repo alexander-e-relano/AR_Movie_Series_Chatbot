@@ -1,6 +1,6 @@
 @page "/live/{ShowId:int}"
 
-<PageTitle>@(_entry?.Title ?? "Series") · Rita Marlowe</PageTitle>
+<PageTitle>@(_entry?.Title ?? "Series") · @Persona.Name</PageTitle>
 
 @if (_loading)
 {
@@ -14,7 +14,7 @@ else if (_entry is null)
 else
 {
     <article class="detail">
-        <p><a href="" >Ask Rita</a></p>
+        <p><a href="">Ask @Persona.Name</a></p>
         <div class="detail-hero">
             <PosterBlock Title="@_entry.Title" Year="@_entry.Year" Url="@_entry.PosterUrl" KindLabel="Series" />
             <div>

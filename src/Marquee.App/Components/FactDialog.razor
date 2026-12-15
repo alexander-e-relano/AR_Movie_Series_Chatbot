@@ -2,7 +2,7 @@
 {
     <div class="dialog-backdrop" @onclick="Close">
         <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="fact-title" @onclick:stopPropagation="true" @onkeydown="OnKey">
-            <p class="who">Rita Marlowe</p>
+            <p class="who">@Persona.Name</p>
             <h2 id="fact-title">Did you know?</h2>
             @if (!string.IsNullOrWhiteSpace(_title))
             {

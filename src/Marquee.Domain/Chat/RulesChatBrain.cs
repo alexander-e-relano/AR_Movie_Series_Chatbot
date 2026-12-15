@@ -22,6 +22,7 @@ public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine 
             },
             IntentKind.RevealSpoilers => Text(IntentKind.RevealSpoilers, ReplyTemplates.Reveal(request.SpoilersRevealed)),
             IntentKind.RandomFact => RandomFact(request),
+            IntentKind.Meme => Meme(request, intent),
             IntentKind.MoreLike => MoreLike(request, intent),
             IntentKind.AboutTitle => About(request, intent),
             IntentKind.Trivia => Trivia(request, intent),
@@ -47,13 +48,60 @@ public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine 
             };
         }
 
+        var text = ReplyTemplates.Recommend(request.Message, intent.Mood, result.AdultTitlesHidden);
+        if (StableSlot(request.Message) == 0)
+        {
+            text += " " + MemeBank.Format(MemeBank.Pick(request.Random ?? Random.Shared));
+        }
+
         return new ChatReply
         {
             Intent = intent.Kind,
-            Text = ReplyTemplates.Recommend(request.Message, intent.Mood, result.AdultTitlesHidden),
+            Text = text,
             Titles = result.Titles.ToArray(),
             AdultTitlesHidden = result.AdultTitlesHidden
         };
+    }
+
+    private ChatReply Meme(ChatRequest request, ParsedIntent intent)
+    {
+        MemeLine? line = null;
+        if (!string.IsNullOrWhiteSpace(intent.TitleQuery))
+        {
+            line = MemeBank.ForWork(intent.TitleQuery);
+            var known = catalog.FindBestTitle(intent.TitleQuery);
+            line ??= known is null ? null : MemeBank.LinesFor(known.Title, known.Aliases).FirstOrDefault();
+            if (line is null)
+            {
+                return new ChatReply
+                {
+                    Intent = IntentKind.Meme,
+                    KnowsAnswer = true,
+                    Text = ReplyTemplates.UnknownMeme()
+                };
+            }
+        }
+        else
+        {
+            line = MemeBank.Pick(request.Random ?? Random.Shared);
+        }
+
+        return new ChatReply
+        {
+            Intent = IntentKind.Meme,
+            Text = ReplyTemplates.Meme(line)
+        };
+    }
+
+    private static int StableSlot(string seed)
+    {
+        var hash = 23;
+        foreach (var character in seed)
+        {
+            hash = unchecked(hash * 31 + character);
+        }
+
+        return (hash & 0x7fffffff) % 4;
     }
 
     private ChatReply MoreLike(ChatRequest request, ParsedIntent intent)

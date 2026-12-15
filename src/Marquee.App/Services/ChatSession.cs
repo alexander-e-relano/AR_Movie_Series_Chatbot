@@ -65,7 +65,7 @@ public sealed class ChatSession(
 
         if (_turns.Count == 0)
         {
-            _turns.Add(new ChatTurn { Role = "rita", Text = Persona.Welcome });
+            _turns.Add(new ChatTurn { Role = "clerk", Text = Persona.Welcome });
             await SaveAsync();
         }
 
@@ -103,7 +103,7 @@ public sealed class ChatSession(
 
             _turns.Add(new ChatTurn
             {
-                Role = "rita",
+                Role = "clerk",
                 Text = reply.Text,
                 Titles = reply.Titles,
                 Facts = reply.Facts,

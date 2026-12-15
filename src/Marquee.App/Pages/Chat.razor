@@ -1,10 +1,10 @@
 @page "/"
 @implements IDisposable
 
-<PageTitle>Chat · Rita Marlowe</PageTitle>
+<PageTitle>Chat · @Persona.Name</PageTitle>
 
 <section class="chat" aria-labelledby="chat-heading">
-    <h1 id="chat-heading">Ask Rita</h1>
+    <h1 id="chat-heading">Ask @Persona.Name</h1>
     @if (!_ready)
     {
         <p>Pulling your ticket…</p>
@@ -14,8 +14,8 @@
         <div class="transcript" role="log" aria-live="polite">
             @foreach (var turn in Session.Turns)
             {
-                <article class="bubble @(turn.Role == "you" ? "you" : "rita")">
-                    <span class="who">@(turn.Role == "you" ? "You" : "Rita")</span>
+                <article class="bubble @(turn.Role == "you" ? "you" : "clerk")">
+                    <span class="who">@(turn.Role == "you" ? "You" : Persona.Name)</span>
                     <p class="@(turn.IsRedirect ? "redirect" : null)">@turn.Text</p>
                     @if (!string.IsNullOrWhiteSpace(turn.FactTitle))
                     {
@@ -44,8 +44,8 @@
             }
         </div>
         <form class="composer" @onsubmit="Submit" @onsubmit:preventDefault="true">
-            <label class="visually-hidden" for="message">Message to Rita</label>
-            <input id="message" @bind="_draft" @bind:event="oninput" maxlength="300" autocomplete="off" placeholder="A cozy movie, more like The Office, trivia about Inception…" disabled="@Session.IsBusy" />
+            <label class="visually-hidden" for="message">Message to @Persona.Name</label>
+            <input id="message" @bind="_draft" @bind:event="oninput" maxlength="300" autocomplete="off" placeholder="A cozy movie, more like Inception, drop a meme…" disabled="@Session.IsBusy" />
             <button class="btn accent" type="submit" disabled="@(Session.IsBusy || string.IsNullOrWhiteSpace(_draft))">Send</button>
         </form>
     }

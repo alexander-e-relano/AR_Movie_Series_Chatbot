@@ -29,6 +29,21 @@ public sealed partial class IntentParser
             return new ParsedIntent { Kind = IntentKind.RevealSpoilers };
         }
 
+        if (MemeExactPattern().IsMatch(text))
+        {
+            return new ParsedIntent { Kind = IntentKind.Meme };
+        }
+
+        var memeAbout = MemeAboutPattern().Match(text);
+        if (memeAbout.Success)
+        {
+            var title = CleanTitle(memeAbout.Groups[1].Value);
+            if (!IsWeakTitle(title))
+            {
+                return new ParsedIntent { Kind = IntentKind.Meme, TitleQuery = title };
+            }
+        }
+
         if (IsOffTopic(text))
         {
             return new ParsedIntent { Kind = IntentKind.OffTopic };
@@ -261,8 +276,14 @@ public sealed partial class IntentParser
     [GeneratedRegex(@"^(help|what can you do|how does this work|how do you work|commands|what do you know|who are you)$")]
     private static partial Regex HelpPattern();
 
-    [GeneratedRegex(@"^(hi|hey|hello|howdy|yo|hiya|good morning|good evening|good afternoon|hi rita|hello rita|hey rita)$")]
+    [GeneratedRegex(@"^(hi|hey|hello|howdy|yo|hiya|good morning|good evening|good afternoon|ooh-wee|ooh wee)$")]
     private static partial Regex GreetingPattern();
+
+    [GeneratedRegex(@"^(meme me|drop a meme|hit me with a meme|give me a meme|quote me|iconic line)$")]
+    private static partial Regex MemeExactPattern();
+
+    [GeneratedRegex(@"^(?:a )?(?:meme|iconic line|quote) (?:about|from|for)\s+(.+)$")]
+    private static partial Regex MemeAboutPattern();
 
     [GeneratedRegex(@"^(random fact|a random fact|fun fact|a fun fact|did you know|tell me a fact|surprise me|surprise fact)$")]
     private static partial Regex RandomPattern();

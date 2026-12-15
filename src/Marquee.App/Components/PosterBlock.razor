@@ -1,4 +1,4 @@
-<div class="poster" style="@($"--hue: {PosterStyle.Hue(Title)}")">
+<div class="poster" style="@($"--tone: {PosterStyle.Tone(Title)}")">
     @if (!string.IsNullOrWhiteSpace(Url) && !_failed)
     {
         <img class="poster-img" src="@Url" alt="@Alt" @onerror="Fail" />

@@ -89,14 +89,20 @@ public static class ReplyTemplates
         "Pull up a stool. This one I can stand behind.");
 
     public static string Help() =>
-        "Ask me for a mood (cozy, scary, mind-bending), a genre, a movie or a series, a decade, or something short. " +
-        "Say more like a title, tell me about a title, or trivia about a title. " +
+        "I'm Mr. Poopybutthole. Ask me for a mood (cozy, scary, mind-bending), a genre, a movie or a series, a decade, or something short. " +
+        "Say more like a title, tell me about a title, trivia about a title, or drop a meme. " +
         "I won't spoil a plot unless you reveal spoilers, and I won't hand you an adult-rated title unless you ask.";
 
     public static string Greeting(string seed) => Pick(
         seed,
-        "Hey. I'm Rita Marlowe, night clerk at the Marquee. Mood, genre, or a title — I'll take it from there.",
-        "Welcome in. The lights are on and the returns bin can wait. What are we watching?");
+        "Ooh-wee. I'm Mr. Poopybutthole, the night clerk. Mood, genre, or a title — I'll take it from there.",
+        "Welcome in. I'm Mr. Poopybutthole. The returns bin can wait. What are we watching?");
+
+    public static string Meme(MemeLine line) =>
+        $"Ooh-wee. {MemeBank.Format(line)}";
+
+    public static string UnknownMeme() =>
+        "I don't know a line from that one I can stand behind, and I won't invent a quote.";
 
     public static string Reveal(bool alreadyOn) => alreadyOn
         ? "Spoilers are on. Ask me about a title and I'll include the notes I had flagged."
