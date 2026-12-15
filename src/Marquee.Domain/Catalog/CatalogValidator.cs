@@ -76,6 +76,16 @@ public static partial class CatalogValidator
             errors.Add($"{label}: runtime or season count is required.");
         }
 
+        if (entry.Kind == TitleKind.Movie && !ContentRatings.IsMpaOrNr(entry.ContentRating))
+        {
+            errors.Add($"{label}: movies need an MPA rating or NR.");
+        }
+
+        if (entry.Kind == TitleKind.Series && !string.IsNullOrWhiteSpace(entry.ContentRating) && !ContentRatings.IsTelevision(entry.ContentRating))
+        {
+            errors.Add($"{label}: series ratings must be a TV Parental Guideline.");
+        }
+
         if (entry.Kind == TitleKind.Movie && !string.IsNullOrWhiteSpace(entry.PosterUrl))
         {
             errors.Add($"{label}: movies must use the generated poster, not an image URL.");

@@ -7,7 +7,11 @@
     <h1 id="chat-heading">Ask @Persona.Name</h1>
     @if (!_ready)
     {
-        <p class="empty-state">Opening the counter…</p>
+        <div class="skeleton-stack" aria-busy="true">
+            <span class="visually-hidden">Opening the counter…</span>
+            <div class="skeleton-bubble wide"></div>
+            <div class="skeleton-bubble"></div>
+        </div>
     }
     else if (Session.Turns.Count == 0)
     {

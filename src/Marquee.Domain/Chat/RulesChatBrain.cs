@@ -51,7 +51,7 @@ public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine 
         var text = ReplyTemplates.Recommend(request.Message, intent.Mood, result.AdultTitlesHidden);
         if (StableSlot(request.Message) == 0)
         {
-            text += " " + MemeBank.Format(MemeBank.Pick(request.Random ?? Random.Shared));
+            text += " " + MemeBank.Format(MemeBank.Pick(request.Random ?? Random.Shared, intent.IncludeAdult));
         }
 
         return new ChatReply
@@ -65,37 +65,73 @@ public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine 
 
     private ChatReply Meme(ChatRequest request, ParsedIntent intent)
     {
-        MemeLine? line = null;
         if (!string.IsNullOrWhiteSpace(intent.TitleQuery))
         {
-            line = MemeBank.ForWork(intent.TitleQuery);
             var known = catalog.FindBestTitle(intent.TitleQuery);
+            var line = MemeBank.ForWork(intent.TitleQuery);
             line ??= known is null ? null : MemeBank.LinesFor(known.Title, known.Aliases).FirstOrDefault();
-            if (line is null)
+            if (line is not null)
             {
-                return new ChatReply
-                {
-                    Intent = IntentKind.Meme,
-                    KnowsAnswer = true,
-                    Text = ReplyTemplates.UnknownMeme()
-                };
+                return Quote(line);
             }
+
+            if (known is not null)
+            {
+                return MemeFallback(request, known, intent.IncludeAdult);
+            }
+
+            return new ChatReply
+            {
+                Intent = IntentKind.Meme,
+                KnowsAnswer = true,
+                Text = ReplyTemplates.UnknownMeme()
+            };
         }
-        else
+
+        var picked = MemeBank.Pick(request.Random ?? Random.Shared, intent.IncludeAdult);
+        return Quote(picked);
+    }
+
+    private ChatReply MemeFallback(ChatRequest request, TitleEntry known, bool includeAdult)
+    {
+        var fact = VisibleFacts(known, request.SpoilersRevealed).FirstOrDefault();
+        var neighbor = engine.MoreLike(known, new RecommendationQuery { IncludeAdult = includeAdult }, 6)
+            .Select(title => (title, line: MemeBank.LinesFor(title.Title, title.Aliases).FirstOrDefault(candidate => !candidate.Adult || includeAdult)))
+            .FirstOrDefault(pair => pair.line is not null);
+        if (fact is null && neighbor.line is null)
         {
-            line = MemeBank.Pick(request.Random ?? Random.Shared);
+            return new ChatReply
+            {
+                Intent = IntentKind.Meme,
+                KnowsAnswer = true,
+                Text = ReplyTemplates.UnknownMeme(),
+                Titles = [known]
+            };
         }
 
         return new ChatReply
         {
             Intent = IntentKind.Meme,
-            Text = ReplyTemplates.Meme(line),
-            MemeMediaId = line.MediaId,
-            MemeProvider = line.Provider,
-            MemeAttribution = line.Attribution,
-            MemeAlt = $"{line.Quote} — {line.Work}"
+            KnowsAnswer = true,
+            Text = ReplyTemplates.MemeFallback(known.Title, fact, neighbor.line),
+            Titles = neighbor.title is null ? [known] : [known, neighbor.title],
+            Facts = fact is null ? [] : [fact],
+            MemeMediaId = neighbor.line?.MediaId,
+            MemeProvider = neighbor.line?.Provider,
+            MemeAttribution = neighbor.line?.Attribution,
+            MemeAlt = neighbor.line is null ? null : $"{neighbor.line.Quote} — {neighbor.line.Work}"
         };
     }
+
+    private static ChatReply Quote(MemeLine line) => new()
+    {
+        Intent = IntentKind.Meme,
+        Text = ReplyTemplates.Meme(line),
+        MemeMediaId = line.MediaId,
+        MemeProvider = line.Provider,
+        MemeAttribution = line.Attribution,
+        MemeAlt = $"{line.Quote} — {line.Work}"
+    };
 
     private static int StableSlot(string seed)
     {
@@ -216,6 +252,7 @@ public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine 
         Year = intent.Year,
         DecadeStart = intent.DecadeStart,
         Runtime = intent.Runtime,
+        Rating = intent.Rating,
         IncludeAdult = intent.IncludeAdult,
         ExcludeIds = exclude
     };

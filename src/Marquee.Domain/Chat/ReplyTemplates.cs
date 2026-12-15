@@ -65,9 +65,8 @@ public static class ReplyTemplates
 
     public static string About(string seed, TitleEntry title, string synopsis)
     {
-        var rating = string.IsNullOrWhiteSpace(title.ContentRating)
-            ? ""
-            : $" Content rating: {title.ContentRating}.";
+        var ratingLabel = ContentRatings.Label(title.ContentRating);
+        var rating = ratingLabel.Length == 0 ? "" : $" Content rating: {ratingLabel}.";
         var opener = Pick(
             seed,
             $"Let me pull the case.",
@@ -103,6 +102,18 @@ public static class ReplyTemplates
 
     public static string UnknownMeme() =>
         "I don't know a line from that one I can stand behind, and I won't invent a quote.";
+
+    public static string MemeFallback(string title, TriviaFact? fact, MemeLine? neighbor)
+    {
+        var sourced = fact is null ? "" : $" Here's one I can source: {fact.Text}";
+        var note = $"I don't have a line from {title} I can stand behind, and I won't invent one.{sourced}";
+        if (neighbor is null)
+        {
+            return note;
+        }
+
+        return $"{note} The shelf next to it does have a line. {MemeBank.Format(neighbor)}";
+    }
 
     public static string Reveal(bool alreadyOn) => alreadyOn
         ? "Spoilers are on. Ask me about a title and I'll include the notes I had flagged."

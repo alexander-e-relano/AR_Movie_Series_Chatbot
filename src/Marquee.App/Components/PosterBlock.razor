@@ -1,7 +1,7 @@
-<div class="poster" style="@($"--tone: {PosterStyle.Tone(Title)}")">
+<div class="poster @(_ready || _failed || string.IsNullOrWhiteSpace(Url) ? "is-ready" : "is-loading")" style="@($"--tone: {PosterStyle.Tone(Title)}")">
     @if (!string.IsNullOrWhiteSpace(Url) && !_failed)
     {
-        <img class="poster-img" src="@Url" alt="@Alt" @onerror="Fail" />
+        <img class="poster-img" src="@Url" alt="@Alt" loading="lazy" @onload="Ready" @onerror="Fail" />
     }
     else
     {
@@ -23,7 +23,10 @@
     [Parameter] public string KindLabel { get; set; } = "Feature";
 
     private bool _failed;
+    private bool _ready;
     private string Alt => $"Poster for {Title}";
+
+    private void Ready() => _ready = true;
 
     private void Fail() => _failed = true;
 }

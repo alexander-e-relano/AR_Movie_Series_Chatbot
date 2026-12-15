@@ -20,7 +20,7 @@ else
                     @TitleText.Meta(_entry)
                     @if (!string.IsNullOrWhiteSpace(_entry.ContentRating))
                     {
-                        <span class="badge @(ContentRatings.IsAdult(_entry.ContentRating) ? "adult" : "")">@_entry.ContentRating</span>
+                        <span class="badge @(ContentRatings.IsAdult(_entry.ContentRating) ? "adult" : "")">@ContentRatings.Label(_entry.ContentRating)</span>
                     }
                 </p>
                 <p class="genres">@string.Join(" · ", _entry.Genres)</p>

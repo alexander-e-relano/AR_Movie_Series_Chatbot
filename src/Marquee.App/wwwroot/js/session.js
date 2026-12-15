@@ -10,7 +10,10 @@ window.marqueeChat = {
     if (!last || !chips) return;
     const limit = chips.getBoundingClientRect().top - 12;
     const bottom = last.getBoundingClientRect().bottom;
-    if (bottom > limit) window.scrollBy(0, bottom - limit);
+    if (bottom > limit) {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollBy({ top: bottom - limit, behavior: reduce ? "auto" : "smooth" });
+  }
   }
 };
 

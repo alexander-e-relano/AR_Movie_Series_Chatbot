@@ -20,5 +20,7 @@ public sealed record ParsedIntent
 
     public RuntimeBand? Runtime { get; init; }
 
+    public string? Rating { get; init; }
+
     public bool IncludeAdult { get; init; }
 }

@@ -38,9 +38,10 @@ public sealed class RecommendationEngine(ITitleCatalog catalog, SimilarityRanker
     {
         var desired = DesiredGenres(query);
         var text = string.IsNullOrWhiteSpace(query.Text) ? null : TitleSearch.Key(query.Text);
+        var includeAdult = query.IncludeAdult || ContentRatings.IsAdult(query.Rating);
         foreach (var entry in source)
         {
-            if (!query.IncludeAdult && ContentRatings.IsAdult(entry.ContentRating))
+            if (!includeAdult && ContentRatings.IsAdult(entry.ContentRating))
             {
                 continue;
             }
@@ -70,6 +71,11 @@ public sealed class RecommendationEngine(ITitleCatalog catalog, SimilarityRanker
                 continue;
             }
 
+            if (!string.IsNullOrWhiteSpace(query.Rating) && !ContentRatings.Matches(entry.ContentRating, query.Rating))
+            {
+                continue;
+            }
+
             if (text is not null && !MatchesText(entry, text))
             {
                 continue;
@@ -95,6 +101,20 @@ public sealed class RecommendationEngine(ITitleCatalog catalog, SimilarityRanker
     }
 
     private static IEnumerable<TitleEntry> Order(IEnumerable<TitleEntry> source, RecommendationQuery query)
+    {
+        var titles = source.ToArray();
+        return query.Sort switch
+        {
+            "title" => titles.OrderBy(entry => entry.Title, StringComparer.OrdinalIgnoreCase),
+            "year-desc" => titles.OrderByDescending(entry => entry.Year).ThenBy(entry => entry.Title, StringComparer.OrdinalIgnoreCase),
+            "year-asc" => titles.OrderBy(entry => entry.Year).ThenBy(entry => entry.Title, StringComparer.OrdinalIgnoreCase),
+            "runtime" => titles.OrderByDescending(entry => entry.RuntimeMinutes ?? 0).ThenBy(entry => entry.Title, StringComparer.OrdinalIgnoreCase),
+            "rating" => titles.OrderByDescending(entry => ContentRatings.Rank(entry.ContentRating)).ThenBy(entry => entry.Title, StringComparer.OrdinalIgnoreCase),
+            _ => DefaultOrder(titles, query)
+        };
+    }
+
+    private static IEnumerable<TitleEntry> DefaultOrder(IReadOnlyList<TitleEntry> source, RecommendationQuery query)
     {
         var desired = DesiredGenres(query);
         return source

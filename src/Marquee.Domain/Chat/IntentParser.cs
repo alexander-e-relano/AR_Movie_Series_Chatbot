@@ -126,7 +126,8 @@ public sealed partial class IntentParser
             Year = FindYear(slots),
             DecadeStart = FindDecade(slots),
             Runtime = FindRuntime(slots),
-            IncludeAdult = AdultPattern().IsMatch(text)
+            Rating = ContentRatings.FindIn(text),
+            IncludeAdult = AdultPattern().IsMatch(text) || ContentRatings.IsAdult(ContentRatings.FindIn(text))
         };
     }
 
@@ -147,6 +148,7 @@ public sealed partial class IntentParser
         }
 
         stripped = SlotWords().Replace(stripped, " ");
+        stripped = RatingWords().Replace(stripped, " ");
         stripped = DecadeWords().Replace(stripped, " ");
         stripped = YearWords().Replace(stripped, " ");
         return Space().Replace(stripped, " ").Trim();
@@ -282,7 +284,7 @@ public sealed partial class IntentParser
     [GeneratedRegex(@"^(meme me|drop a meme|hit me with a meme|give me a meme|quote me|iconic line)$")]
     private static partial Regex MemeExactPattern();
 
-    [GeneratedRegex(@"^(?:a )?(?:meme|iconic line|quote) (?:about|from|for)\s+(.+)$")]
+    [GeneratedRegex(@"^(?:(?:please|drop|give me|hit me with|gimme)\s+)?(?:a\s+)?(?:meme|iconic line|quote)\s+(?:about|from|for)\s+(.+)$")]
     private static partial Regex MemeAboutPattern();
 
     [GeneratedRegex(@"^(random fact|a random fact|fun fact|a fun fact|did you know|tell me a fact|surprise me|surprise fact)$")]
@@ -351,8 +353,11 @@ public sealed partial class IntentParser
     [GeneratedRegex(@"^(?:the\s+)?(?:movie|film|show|series|tv show)\s+")]
     private static partial Regex LeadingKind();
 
-    [GeneratedRegex(@"\s+(?:movie|film|show|series|tv show)$")]
+    [GeneratedRegex(@"\s+(?:tv series|tv show|series|show|movie|film)$")]
     private static partial Regex TrailingKind();
+
+    [GeneratedRegex(@"\b(unrated|not rated|nr|nc-17|pg-13|pg|tv-ma|tv-14|tv-pg|tv-y7|tv-g|tv-y|r-rated|rated|g|r)\b", RegexOptions.IgnoreCase)]
+    private static partial Regex RatingWords();
 
     [GeneratedRegex(@"\s+\b(?:but|from the|in the|set in|that's|that is|which is)\b.*$")]
     private static partial Regex TrailingConstraint();

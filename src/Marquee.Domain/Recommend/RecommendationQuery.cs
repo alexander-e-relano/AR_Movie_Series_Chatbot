@@ -18,6 +18,10 @@ public sealed record RecommendationQuery
 
     public bool IncludeAdult { get; init; }
 
+    public string? Rating { get; init; }
+
+    public string? Sort { get; init; }
+
     public string? Text { get; init; }
 
     public IReadOnlyList<string> ExcludeIds { get; init; } = [];

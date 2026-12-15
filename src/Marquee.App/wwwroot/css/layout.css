@@ -1,5 +1,6 @@
 .app-frame {
     min-height: 100vh;
+    transition: grid-template-columns 180ms ease;
 }
 
 .rail {
@@ -40,17 +41,6 @@
     object-position: center top;
     border-radius: 1rem;
     background: var(--bg-raised);
-}
-
-.status-dot {
-    position: absolute;
-    right: 0.15rem;
-    bottom: 0.35rem;
-    width: 0.7rem;
-    height: 0.7rem;
-    border-radius: 50%;
-    background: var(--green);
-    box-shadow: 0 0 0 2px var(--bg-screen);
 }
 
 .rail-copy {
@@ -115,6 +105,23 @@
     padding: 0.4rem 0.8rem;
     border-radius: 999px;
     cursor: pointer;
+    transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 120ms ease;
+}
+
+.nav a:hover,
+.btn:hover,
+.chip:hover,
+.rail-toggle:hover,
+.theme-switch:hover {
+    border-color: var(--ink-soft);
+}
+
+.nav a:active,
+.btn:active,
+.chip:active,
+.rail-toggle:active,
+.theme-switch:active {
+    transform: scale(0.97);
 }
 
 .nav a.active,
@@ -335,12 +342,6 @@
         object-fit: cover;
         object-position: center 36%;
         border-radius: 50%;
-    }
-
-    html[data-rail="collapsed"] .status-dot {
-        top: 0;
-        right: 0;
-        bottom: auto;
     }
 
     html[data-rail="collapsed"] .nav a,

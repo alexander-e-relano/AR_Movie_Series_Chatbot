@@ -51,6 +51,33 @@
             <option value="long">Long</option>
         </select>
     </label>
+    <label>Rating
+        <select @bind="_rating">
+            <option value="">Any</option>
+            <option value="G">G</option>
+            <option value="PG">PG</option>
+            <option value="PG-13">PG-13</option>
+            <option value="R">R</option>
+            <option value="NC-17">NC-17</option>
+            <option value="NR">Not Rated (NR)</option>
+            <option value="TV-Y">TV-Y</option>
+            <option value="TV-Y7">TV-Y7</option>
+            <option value="TV-G">TV-G</option>
+            <option value="TV-PG">TV-PG</option>
+            <option value="TV-14">TV-14</option>
+            <option value="TV-MA">TV-MA</option>
+        </select>
+    </label>
+    <label>Sort
+        <select @bind="_sort">
+            <option value="">Shelf order</option>
+            <option value="title">Title A–Z</option>
+            <option value="year-desc">Year, newest</option>
+            <option value="year-asc">Year, oldest</option>
+            <option value="runtime">Runtime, longest</option>
+            <option value="rating">Rating, stricter first</option>
+        </select>
+    </label>
     <label class="check">
         <input type="checkbox" checked="@Preferences.IncludeAdult" @onchange="ToggleAdult" />
         Include adult ratings
@@ -60,7 +87,42 @@
     </label>
 </div>
 
-<p>@Results.Count on the shelf</p>
+<div class="filter-chips" aria-label="Active filters">
+    @if (!string.IsNullOrEmpty(_kind))
+    {
+        <button type="button" class="chip" @onclick="ClearKind">Type: @_kind <span aria-hidden="true">×</span></button>
+    }
+    @if (!string.IsNullOrEmpty(_genre))
+    {
+        <button type="button" class="chip" @onclick="ClearGenre">Genre: @_genre <span aria-hidden="true">×</span></button>
+    }
+    @if (!string.IsNullOrEmpty(_mood))
+    {
+        <button type="button" class="chip" @onclick="ClearMood">Mood: @_mood <span aria-hidden="true">×</span></button>
+    }
+    @if (!string.IsNullOrEmpty(_decade))
+    {
+        <button type="button" class="chip" @onclick="ClearDecade">Decade: @_decade <span aria-hidden="true">×</span></button>
+    }
+    @if (!string.IsNullOrEmpty(_runtime))
+    {
+        <button type="button" class="chip" @onclick="ClearRuntime">Runtime: @_runtime <span aria-hidden="true">×</span></button>
+    }
+    @if (!string.IsNullOrEmpty(_rating))
+    {
+        <button type="button" class="chip" @onclick="ClearRating">Rating: @ContentRatings.Label(_rating) <span aria-hidden="true">×</span></button>
+    }
+    @if (!string.IsNullOrWhiteSpace(_text))
+    {
+        <button type="button" class="chip" @onclick="ClearText">Search: @_text <span aria-hidden="true">×</span></button>
+    }
+    @if (HasFilters)
+    {
+        <button type="button" class="chip" @onclick="ClearFilters">Clear filters</button>
+    }
+</div>
+
+<p aria-live="polite">@Results.Count on the shelf</p>
 @if (Results.Count == 0)
 {
     <p>Nothing on the shelf matches. Ease a filter and I'll look again.</p>
@@ -85,7 +147,14 @@ else
     private string _mood = "";
     private string _decade = "";
     private string _runtime = "";
+    private string _rating = "";
+    private string _sort = "";
     private string _text = "";
+
+    private bool HasFilters =>
+        !string.IsNullOrEmpty(_kind) || !string.IsNullOrEmpty(_genre) || !string.IsNullOrEmpty(_mood)
+        || !string.IsNullOrEmpty(_decade) || !string.IsNullOrEmpty(_runtime) || !string.IsNullOrEmpty(_rating)
+        || !string.IsNullOrWhiteSpace(_text);
 
     private IReadOnlyList<TitleEntry> Results => Engine.Browse(Query());
 
@@ -120,9 +189,24 @@ else
             "long" => RuntimeBand.Long,
             _ => null
         },
-        IncludeAdult = Preferences.IncludeAdult,
+        Rating = string.IsNullOrWhiteSpace(_rating) ? null : _rating,
+        Sort = string.IsNullOrWhiteSpace(_sort) ? null : _sort,
+        IncludeAdult = Preferences.IncludeAdult || ContentRatings.IsAdult(_rating),
         Text = string.IsNullOrWhiteSpace(_text) ? null : _text
     };
+
+    private void ClearKind() => _kind = "";
+    private void ClearGenre() => _genre = "";
+    private void ClearMood() => _mood = "";
+    private void ClearDecade() => _decade = "";
+    private void ClearRuntime() => _runtime = "";
+    private void ClearRating() => _rating = "";
+    private void ClearText() => _text = "";
+
+    private void ClearFilters()
+    {
+        _kind = _genre = _mood = _decade = _runtime = _rating = _text = "";
+    }
 
     private async Task ToggleAdult(ChangeEventArgs change)
     {

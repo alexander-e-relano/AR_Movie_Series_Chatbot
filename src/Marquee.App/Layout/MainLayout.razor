@@ -8,7 +8,6 @@
             <div class="identity">
                 <span class="photo-wrap">
                     <img class="clerk-photo" src="img/clerk.webp" alt="Mr. Poopybutthole" width="280" height="660" />
-                    <span class="status-dot" title="On the counter"></span>
                 </span>
                 <div class="rail-copy">
                     <p class="brand">Counter 4</p>
@@ -54,18 +53,25 @@
     </aside>
     <div class="stage">
         <main id="main" class="stage-main">
+            <div class="route-pane" @key="_path">
             @if (_catalog.Error is not null)
             {
                 <p role="alert">The shelf didn't open. @_catalog.Error</p>
             }
             else if (!_catalog.IsLoaded)
             {
-                <p class="boot">@Persona.Name is opening the counter…</p>
+                <div class="skeleton-stack" aria-busy="true">
+                    <span class="visually-hidden">@Persona.Name is opening the counter…</span>
+                    <div class="skeleton-card"></div>
+                    <div class="skeleton-card"></div>
+                    <div class="skeleton-card"></div>
+                </div>
             }
             else
             {
                 @Body
             }
+            </div>
         </main>
         <footer class="site-footer">
             Series notes and images: <a href="https://www.tvmaze.com/api" target="_blank" rel="noopener noreferrer">TVmaze</a>
@@ -82,14 +88,18 @@
     [Inject] private HttpClient Http { get; set; } = default!;
     [Inject] private ViewerPreferences Preferences { get; set; } = default!;
     [Inject] private IJSRuntime Js { get; set; } = default!;
+    [Inject] private NavigationManager Nav { get; set; } = default!;
 
     private FactDialog? _dialog;
     private bool _spoilers;
     private string _theme = ThemePreference.Dark;
     private bool _collapsed;
+    private string _path = "";
 
     protected override async Task OnInitializedAsync()
     {
+        _path = Nav.ToBaseRelativePath(Nav.Uri);
+        Nav.LocationChanged += OnNavigate;
         Preferences.Changed += OnPrefs;
         if (!_catalog.IsLoaded)
         {
@@ -126,6 +136,12 @@
         await Js.InvokeVoidAsync("marqueeRail.apply", _collapsed);
     }
 
+    private void OnNavigate(object? sender, LocationChangedEventArgs change)
+    {
+        _path = Nav.ToBaseRelativePath(change.Location);
+        _ = InvokeAsync(StateHasChanged);
+    }
+
     private void OnPrefs()
     {
         _spoilers = Preferences.SpoilersRevealed;
@@ -143,5 +159,9 @@
         }
     }
 
-    public void Dispose() => Preferences.Changed -= OnPrefs;
+    public void Dispose()
+    {
+        Preferences.Changed -= OnPrefs;
+        Nav.LocationChanged -= OnNavigate;
+    }
 }

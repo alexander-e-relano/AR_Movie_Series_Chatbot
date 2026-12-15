@@ -39,7 +39,26 @@ public static class MemeBank
         Text("I'll have what she's having.", "When Harry Met Sally...", null),
         Text("I'm gonna make him an offer he can't refuse.", "The Godfather", "Don Vito Corleone"),
         Text("You mustn't be afraid to dream a little bigger, darling.", "Inception", "Eames"),
-        Text("Wubba lubba dub dub!", "Rick and Morty", "Rick Sanchez")
+        Text("Wubba lubba dub dub!", "Rick and Morty", "Rick Sanchez", adult: true),
+        Clip("Surprise, motherf***er.", "Dexter", "Sgt. James Doakes", "VLljKzBZ2uPfYDpsNV", adult: true),
+        Text("I see dead people.", "The Sixth Sense", "Cole Sear"),
+        Text("Here's Johnny!", "The Shining", "Jack Torrance", adult: true),
+        Text("Say hello to my little friend!", "Scarface", "Tony Montana", adult: true),
+        Text("I am the one who knocks.", "Breaking Bad", "Walter White", adult: true),
+        Text("I drink your milkshake!", "There Will Be Blood", "Daniel Plainview", adult: true),
+        Text("This is Sparta!", "300", "King Leonidas", adult: true),
+        Text("Yippee-ki-yay, motherf***er.", "Die Hard", "John McClane", adult: true),
+        Text("Bazinga!", "The Big Bang Theory", "Sheldon Cooper"),
+        Text("We were on a break!", "Friends", "Ross Geller"),
+        Text("Pivot!", "Friends", "Ross Geller"),
+        Text("My precious.", "The Lord of the Rings: The Two Towers", "Gollum"),
+        Text("Nobody puts Baby in a corner.", "Dirty Dancing", "Johnny Castle"),
+        Text("May the odds be ever in your favor.", "The Hunger Games", "Effie Trinket"),
+        Text("Keep the change, ya filthy animal.", "Home Alone", "Johnny"),
+        Text("Frankly, my dear, I don't give a damn.", "Gone with the Wind", "Rhett Butler"),
+        Text("You had me at hello.", "Jerry Maguire", "Dorothy Boyd", adult: true),
+        Text("Show me the money!", "Jerry Maguire", "Rod Tidwell", adult: true),
+        Text("Hodor.", "Game of Thrones", "Hodor", adult: true)
     ];
 
     public static IReadOnlyList<MemeLine> LinesFor(string? title, IEnumerable<string>? aliases = null)
@@ -61,7 +80,11 @@ public static class MemeBank
     public static MemeLine? ForWork(string? query) =>
         string.IsNullOrWhiteSpace(query) ? null : LinesFor(query).FirstOrDefault();
 
-    public static MemeLine Pick(Random random) => All[random.Next(All.Count)];
+    public static MemeLine Pick(Random random, bool includeAdult = false)
+    {
+        var pool = includeAdult ? All : All.Where(line => !line.Adult).ToArray();
+        return pool[random.Next(pool.Count)];
+    }
 
     public static string Format(MemeLine line)
     {
@@ -69,11 +92,11 @@ public static class MemeBank
         return $"\"{line.Quote}\" — {speaker}{line.Work}.";
     }
 
-    private static MemeLine Clip(string quote, string work, string? speaker, string id) =>
-        new(quote, work, speaker, id, GiphyMedia.Provider, GiphyMedia.Attribution);
+    private static MemeLine Clip(string quote, string work, string? speaker, string id, bool adult = false) =>
+        new(quote, work, speaker, id, GiphyMedia.Provider, GiphyMedia.Attribution, adult);
 
-    private static MemeLine Text(string quote, string work, string? speaker) =>
-        new(quote, work, speaker);
+    private static MemeLine Text(string quote, string work, string? speaker, bool adult = false) =>
+        new(quote, work, speaker, Adult: adult);
 
     private static bool Matches(string query, string work)
     {

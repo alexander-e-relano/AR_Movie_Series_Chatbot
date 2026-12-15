@@ -228,7 +228,7 @@ internal sealed partial class CatalogAssembler
             Genres = genres,
             RuntimeMinutes = runtime,
             SeasonCount = seed.Kind == TitleKind.Series ? seasons : null,
-            ContentRating = RatingOf(entity, labels),
+            ContentRating = RatingOf(seed.Kind, entity, labels),
             Synopsis = synopsis,
             People = people,
             PosterUrl = seed.Kind == TitleKind.Series ? show?.ImageUrl : null,
@@ -354,19 +354,21 @@ internal sealed partial class CatalogAssembler
         return people.Distinct(StringComparer.OrdinalIgnoreCase).Take(8).ToArray();
     }
 
-    private static string? RatingOf(WdEntity? entity, IReadOnlyDictionary<string, string> labels)
+    private static string? RatingOf(TitleKind kind, WdEntity? entity, IReadOnlyDictionary<string, string> labels)
     {
-        if (entity is null)
+        var names = entity is null
+            ? []
+            : entity.Ratings
+                .Select(id => labels.TryGetValue(id, out var name) ? name : null)
+                .Where(name => !string.IsNullOrWhiteSpace(name))
+                .Cast<string>()
+                .ToArray();
+        if (kind == TitleKind.Movie)
         {
-            return null;
+            return names.Select(ContentRatings.FindIn).FirstOrDefault(rating => rating is "G" or "PG" or "PG-13" or "R" or "NC-17" or "NR") ?? "NR";
         }
 
-        var names = entity.Ratings
-            .Select(id => labels.TryGetValue(id, out var name) ? name : null)
-            .Where(name => name is not null && UsefulRating().IsMatch(name))
-            .Cast<string>()
-            .ToArray();
-        return names.FirstOrDefault(name => ExactRating().IsMatch(name)) ?? names.FirstOrDefault();
+        return names.Select(ContentRatings.FindIn).FirstOrDefault(ContentRatings.IsTelevision);
     }
 
     private static IEnumerable<TriviaFact> WikidataFacts(WdEntity entity, IReadOnlyDictionary<string, string> labels, string qid, int? runtime, int? seasons)
