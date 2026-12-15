@@ -76,15 +76,15 @@
 
 @media (max-width: 879px) {
     .chat {
-        padding-bottom: 1rem;
+        padding-bottom: 6.2rem;
     }
 
     .composer {
+        position: fixed;
+        left: 0.7rem;
+        right: 0.7rem;
         bottom: 4.6rem;
-        padding-bottom: 0.45rem;
-    }
-
-    .chips {
-        margin-bottom: 0.2rem;
+        z-index: 7;
+        background: #101010;
     }
 }
