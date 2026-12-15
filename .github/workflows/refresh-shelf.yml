@@ -1,0 +1,77 @@
+name: refresh-shelf
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Restore
+        run: dotnet restore Marquee.slnx
+
+      - name: Test
+        run: dotnet test Marquee.slnx --configuration Release --no-restore
+
+      - name: Refresh the shelf
+        run: dotnet run --project src/Marquee.CatalogBuilder/Marquee.CatalogBuilder.csproj --configuration Release --no-restore -- --refresh src/Marquee.App/wwwroot/data/catalog.json
+
+      - name: Commit a valid change
+        run: |
+          git add src/Marquee.App/wwwroot/data/catalog.json src/Marquee.CatalogBuilder/discovered-seeds.txt
+          if git diff --cached --quiet; then
+            echo "Catalog unchanged."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh the shelf from Wikidata and TVmaze."
+            git push
+          fi
+
+      - name: Inject Gemini key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/inject-gemini-key.py
+
+      - name: Publish
+        run: dotnet publish src/Marquee.App/Marquee.App.csproj --configuration Release --output publish
+
+      - name: SPA fallback
+        run: |
+          cp publish/wwwroot/index.html publish/wwwroot/404.html
+          touch publish/wwwroot/.nojekyll
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: publish/wwwroot
+
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

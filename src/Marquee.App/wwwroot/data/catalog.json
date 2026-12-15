@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:38:45.9734535+00:00",
+  "generatedAt": "2026-12-15T17:10:11.8945888+00:00",
   "entries": [
     {
       "id": "10-things-i-hate-about-you",
@@ -43,6 +43,68 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 48715
+    },
+    {
+      "id": "12-12-12",
+      "title": "12 12 12",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "Action",
+        "Crime"
+      ],
+      "seasonCount": 1,
+      "synopsis": "12 12 12 is an American heist television series created by Jim Keeble and Dudi Appleton. It stars Anthony Mackie and Jamie Dornan.",
+      "people": [
+        "Dudi Appleton",
+        "Jim Keeble",
+        "Jamie Dornan",
+        "Jack Kesy",
+        "Kali Reis",
+        "\u00D3lafur Darri \u00D3lafsson",
+        "Agathe Rousselle",
+        "Kari Skogland"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628295.jpg",
+      "trivia": [
+        {
+          "text": "The series premiered on November 13, 2026 and received mixed reviews from critics.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/12_12_12",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Kari Skogland.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134719215#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Created by Dudi Appleton and Jim Keeble.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134719215#P170",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: Apple TV.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134719215#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134719215#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/12_12_12",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q134719215",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/84261/12-12-12",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 30810
     },
     {
       "id": "12-angry-men-1957-film",
@@ -4188,6 +4250,51 @@
       "notability": 149330
     },
     {
+      "id": "blade-runner-2099",
+      "title": "Blade Runner 2099",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Science Fiction",
+        "Crime",
+        "Thriller"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Blade Runner 2099 is an American science fiction television miniseries created by Silka Luisa for Amazon Prime Video. It is the first and (to date) only live action TV series installment in the Blade Runner franchise, serving as a sequel to the films Blade Runner (1982) and Blade Runner 2049 (2017).",
+      "people": [
+        "Michelle Yeoh",
+        "Hunter Schafer",
+        "Jonathan van Tulleken"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634189.jpg",
+      "trivia": [
+        {
+          "text": "In November 2021, Ridley Scott, who directed Blade Runner, announced that a pilot for the franchise\u0027s television spin-off had been written along with a series bible and initial plans for 10 episodes.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Blade_Runner_2099",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "In February 2022, the title Blade Runner 2099 was revealed for the series, which was being developed for Amazon Prime Video.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Blade_Runner_2099",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Blade Runner 2099 premiered on Amazon Prime Video with all eight episodes released on November 25, 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Blade_Runner_2099",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blade_Runner_2099",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q118215862",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/60458/blade-runner-2099",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 31582
+    },
+    {
       "id": "blue-eye-samurai",
       "title": "Blue Eye Samurai",
       "kind": "Series",
@@ -5225,6 +5332,47 @@
       "notability": 9688
     },
     {
+      "id": "buddy-2026-film",
+      "title": "Buddy (2026 film)",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "runtimeMinutes": 96,
+      "contentRating": "R",
+      "synopsis": "Buddy is a 2026 American black comedy horror film directed by Casper Kelly and written by Kelly and Jamie King. The film stars Cristin Milioti, Delaney Quinn, Patton Oswalt, Clint Howard, Michael Shannon, Topher Grace, and Keegan-Michael Key as the voice of the title character.",
+      "people": [
+        "Casper Kelly",
+        "Cristin Milioti",
+        "Topher Grace",
+        "Keegan-Michael Key",
+        "Michael Shannon",
+        "Patton Oswalt",
+        "Jamie King"
+      ],
+      "trivia": [
+        {
+          "text": "Buddy premiered in the Midnight section of the Sundance Film Festival on January 22, 2026, and was released theatrically in the United States on August 28, 2026, by Roadside Attractions and Saban Films.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Buddy_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The film received generally positive reviews and grossed $27 million on a $3 million budget.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Buddy_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddy_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q137356269",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 32616
+    },
+    {
       "id": "buena-vista-social-club-film",
       "title": "Buena Vista Social Club (film)",
       "kind": "Movie",
@@ -5478,6 +5626,50 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 50516
+    },
+    {
+      "id": "call-the-midwife-sisters-in-arms",
+      "title": "Call the Midwife: Sisters in Arms",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Call the Midwife: Sisters in Arms is an upcoming British period drama television series that will serve as a prequel to Call the Midwife. It will follow a group of nurse midwives working in the East End of London during World War Two.",
+      "people": [
+        "Julie Hesmondhalgh",
+        "Amy Booth-Steel",
+        "Liv Andrusier",
+        "Bally Gill"
+      ],
+      "trivia": [
+        {
+          "text": "The TV series will be produced by Neal Street Productions with Call the Midwife creator and executive producer Heidi Thomas serving as the show\u0027s writer and executive producer alongside Pippa Harris.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: BBC One.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q140363185#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q140363185#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q140363185",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/91075/call-the-midwife-sisters-in-arms",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 6354
     },
     {
       "id": "captain-america-the-winter-soldier",
@@ -8086,6 +8278,58 @@
       "notability": 187019
     },
     {
+      "id": "dig-2026-tv-series",
+      "title": "Dig (2026 TV series)",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Comedy"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Dig is an American comedy television series created by Michael Schur and Amy Poehler. The series is based on the 2023 novel Excavations by Kate Myers.",
+      "people": [
+        "Amy Poehler",
+        "Geraldine Viswanathan",
+        "Antonia Thomas",
+        "Fina Strazza",
+        "Hugh Laurie",
+        "Dean Holland"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633065.jpg",
+      "trivia": [
+        {
+          "text": "It premiered on November 23, 2026, and received generally positive reviews from critics.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dig_(2026_TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Dean Holland.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q135436327#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q135436327#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Filming location: Universal Studios Hollywood.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q135436327#P915",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dig_(2026_TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q135436327",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/84536/dig",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 16493
+    },
+    {
       "id": "dilwale-dulhania-le-jayenge",
       "title": "Dilwale Dulhania Le Jayenge",
       "kind": "Movie",
@@ -8587,6 +8831,51 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 209691
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Science Fiction"
+      ],
+      "runtimeMinutes": 150,
+      "contentRating": "PG-13",
+      "synopsis": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan.",
+      "people": [
+        "Denis Villeneuve",
+        "Timoth\u00E9e Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Josh Brolin",
+        "Robert Pattinson"
+      ],
+      "trivia": [
+        {
+          "text": "Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary\u0027s Mary Parent and Cale Boyter.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Dune: Part Three premiered at the TCL Chinese Theatre in Los Angeles on December 2, 2026, and is scheduled to be released across the United States on December 18.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q124714245",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 97417
     },
     {
       "id": "dune-part-two",
@@ -9291,6 +9580,54 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 49466
+    },
+    {
+      "id": "exit-8",
+      "title": "Exit 8",
+      "kind": "Movie",
+      "year": 2025,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtimeMinutes": 95,
+      "contentRating": "PG-13",
+      "synopsis": "Exit 8 (Japanese: 8\u756A\u51FA\u53E3, Hepburn: Hachiban Deguchi) is a 2025 Japanese mystery psychological horror film directed by Genki Kawamura, who co-wrote the screenplay with Kentaro Hirase. It is an adaptation of the 2023 video game The Exit 8 developed by Kotake Create.",
+      "people": [
+        "Genki Kawamura",
+        "Kazunari Ninomiya",
+        "Yamato Kouchi",
+        "Nana Komatsu",
+        "Kotone Hanase",
+        "Kentar\u014D Hirase"
+      ],
+      "trivia": [
+        {
+          "text": "The film stars Kazunari Ninomiya as an unnamed man who is caught in a looping subway corridor and must spot possible anomalies in each loop to escape.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Exit_8_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Exit 8 had its premiere at the Midnight Screenings of the 2025 Cannes Film Festival on 19 May, and was released in Japan by Toho on 29 August.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Exit_8_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The film received positive reviews from critics and has grossed \u00A55.2 billion.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Exit_8_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Exit_8_(film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q134480207",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Exit 8 (film)"
+      ],
+      "notability": 45587
     },
     {
       "id": "extraordinary-attorney-woo",
@@ -10933,6 +11270,43 @@
       "notability": 151370
     },
     {
+      "id": "frisco-king",
+      "title": "Frisco King",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Crime"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Frisco King is an upcoming American crime comedy drama television series created by Taylor Sheridan for Paramount\u002B. A spin-off of the series Tulsa King, it stars Samuel L.",
+      "people": [
+        "Taylor Sheridan"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644215.jpg",
+      "trivia": [
+        {
+          "text": "Created by Taylor Sheridan.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139592499#P170",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139592499#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Frisco_King",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q139592499",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/85216/frisco-king",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 14138
+    },
+    {
       "id": "from-up-on-poppy-hill",
       "title": "From Up on Poppy Hill",
       "kind": "Movie",
@@ -11486,6 +11860,45 @@
         "Ghostbusters"
       ],
       "notability": 210668
+    },
+    {
+      "id": "gift-south-korean-tv-series",
+      "title": "Gift (South Korean TV series)",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Sport"
+      ],
+      "runtimeMinutes": 70,
+      "seasonCount": 1,
+      "synopsis": "Gift (Korean: \uAE30\uD504\uD2B8) is an ongoing South Korean sports drama and fantasy television series written by Min-jung, Hae-ju, and Sung-eun, directed by Kim Kyu-tae and Hahm Seung-hoon, and starring Kim Woo-bin, Seo Eun-soo, Cha Been, and Han Si-hyun. Based on the Kakao Webtoon of the same name by J1212, the series follows a former professional baseball pitching coach who gains the ability to assess players\u0027 potential after an accident and takes over a last-place high school baseball team.",
+      "people": [
+        "Kim Woo-bin",
+        "Seo Eun-soo"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/652/1631805.jpg",
+      "trivia": [
+        {
+          "text": "Planned by Studio Dragon and produced by By4M Studio, GTist, Studio Double M, and AM Entertainment, principal photography began in the first half of 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gift_(South_Korean_TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It premiered on tvN on December 5, 2026, and airs every Saturday and Sunday at 21:10 (KST).",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Gift_(South_Korean_TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gift_(South_Korean_TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q141727978",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/95121/gift",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 22320
     },
     {
       "id": "gilmore-girls",
@@ -13059,6 +13472,63 @@
       "notability": 18953
     },
     {
+      "id": "harry-potter",
+      "title": "Harry Potter",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Drama",
+        "Supernatural"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Harry Potter is an upcoming fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K.",
+      "people": [
+        "John Lithgow",
+        "Paapa Essiedu",
+        "Janet McTeer",
+        "Nick Frost",
+        "Paul Whitehouse",
+        "Mark Mylod"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/648/1621498.jpg",
+      "trivia": [
+        {
+          "text": "Produced by HBO Entertainment, Bront\u00EB Film \u0026 TV, Heyday Television, and Warner Bros.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Television, the series stars Dominic McLaughlin as the title character, with Alastair Stout as Ron Weasley, and Arabella Stanton as Hermione Granger.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The first season, titled Harry Potter and the Philosopher\u0027s Stone and based on the first novel of the book series, consists of eight episodes and is scheduled to premiere in the United States on HBO and globally on HBO Max on 25 December 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "In May 2026, the series was renewed for a second season which will adapt the second book, Harry Potter and the Chamber of Secrets.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q117662601",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/68803/harry-potter",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Harry Potter (TV series)"
+      ],
+      "notability": 87334
+    },
+    {
       "id": "harry-potter-and-the-chamber-of-secrets-film",
       "title": "Harry Potter and the Chamber of Secrets (film)",
       "kind": "Movie",
@@ -14035,6 +14505,53 @@
       "notability": 207897
     },
     {
+      "id": "honey",
+      "title": "Honey",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Romance",
+        "Thriller"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Honey is an espionage television series created by Emma Moran for the BBC and ZDF. It is a prequel to Killing Eve (2018\u20132022).",
+      "people": [
+        "Ann Skelly",
+        "Nate Mann",
+        "Jannis Niew\u00F6hner",
+        "Rory Kinnear"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628584.jpg",
+      "trivia": [
+        {
+          "text": "It premiered in the United Kingdom on BBC One on 14 November 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honey_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: BBC One.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q141272692#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q141272692#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Honey_(TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q141272692",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/83585/honey",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Honey (TV series)"
+      ],
+      "notability": 11541
+    },
+    {
       "id": "hoop-dreams",
       "title": "Hoop Dreams",
       "kind": "Movie",
@@ -14525,6 +15042,55 @@
       "notability": 49760
     },
     {
+      "id": "i-swear",
+      "title": "I Swear",
+      "kind": "Movie",
+      "year": 2025,
+      "genres": [
+        "Biography",
+        "Drama",
+        "Comedy"
+      ],
+      "runtimeMinutes": 120,
+      "contentRating": "R",
+      "synopsis": "I Swear is a 2025 British biographical drama film directed, written, and produced by Kirk Jones. It is based on the true life story of John Davidson, a Scottish man with severe Tourette syndrome who, as a teenager, was the subject of the 1989 television documentary John\u0027s Not Mad.",
+      "people": [
+        "Kirk Jones",
+        "Robert Aramayo",
+        "Maxine Peake",
+        "David Carlyle",
+        "Sanjeev Kohli",
+        "Steven Cree"
+      ],
+      "trivia": [
+        {
+          "text": "The film stars Robert Aramayo as Davidson, alongside Maxine Peake, Shirley Henderson, and Peter Mullan in supporting roles.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/I_Swear_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "I Swear premiered at the 2025 Toronto International Film Festival on 7 September 2025, and was released in the United Kingdom by StudioCanal on 10 October 2025.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/I_Swear_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The film received five nominations at the 79th British Academy Film Awards, winning two, including Best Actor in a Leading Role for Aramayo.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/I_Swear_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/I_Swear_(film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q135321335",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "I Swear (film)"
+      ],
+      "notability": 33893
+    },
+    {
       "id": "icarus-2017-film",
       "title": "Icarus (2017 film)",
       "kind": "Movie",
@@ -14831,6 +15397,47 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 48843
+    },
+    {
+      "id": "ink-2026-film",
+      "title": "Ink (2026 film)",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "runtimeMinutes": 116,
+      "contentRating": "R",
+      "synopsis": "Ink is a 2026 biographical drama film directed by Danny Boyle from a screenplay by James Graham adapted from his 2017 stage play. A co-production of the United Kingdom, France, and the United States, its plot follows Larry Lamb (Jack O\u0027Connell) as he accepts Rupert Murdoch\u0027s (Guy Pearce) offer to be the editor of the British tabloid newspaper The Sun.",
+      "people": [
+        "Danny Boyle",
+        "Guy Pearce",
+        "Jack O\u0027Connell",
+        "Claire Foy",
+        "Blake Harrison",
+        "Patrick Kennedy",
+        "James Graham"
+      ],
+      "trivia": [
+        {
+          "text": "It was released in select cinemas in the United States on 11 December 2026, before its streaming debut by Netflix on 8 January 2027.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ink_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It will also be theatrically released by StudioCanal in France on 6 January 2027 and in the United Kingdom on 8 January.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ink_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ink_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q136391219",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 27257
     },
     {
       "id": "insecure",
@@ -15288,6 +15895,65 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 76883
+    },
+    {
+      "id": "it-will-happen-tonight",
+      "title": "It Will Happen Tonight",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtimeMinutes": 103,
+      "contentRating": "NR",
+      "synopsis": "It Will Happen Tonight (Italian: Succeder\u00E0 questa notte) is a 2026 drama film directed by Nanni Moretti, co-written with Federica Pontremoli and Valia Santella, and loosely based on the short story collection Hungry Heart by Eshkol Nevo. It stars Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti and Antonio De Matteo.",
+      "people": [
+        "Louis Garrel",
+        "Jasmine Trinca",
+        "Angela Finocchiaro",
+        "Hippolyte Girardot",
+        "Paolo Sassanelli",
+        "Federica Pontremoli",
+        "Valia Santella"
+      ],
+      "trivia": [
+        {
+          "text": "It was theatrically released in Italy by 01 Distribution on 3 December.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/It_Will_Happen_Tonight",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Federica Pontremoli and Valia Santella.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q138095047#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Music by Alberto Iglesias.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q138095047#P86",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 103 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q138095047#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Filming location: Rome.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q138095047#P915",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/It_Will_Happen_Tonight",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q138095047",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 8745
     },
     {
       "id": "it-s-a-wonderful-life",
@@ -17146,6 +17812,94 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 93699
+    },
+    {
+      "id": "la-bola-negra",
+      "title": "La bola negra",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "runtimeMinutes": 155,
+      "contentRating": "R",
+      "synopsis": "La bola negra, also known as The Black Ball, is a 2026 epic drama film directed by Javier Calvo and Javier Ambrossi, from a screenplay they co-wrote with Alberto Conejero, inspired by the incomplete play of the same name by Federico Garc\u00EDa Lorca and Conejero\u0027s play La piedra oscura. The story hops between timelines to explore the connections between the plight of a conscript (Guitarricadelafuente) in the face of being tasked to watch over prisoner of war Rafael Rodr\u00EDguez Rap\u00FAn (Miguel Bernardeau) in 1937; a young man (Milo Quifes) facing social rejection in Granada in 1932; the family grudges of a queer researcher (Carlos Gonz\u00E1lez) in 2017; and Lorca\u0027s body of work.",
+      "people": [
+        "Javier Calvo",
+        "Javier Ambrossi",
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Carlos Gonz\u00E1lez",
+        "Milo Quifes",
+        "Lola Due\u00F1as"
+      ],
+      "trivia": [
+        {
+          "text": "A Movistar Plus original produced alongside Suma Content, El Deseo and Le Pacte, the film premiered in the main competition of the 79th Cannes Film Festival on 21 May 2026, earning Calvo and Ambrossi the Best Director Award.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/La_bola_negra",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "La bola negra obtained 20 nominations at the 41st Goya Awards, including Best Film, Director, and Adapted Screenplay.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/La_bola_negra",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It was also selected as the Spanish entry for Best International Feature Film at the 99th Academy Awards.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/La_bola_negra",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It scored a strong box office performance domestically in Spain, becoming the sixth highest grossing film in the country, the third highest grossing local film, the highest-grossing film in 2026, and the highest-grossing film distributed by Elastica.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/La_bola_negra",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_bola_negra",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q134548431",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 154574
+    },
+    {
+      "id": "la-gradiva",
+      "title": "La Gradiva",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Drama"
+      ],
+      "runtimeMinutes": 145,
+      "contentRating": "NR",
+      "synopsis": "La Gradiva is a 2026 coming-of-age drama film directed by Marine Atlan in her feature-length film directorial debut, co-written with Anne Brouillet. A co-production of France and Italy, it stars Antonia Buresi alongside newcomers Colas Quignard, Mitia Capellier-Audat, and Suzanne Gerin, and follows a French high school class as they travel to Pompeii shortly before their graduation.",
+      "people": [
+        "Marine Atlan",
+        "Antonia Buresi"
+      ],
+      "trivia": [
+        {
+          "text": "The film had its world premiere in the Critics\u0027 Week section of the 79th Cannes Film Festival on 16 May 2026, where it won the section\u0027s Grand Prize and was nominated for the Cam\u00E9ra d\u0027Or and Queer Palm.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/La_Gradiva",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It was theatrically released in France by Tandem on 21 October 2026 and in Italy by Fandango on 12 November 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/La_Gradiva",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Gradiva",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q139374374",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 47576
     },
     {
       "id": "la-la-land",
@@ -20856,6 +21610,65 @@
       "notability": 79099
     },
     {
+      "id": "nine-to-six",
+      "title": "Nine to Six",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "runtimeMinutes": 80,
+      "seasonCount": 1,
+      "synopsis": "Nine to Six (Korean: \uB098\uC778 \uD22C \uC2DD\uC2A4) is an ongoing South Korean workplace melodrama television series written by Choi Ji-oh, directed by Lee Hyung-min and Oh Song-hee, and starring Park Min-young, Yook Sung-jae, and Go Soo. Based on the 2021 Chinese drama The Rational Life, the series centers on a career-focused professional woman whose structured routine shifts when she encounters two men who challenge her perspectives on romance.",
+      "people": [
+        "Park Min-young",
+        "Yook Sung-jae",
+        "Go Soo",
+        "Lee Hyung-min"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/648/1620472.jpg",
+      "trivia": [
+        {
+          "text": "It premiered on SBS TV on November 25, 2026, and airs every Wednesday and Thursday at 21:00 (KST).",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nine_to_Six",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Lee Hyung-min.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139414706#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Based on The Rational Life.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139414706#P144",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: SBS TV.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139414706#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139414706#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nine_to_Six",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q139414706",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/91455/nine-to-six",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 14149
+    },
+    {
       "id": "nope-film",
       "title": "Nope (film)",
       "kind": "Movie",
@@ -21006,6 +21819,50 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 47625
+    },
+    {
+      "id": "november-1963",
+      "title": "November 1963",
+      "kind": "Movie",
+      "year": 1963,
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "Crime"
+      ],
+      "runtimeMinutes": 120,
+      "contentRating": "NR",
+      "synopsis": "November 1963 is a 2026 biographical historical crime drama film directed by Roland Joff\u00E9 about the assassination of John F. Kennedy, and alleged involvement of the Chicago Outfit.",
+      "people": [
+        "Roland Joff\u00E9",
+        "John Travolta",
+        "Mandy Patinkin",
+        "Dermot Mulroney",
+        "Robert Carlyle",
+        "Jefferson White"
+      ],
+      "trivia": [
+        {
+          "text": "It stars John Travolta, Robert Carlyle, Dermot Mulroney, Jefferson White, and Mandy Patinkin.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/November_1963_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The film premiered at the 44th edition of the Torino Film Festival, and was released on December 4, 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/November_1963_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/November_1963_(film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q132168877",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "November 1963 (film)"
+      ],
+      "notability": 16055
     },
     {
       "id": "october-sky",
@@ -21165,6 +22022,53 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 54430
+    },
+    {
+      "id": "on-your-ground",
+      "title": "On Your Ground",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sport"
+      ],
+      "runtimeMinutes": 70,
+      "seasonCount": 1,
+      "synopsis": "On Your Ground (Korean: \uB108\uC758 \uADF8\uB77C\uC6B4\uB4DC) is an upcoming South Korean sports drama television series written by Hwang Hae-yeon, directed by Lee Sang-yeop and Kang Chae-won, and starring Han Hyo-joo, Gong Myung, Sung Joon, and Kim Shin-rok. Produced by Studio S and Betty \u0026 Creators, the series follows a former corporate lawyer who becomes a sports agent and reunites with her first love, a professional baseball pitcher trying to revive his stalled career.",
+      "people": [
+        "Han Hyo-joo",
+        "Gong Myoung",
+        "Sung Joon",
+        "Kim Sin-rock"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635483.jpg",
+      "trivia": [
+        {
+          "text": "Original network: MBC TV.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q141727976#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q141727976#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 70 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q141727976#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/On_Your_Ground",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q141727976",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/95719/on-your-ground",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 10119
     },
     {
       "id": "one-hundred-and-one-dalmatians",
@@ -21400,6 +22304,49 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 95643
+    },
+    {
+      "id": "oobah-scams-for-a-better-tomorrow",
+      "title": "Oobah: Scams for a Better Tomorrow",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "runtimeMinutes": 30,
+      "seasonCount": 1,
+      "synopsis": "Oobah: Scams for a Better Tomorrow is an 2026 American documentary comedy series directed by Daniel Lucchesi for HBO. It follows Oobah Butler as he sets his sights on the biggest industries and institutions, infiltrating various worlds by hatching elaborate and audacious schemes.",
+      "people": [
+        "Oobah Butler"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626658.jpg",
+      "trivia": [
+        {
+          "text": "Created by Oobah Butler.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q142319440#P170",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q142319440#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 30 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q142319440#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oobah:_Scams_for_a_Better_Tomorrow",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q142319440",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/95410/oobah-scams-for-a-better-tomorrow",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 4627
     },
     {
       "id": "oppenheimer-film",
@@ -25239,6 +26186,52 @@
       "notability": 48220
     },
     {
+      "id": "rose-2026-film",
+      "title": "Rose (2026 film)",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "runtimeMinutes": 94,
+      "contentRating": "NR",
+      "synopsis": "Rose is a 2026 drama film directed by Markus Schleinzer, co-written with Alexander Brom. Set in the 17th century, it follows mysterious soldier Rose (Sandra H\u00FCller), a woman disguised as a man, who appears in a secluded Protestant village.",
+      "people": [
+        "Markus Schleinzer",
+        "Sandra H\u00FCller",
+        "Robert Gwisdek",
+        "Rainer Egger",
+        "Godehard Giese",
+        "Maria-Victoria Dragus"
+      ],
+      "trivia": [
+        {
+          "text": "The film had its world premiere at the main competition of the 76th Berlin International Film Festival on 15 February 2026, where it received critical acclaim and won the Silver Bear for Best Leading Performance for H\u00FCller.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Rose_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It was theatrically released in Austria on 17 April by Filmladen Filmverleih, and in Germany on 30 April by Piffl Medien.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Rose_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It was selected as the Austrian entry for Best International Feature Film at the 99th Academy Awards.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Rose_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rose_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q136458718",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 36592
+    },
+    {
       "id": "rrr-film",
       "title": "RRR (film)",
       "kind": "Movie",
@@ -25431,6 +26424,55 @@
         "Russian Doll (TV series)"
       ],
       "notability": 57904
+    },
+    {
+      "id": "sacred-jewel",
+      "title": "Sacred Jewel",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Action",
+        "Romance"
+      ],
+      "runtimeMinutes": 65,
+      "seasonCount": 1,
+      "synopsis": "Sacred Jewel (Korean: \uC2E0\uC758 \uAD6C\uC2AC) is an ongoing South Korean historical fantasy television series written by Jung Hyun-min, directed by Jung Dae-yoon, and starring Ahn Bo-hyun, Lee Sung-min, Ha Yoon-kyung, Claudia Kim and Yoon Kyun-sang. The series premiered on JTBC on December 5, 2026, and airs every Saturday and Sunday at 22:40 (KST).",
+      "people": [
+        "Ahn Bo-hyun",
+        "Lee Sung-min",
+        "Claudia Kim",
+        "Ha Yoon-kyung",
+        "Yoon Kyun-sang"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/648/1620421.jpg",
+      "trivia": [
+        {
+          "text": "Original network: JTBC.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131443249#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131443249#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 65 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131443249#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Jewel",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q131443249",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/91452/sacred-jewel",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 9180
     },
     {
       "id": "sailor-moon",
@@ -29342,6 +30384,60 @@
       "notability": 72449
     },
     {
+      "id": "sword-silence",
+      "title": "Sword \u0026 Silence",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "War",
+        "History"
+      ],
+      "runtimeMinutes": 70,
+      "seasonCount": 1,
+      "synopsis": "Sword \u0026 Silence (Korean: \uBB38\uBB34) is an ongoing South Korean historical drama television series written by Kim Ri-heon and Hong Jin-yi, directed by Kim Young-jo and Koo Sung-joon, and starring Lee Hyun-wook, Jang Hyuk, Park Sung-woong, Kim Kang-woo, Jung Woong-in, and Jo Sung-ha. The series follows King Munmu of Silla as he navigates devastating warfare, political turmoil, and formidable rivals like Yeon Gaesomun to achieve the historic unification of the Korean Peninsula.",
+      "people": [
+        "Lee Hyun-wook",
+        "Kim Kang-woo",
+        "Park Seong-ung",
+        "Jang Hyuk",
+        "Jung Woong-in"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617072.jpg",
+      "trivia": [
+        {
+          "text": "It premiered on KBS2 on November 14, 2026, and airs every Saturday and Sunday at 21:20 (KST).",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Sword_%26_Silence",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: KBS 2TV.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136539132#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136539132#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 70 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136539132#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sword_%26_Silence",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q136539132",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/89763/sword-silence",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 26310
+    },
+    {
       "id": "taare-zameen-par",
       "title": "Taare Zameen Par",
       "kind": "Movie",
@@ -29505,6 +30601,68 @@
         "Tangled"
       ],
       "notability": 121913
+    },
+    {
+      "id": "tantara",
+      "title": "Tantara",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "History",
+        "Drama",
+        "Romance"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Tantara (Korean: \uCC9C\uCC9C\uD788 \uAC15\uB82C\uD558\uAC8C) is an ongoing South Korean period drama television series written by Noh Hee-kyung, directed by Lee Yoon-jung, and starring Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won, and Lee Hanee. The series follows a group of ambitious individuals striving for success in a competitive and often unforgiving entertainment landscape of South Korean music industry between the 1960s and 1980s.",
+      "people": [
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Kim Seolhyun",
+        "Cha Seung-won",
+        "Lee Ha-nee",
+        "Lee Yoon-jung"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/649/1622955.jpg",
+      "trivia": [
+        {
+          "text": "It premiered on Netflix on December 11, 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tantara_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Lee Yoon-jung.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q132191008#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Noh Hee-kyung.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q132191008#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: Netflix.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q132191008#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q132191008#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tantara_(TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q132191008",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/89632/tantara",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Tantara (TV series)"
+      ],
+      "notability": 22875
     },
     {
       "id": "tarzan-1999-film",
@@ -29963,6 +31121,67 @@
       "notability": 70869
     },
     {
+      "id": "the-altruists",
+      "title": "The Altruists",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "Biography",
+        "Crime"
+      ],
+      "seasonCount": 1,
+      "synopsis": "The Altruists is a 2026 American television miniseries created by Graham Moore about the collapse of cryptocurrency exchange FTX. Julia Garner and Anthony Boyle star as Caroline Ellison and Sam Bankman-Fried respectively.",
+      "people": [
+        "Julia Garner",
+        "Anthony Boyle",
+        "Robin Weigert",
+        "Karan Soni",
+        "Paul Reiser",
+        "James Ponsoldt",
+        "Mairzee Almas"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630040.jpg",
+      "trivia": [
+        {
+          "text": "The Altruists was released on Netflix on November 19, 2026, and received positive reviews from critics.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Altruists",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by James Ponsoldt and Mairzee Almas.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q135470331#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Graham Moore.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q135470331#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Music by Alex Somers.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q135470331#P86",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: Netflix.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q135470331#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Altruists",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q135470331",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/85058/the-altruists",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 13321
+    },
+    {
       "id": "the-apartment",
       "title": "The Apartment",
       "kind": "Movie",
@@ -30409,6 +31628,50 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 49097
+    },
+    {
+      "id": "the-blue-road",
+      "title": "The Blue Road",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "seasonCount": 1,
+      "synopsis": "The Blue Road (Korean: \uD478\uB978\uAE38) is a 2026 South Korean\u2013Japanese crime thriller television series written and directed by Han Jun-hee with Cho Yu-jin as co-writer and starring Son Suk-ku, Eita Nagayama, Kim Shin-rok, Choi Sung-eun, and Jung Jae-young. Based on the 2002 Korean-Japanese manhwa Blue Road by Keishi Edogawa and Kwon Kaya, the series follows two detectives from South Korea and Japan who must form an alliance to track down a serial killer staging a campaign of murders across both countries.",
+      "people": [
+        "Son Seok-koo",
+        "Eita Nagayama",
+        "Jung Jae-young",
+        "Shin Rock, Kim",
+        "Choi Sung-eun"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610048.jpg",
+      "trivia": [
+        {
+          "text": "Produced by Shotcake, the series was filmed across four Asian countries.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Blue_Road_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Three of its eight episodes premiered in the On Screen section of the 31st Busan International Film Festival on October 7, 2026, before its global release on Netflix on November 20.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Blue_Road_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Blue_Road_(TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q137848943",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/89972/the-blue-road",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "The Blue Road (TV series)"
+      ],
+      "notability": 14576
     },
     {
       "id": "the-bodyguard-1992-film",
@@ -30998,6 +32261,45 @@
       "notability": 213806
     },
     {
+      "id": "the-debut-2026-film",
+      "title": "The Debut (2026 film)",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Music"
+      ],
+      "runtimeMinutes": 105,
+      "contentRating": "R",
+      "synopsis": "The Debut is a 2026 American musical comedy-drama film written, directed, and co-produced by Jesse Eisenberg. The film stars Julianne Moore as Mona Friedman, a New Jersey housewife who auditions for a part in a musical run by a strong-willed and enigmatic director (Paul Giamatti).",
+      "people": [
+        "Jesse Eisenberg",
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Halle Bailey",
+        "Havana Rose Liu",
+        "Bernadette Peters"
+      ],
+      "trivia": [
+        {
+          "text": "The film also stars Halle Bailey, Colton Ryan, Eisenberg, Bonnie Milligan, and Lilli Cooper, in supporting roles.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Debut_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The Debut premiered at the 53rd Telluride Film Festival on September 5, 2026, and was released in the United States by A24 in select theatres on December 11, 2026 and nationwide on December 24, 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Debut_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Debut_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q133885802",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 46238
+    },
+    {
       "id": "the-departed",
       "title": "The Departed",
       "kind": "Movie",
@@ -31434,6 +32736,61 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 77318
+    },
+    {
+      "id": "the-gallerist",
+      "title": "The Gallerist",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "runtimeMinutes": 94,
+      "contentRating": "NR",
+      "synopsis": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Br\u00FChl, Charli XCX, Youssef Kerkour, Zach Galifianakis, Da\u0027Vine Joy Randolph, and Catherine Zeta-Jones.",
+      "people": [
+        "Cathy Yan",
+        "Jenna Ortega",
+        "Da\u0027Vine Joy Randolph",
+        "Sterling K. Brown",
+        "Zach Galifianakis",
+        "Daniel Br\u00FChl",
+        "James Pedersen"
+      ],
+      "trivia": [
+        {
+          "text": "The film premiered at the 2026 Sundance Film Festival on January 24, 2026, and was theatrically released in the United States on December 4, 2026, by Roadside Attractions and Vertical and on streaming internationally by Netflix.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Gallerist_(film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Cathy Yan.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131381634#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Cathy Yan and James Pedersen.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131381634#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 94 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131381634#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Gallerist_(film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q131381634",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "The Gallerist (film)"
+      ],
+      "notability": 17921
     },
     {
       "id": "the-gilded-age",
@@ -33946,6 +35303,50 @@
       "notability": 69595
     },
     {
+      "id": "the-murder-of-jonbenet-ramsey",
+      "title": "The Murder of JonBen\u00E9t Ramsey",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Crime",
+        "Documentary",
+        "Drama"
+      ],
+      "seasonCount": 1,
+      "synopsis": "The Murder of JonBen\u00E9t Ramsey is an American true crime drama miniseries created by Harrison Query, Tommy Wallach, and Richard LaGravenese. It stars Melissa McCarthy and Clive Owen as Patsy and John Ramsey, before and after the murder of their daughter JonBen\u00E9t Ramsey.",
+      "people": [
+        "Melissa McCarthy",
+        "Clive Owen"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641915.jpg",
+      "trivia": [
+        {
+          "text": "It premiered on Netflix on December 10, 2026, and received mixed reviews from critics.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: Netflix.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134437778#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134437778#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q134437778",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/79407/the-murder-of-jonbenet-ramsey",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 16070
+    },
+    {
       "id": "the-namesake-film",
       "title": "The Namesake (film)",
       "kind": "Movie",
@@ -35106,6 +36507,47 @@
         "The Secret in Their Eyes"
       ],
       "notability": 39152
+    },
+    {
+      "id": "the-secret-lives-of-mormon-wives-orange-county",
+      "title": "The Secret Lives of Mormon Wives: Orange County",
+      "kind": "Series",
+      "year": 2024,
+      "genres": [
+        "Reality"
+      ],
+      "seasonCount": 5,
+      "synopsis": "The Secret Lives of Mormon Wives (also abbreviated SLOMW: Utah) is an American reality television series that premiered on September 6, 2024, on Hulu. The series follows a group of Utah-based TikTok influencers, known as \u0022MomTok\u0022, as they navigate their personal and professional lives.",
+      "people": [
+        "Taylor Frankie Paul",
+        "Whitney Leavitt",
+        "Demi Engemann",
+        "Jen Affleck",
+        "Mayci Neeley"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617311.jpg",
+      "trivia": [
+        {
+          "text": "Wikidata lists 5 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q130275193#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Filming location: Utah.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q130275193#P915",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Secret_Lives_of_Mormon_Wives",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q130275193",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/94768/the-secret-lives-of-mormon-wives-orange-county",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "The Secret Lives of Mormon Wives"
+      ],
+      "notability": 56901
     },
     {
       "id": "the-secret-of-kells",
@@ -37432,6 +38874,50 @@
       "notability": 43420
     },
     {
+      "id": "trinity-2026-tv-series",
+      "title": "Trinity (2026 TV series)",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Trinity is a military-techno-political thriller television series from Jed Mercurio, starring Richard Madden and Gugu Mbatha-Raw. It was released on Netflix on 1 December 2026 and received mixed reviews from critics.",
+      "people": [
+        "Jed Mercurio",
+        "Gugu Mbatha-Raw",
+        "Richard Madden"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/652/1631194.jpg",
+      "trivia": [
+        {
+          "text": "Created by Jed Mercurio.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136031855#P170",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Original network: Netflix.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136031855#P449",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136031855#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_(2026_TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q136031855",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/85583/trinity",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 25409
+    },
+    {
       "id": "true-detective",
       "title": "True Detective",
       "kind": "Series",
@@ -39053,6 +40539,58 @@
       "notability": 77517
     },
     {
+      "id": "women-on-trial-2026-film",
+      "title": "Women on Trial (2026 film)",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "Biography"
+      ],
+      "runtimeMinutes": 102,
+      "contentRating": "NR",
+      "synopsis": "Women on Trial (French: L\u0027Affaire Marie-Claire) is a 2026 French drama film written and directed by Lauriane Escaffre and Yvo Muller. It follows the Bobigny trial of 1972, in which teenager Marie-Claire Chevalier (Sa\u00FCl Benchetrit) was placed on trial for having an abortion after being raped by a classmate.",
+      "people": [
+        "Lauriane Escaffre",
+        "Yvonnick Muller",
+        "Charlotte Gainsbourg",
+        "C\u00E9cile de France",
+        "Gr\u00E9gory Gadebois",
+        "Farida Ouchani"
+      ],
+      "trivia": [
+        {
+          "text": "Women on Trial had its world premiere in the Special Screenings section of the 2026 Cannes Film Festival on 18 May, and was released in France on 4 November.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Women_on_Trial_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Lauriane Escaffre and Yvonnick Muller.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139620282#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Lauriane Escaffre and Yvonnick Muller.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139620282#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 102 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q139620282#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Women_on_Trial_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q139620282",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 9774
+    },
+    {
       "id": "wonder-woman-2017-film",
       "title": "Wonder Woman (2017 film)",
       "kind": "Movie",
@@ -39436,6 +40974,49 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 19686
+    },
+    {
+      "id": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Documentary"
+      ],
+      "runtimeMinutes": 174,
+      "contentRating": "R",
+      "synopsis": "You Can See Everything is a 2026 American documentary film directed and produced by Nathan Fielder and Lance Oppenheim. It follows businesswoman Elizabeth Holmes and her partner, Billy Evans, in the days leading up to and during Holmes\u0027s 11-year prison sentence for defrauding investors through her defunct blood test start-up company Theranos.",
+      "people": [
+        "Lance Oppenheim",
+        "Nathan Fielder",
+        "Amanda Seyfried",
+        "Christopher Abbott"
+      ],
+      "trivia": [
+        {
+          "text": "A24 distributed and co-produced the film.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The film premiered as a secret screening at the 53rd Telluride Film Festival on September 6, 2026, and was theatrically released on October 16.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Grossing $133.2 million against a $7 million production budget, You Can See Everything became the fifth highest-grossing documentary film of all time and spawned a cultural phenomenon in the North American media.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q141336617",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 106820
     },
     {
       "id": "young-sheldon",

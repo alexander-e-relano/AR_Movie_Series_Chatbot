@@ -89,7 +89,7 @@ public sealed class ChatSession(
         Changed?.Invoke();
         try
         {
-            var reply = brain.Reply(new ChatRequest
+            var reply = await brain.ReplyAsync(new ChatRequest
             {
                 Message = text,
                 SpoilersRevealed = preferences.SpoilersRevealed,

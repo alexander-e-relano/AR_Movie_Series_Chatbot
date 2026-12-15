@@ -32,6 +32,11 @@ jobs:
       - name: Test
         run: dotnet test Marquee.slnx --configuration Release --no-restore
 
+      - name: Inject Gemini key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/inject-gemini-key.py
+
       - name: Publish
         run: dotnet publish src/Marquee.App/Marquee.App.csproj --configuration Release --no-restore --output publish
 

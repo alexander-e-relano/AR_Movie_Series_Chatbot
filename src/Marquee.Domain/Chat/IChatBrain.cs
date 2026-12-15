@@ -6,4 +6,7 @@ namespace Marquee.Domain.Chat;
 public interface IChatBrain
 {
     ChatReply Reply(ChatRequest request);
+
+    Task<ChatReply> ReplyAsync(ChatRequest request, CancellationToken cancellationToken = default) =>
+        Task.FromResult(Reply(request));
 }

@@ -6,6 +6,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="seeds.txt" />
+    <EmbeddedResource Include="discovered-seeds.txt" />
   </ItemGroup>
 
   <PropertyGroup>

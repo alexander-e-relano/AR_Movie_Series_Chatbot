@@ -7,13 +7,41 @@ var output = args.FirstOrDefault(argument => !argument.StartsWith('-'))
 var cache = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", ".cache"));
 Directory.CreateDirectory(Path.GetDirectoryName(output)!);
 
-var seeds = SeedLoader.Load();
-Console.WriteLine($"Seeds: {seeds.Count}");
+var refresh = args.Any(argument => string.Equals(argument, "--refresh", StringComparison.OrdinalIgnoreCase));
+var seeds = SeedLoader.Load().ToList();
 using var http = new CachedHttp(cache);
+using var cancellation = new CancellationTokenSource();
+CatalogDocument? existing = null;
+if (File.Exists(output))
+{
+    await using var existingStream = File.OpenRead(output);
+    existing = await JsonSerializer.DeserializeAsync(existingStream, CatalogJsonContext.Default.CatalogDocument, cancellation.Token);
+}
+
+if (refresh)
+{
+    Console.WriteLine("Discovering recent films and series from Wikidata.");
+    var found = await RecentDiscovery.FindAsync(http, cancellation.Token);
+    var novel = RecentDiscovery.Novel(found, seeds, existing);
+    Console.WriteLine($"Recent titles not already on the shelf: {novel.Count}");
+    if (novel.Count > 0)
+    {
+        var discoveredPath = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "discovered-seeds.txt"));
+        Directory.CreateDirectory(Path.GetDirectoryName(discoveredPath)!);
+        await File.AppendAllLinesAsync(
+            discoveredPath,
+            novel.Select(seed => seed.Kind == TitleKind.Movie
+                ? $"M|{seed.WikipediaTitle}|{seed.CommonName}"
+                : $"S|{seed.WikipediaTitle}|{seed.CommonName}"),
+            cancellation.Token);
+        seeds.AddRange(novel);
+    }
+}
+
+Console.WriteLine($"Seeds: {seeds.Count}");
 var wikipedia = new WikipediaClient(http);
 var wikidata = new WikidataClient(http);
 var tvmaze = new TvmazeClient(http);
-using var cancellation = new CancellationTokenSource();
 
 var pages = await wikipedia.FetchAsync(seeds.Select(seed => seed.WikipediaTitle).ToArray(), cancellation.Token);
 var alternates = new List<(SeedTitle Seed, string Title)>();
@@ -35,7 +63,7 @@ if (alternates.Count > 0)
     var alternatePages = await wikipedia.FetchAsync(alternates.Select(item => item.Title).Distinct(StringComparer.OrdinalIgnoreCase).ToArray(), cancellation.Token);
     foreach (var (seed, title) in alternates)
     {
-        if (alternatePages.TryGetValue(title, out var page) && !page.Missing && (!pages.TryGetValue(seed.WikipediaTitle, out var existing) || existing.Missing))
+        if (alternatePages.TryGetValue(title, out var page) && !page.Missing && (!pages.TryGetValue(seed.WikipediaTitle, out var already) || already.Missing))
         {
             pages[seed.WikipediaTitle] = page with { RequestedTitle = seed.WikipediaTitle };
         }
@@ -136,17 +164,25 @@ for (var index = 0; index < seriesSeeds.Length; index++)
 
 var skipped = new List<string>();
 var entries = new CatalogAssembler().Build(seeds, pages, entities, labels, shows, skipped);
-entries.Sort((left, right) => string.Compare(left.Title, right.Title, StringComparison.OrdinalIgnoreCase));
-var document = new CatalogDocument
-{
-    GeneratedAt = DateTimeOffset.UtcNow,
-    Entries = entries.ToArray()
-};
+var document = existing is null
+    ? new CatalogDocument { GeneratedAt = DateTimeOffset.UtcNow, Entries = entries.OrderBy(entry => entry.Title, StringComparer.OrdinalIgnoreCase).ToArray() }
+    : CatalogMerge.Merge(existing, entries);
 var errors = CatalogValidator.Validate(document);
-await File.WriteAllTextAsync(output, JsonSerializer.Serialize(document, CatalogJsonContext.Default.CatalogDocument), cancellation.Token);
+if (existing is not null && CatalogMerge.SameShelf(existing, document))
+{
+    Console.WriteLine($"Shelf unchanged ({document.Entries.Length} entries).");
+}
+else if (errors.Count == 0)
+{
+    await File.WriteAllTextAsync(output, JsonSerializer.Serialize(document, CatalogJsonContext.Default.CatalogDocument), cancellation.Token);
+    Console.WriteLine($"Wrote {document.Entries.Length} entries to {output}");
+}
+else
+{
+    Console.WriteLine($"Refused to write an invalid shelf ({document.Entries.Length} entries).");
+}
 var skipPath = Path.Combine(cache, "skipped.txt");
 await File.WriteAllLinesAsync(skipPath, skipped, cancellation.Token);
-Console.WriteLine($"Wrote {entries.Count} entries to {output}");
 Console.WriteLine($"Skipped {skipped.Count}. Details: {skipPath}");
 if (errors.Count > 0)
 {

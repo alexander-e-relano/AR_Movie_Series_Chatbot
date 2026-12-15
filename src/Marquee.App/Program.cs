@@ -16,7 +16,10 @@ builder.Services.AddSingleton<ITitleCatalog>(sp => sp.GetRequiredService<Catalog
 builder.Services.AddSingleton<SimilarityRanker>();
 builder.Services.AddSingleton<IRecommendationEngine, RecommendationEngine>();
 builder.Services.AddSingleton<IntentParser>();
-builder.Services.AddSingleton<IChatBrain, RulesChatBrain>();
+builder.Services.AddSingleton<RulesChatBrain>();
+builder.Services.AddSingleton<IChatBrain>(sp => new SwitchingChatBrain(
+    sp.GetRequiredService<RulesChatBrain>(),
+    new HttpClient { Timeout = TimeSpan.FromSeconds(20) }));
 builder.Services.AddScoped<ViewerPreferences>();
 builder.Services.AddScoped<ChatSession>();
 builder.Services.AddScoped<TvmazeLookup>();

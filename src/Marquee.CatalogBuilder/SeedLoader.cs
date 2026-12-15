@@ -7,12 +7,27 @@ internal static class SeedLoader
 {
     public static IReadOnlyList<SeedTitle> Load()
     {
-        var resource = Assembly.GetExecutingAssembly().GetManifestResourceStream("Marquee.CatalogBuilder.seeds.txt")
-            ?? throw new InvalidOperationException("seeds.txt is not embedded.");
-        using var reader = new StreamReader(resource);
         var seeds = new List<SeedTitle>();
         var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        while (reader.ReadLine() is { } line)
+        Read("Marquee.CatalogBuilder.seeds.txt", required: true);
+        Read("Marquee.CatalogBuilder.discovered-seeds.txt", required: false);
+        return seeds;
+
+        void Read(string name, bool required)
+        {
+            var resource = Assembly.GetExecutingAssembly().GetManifestResourceStream(name);
+            if (resource is null)
+            {
+                if (required)
+                {
+                    throw new InvalidOperationException($"{name} is not embedded.");
+                }
+
+                return;
+            }
+
+            using var reader = new StreamReader(resource);
+            while (reader.ReadLine() is { } line)
         {
             var trimmed = line.Trim();
             if (trimmed.Length == 0 || trimmed.StartsWith('#'))
@@ -40,8 +55,7 @@ internal static class SeedLoader
 
             var common = parts.Length > 2 && !string.IsNullOrWhiteSpace(parts[2]) ? parts[2].Trim() : null;
             seeds.Add(new SeedTitle(title, kind, common));
+            }
         }
-
-        return seeds;
     }
 }
