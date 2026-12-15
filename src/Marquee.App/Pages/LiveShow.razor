@@ -1,0 +1,51 @@
+@page "/live/{ShowId:int}"
+
+<PageTitle>@(_entry?.Title ?? "Series") · Rita Marlowe</PageTitle>
+
+@if (_loading)
+{
+    <p>Checking TVmaze…</p>
+}
+else if (_entry is null)
+{
+    <h1>I don't know that series</h1>
+    <p>TVmaze didn't have a record I could show. <a href="discover">Back to the shelf</a>.</p>
+}
+else
+{
+    <article class="detail">
+        <p><a href="" >Ask Rita</a></p>
+        <div class="detail-hero">
+            <PosterBlock Title="@_entry.Title" Year="@_entry.Year" Url="@_entry.PosterUrl" KindLabel="Series" />
+            <div>
+                <h1>@_entry.Title</h1>
+                <p class="meta">@TitleText.Meta(_entry)</p>
+                <p class="genres">@string.Join(" · ", _entry.Genres)</p>
+                <p>@_entry.Synopsis</p>
+                @if (!string.IsNullOrWhiteSpace(_entry.TvmazeUrl))
+                {
+                    <p class="source-note">Not on my curated shelf. Record from <a href="@_entry.TvmazeUrl" target="_blank" rel="noopener noreferrer">TVmaze</a> (CC BY-SA).</p>
+                }
+            </div>
+        </div>
+        <section>
+            <h2>Trivia</h2>
+            <p>I don't have sourced trivia for this one, and I won't invent any.</p>
+        </section>
+    </article>
+}
+
+@code {
+    [Parameter] public int ShowId { get; set; }
+    [Inject] private TvmazeLookup Lookup { get; set; } = default!;
+
+    private TitleEntry? _entry;
+    private bool _loading = true;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        _loading = true;
+        _entry = await Lookup.GetAsync(ShowId);
+        _loading = false;
+    }
+}

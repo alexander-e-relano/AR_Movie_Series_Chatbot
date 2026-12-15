@@ -1,0 +1,9 @@
+bin/
+obj/
+.cache/
+publish/
+TestResults/
+*.user
+.vs/
+.idea/
+src/Marquee.App/wwwroot/data/catalog-skipped.txt

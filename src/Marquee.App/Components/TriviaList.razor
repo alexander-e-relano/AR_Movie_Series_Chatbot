@@ -1,0 +1,31 @@
+@if (Facts.Count == 0)
+{
+    <p>I don't know a sourced fact for this one, and I won't invent one.</p>
+}
+else
+{
+    <ul class="trivia">
+        @foreach (var fact in Facts)
+        {
+            <li>
+                @if (fact.Spoiler)
+                {
+                    <span class="badge adult">Spoiler</span>
+                }
+                @if (fact.SourceName == "Wikipedia")
+                {
+                    <q>@fact.Text</q>
+                }
+                else
+                {
+                    <span>@fact.Text</span>
+                }
+                <a class="source-link" href="@fact.SourceUrl" target="_blank" rel="noopener noreferrer">Source: @fact.SourceName</a>
+            </li>
+        }
+    </ul>
+}
+
+@code {
+    [Parameter] public IReadOnlyList<TriviaFact> Facts { get; set; } = [];
+}

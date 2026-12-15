@@ -1,0 +1,874 @@
+# kind|Wikipedia title|optional common name
+M|Citizen Kane
+M|Casablanca
+M|The Wizard of Oz (1939 film)
+M|Singin' in the Rain
+M|Some Like It Hot
+M|12 Angry Men (1957 film)
+M|Sunset Boulevard (film)
+M|Rear Window
+M|Vertigo (film)
+M|Psycho (1960 film)
+M|It's a Wonderful Life
+M|The Apartment
+M|North by Northwest
+M|Lawrence of Arabia (film)
+M|Dr. Strangelove
+M|2001: A Space Odyssey
+M|The Graduate
+M|Bonnie and Clyde (film)
+M|Butch Cassidy and the Sundance Kid
+M|The Godfather
+M|The Godfather Part II
+M|Chinatown (1974 film)
+M|Jaws (film)
+M|Taxi Driver
+M|Apocalypse Now
+M|Alien (film)
+M|Aliens (film)
+M|Star Wars (film)|Star Wars
+M|The Empire Strikes Back
+M|Return of the Jedi
+M|Raiders of the Lost Ark
+M|E.T. the Extra-Terrestrial
+M|Blade Runner
+M|The Shining (film)
+M|The Exorcist (film)
+M|Halloween (1978 film)
+M|Carrie (1976 film)
+M|The Thing (1982 film)
+M|A Nightmare on Elm Street
+M|Ghostbusters (1984 film)
+M|Back to the Future
+M|The Princess Bride (film)
+M|When Harry Met Sally...
+M|Die Hard
+M|The Terminator
+M|Terminator 2: Judgment Day
+M|Ferris Bueller's Day Off
+M|The Breakfast Club
+M|Stand by Me (film)
+M|The Goonies
+M|Labyrinth (1986 film)
+M|The NeverEnding Story (film)
+M|Who Framed Roger Rabbit
+M|Beetlejuice (1988 film)|Beetlejuice
+M|Heathers
+M|Do the Right Thing
+M|Jurassic Park (film)
+M|Schindler's List
+M|Pulp Fiction
+M|Forrest Gump
+M|The Shawshank Redemption
+M|The Silence of the Lambs (film)
+M|Goodfellas
+M|Fight Club (film)
+M|The Matrix
+M|The Sixth Sense
+M|Titanic (1997 film)
+M|Saving Private Ryan
+M|Fargo (1996 film)
+M|The Big Lebowski
+M|Groundhog Day (film)
+M|Clueless (film)
+M|10 Things I Hate About You
+M|Notting Hill (film)
+M|Four Weddings and a Funeral
+M|Pride & Prejudice (2005 film)
+M|Little Women (2019 film)
+M|Lady Bird (film)
+M|Booksmart
+M|Mean Girls
+M|Legally Blonde
+M|The Devil Wears Prada (film)
+M|Crazy Rich Asians (film)
+M|To All the Boys I've Loved Before
+M|About Time (2013 film)
+M|Love Actually
+M|The Holiday
+M|La La Land
+M|Whiplash (2014 film)
+M|The Social Network
+M|The Grand Budapest Hotel
+M|Moonrise Kingdom
+M|The Royal Tenenbaums
+M|Fantastic Mr. Fox (film)
+M|Isle of Dogs (film)
+M|Knives Out
+M|Glass Onion: A Knives Out Mystery
+M|Gone Girl (film)
+M|Zodiac (film)
+M|Prisoners (2013 film)
+M|Sicario (2015 film)
+M|Nightcrawler (film)
+M|The Departed
+M|Heat (1995 film)
+M|The Wolf of Wall Street (2013 film)
+M|Catch Me If You Can
+M|The Truman Show
+M|Eternal Sunshine of the Spotless Mind
+M|Her (2013 film)
+M|Lost in Translation (film)
+M|Before Sunrise
+M|Before Sunset
+M|Call Me by Your Name (film)
+M|Portrait of a Lady on Fire
+M|Past Lives (film)
+M|The Holdovers
+M|Everything Everywhere All at Once
+M|Parasite (2019 film)
+M|Get Out
+M|Us (2019 film)
+M|Nope (film)
+M|Mad Max: Fury Road
+M|Dune (2021 film)
+M|Dune: Part Two
+M|Arrival (film)
+M|Blade Runner 2049
+M|Ex Machina (film)
+M|The Martian (film)
+M|Gravity (2013 film)
+M|Interstellar (film)
+M|Inception
+M|The Prestige (film)
+M|Memento (film)
+M|The Dark Knight
+M|Batman Begins
+M|The Dark Knight Rises
+M|Dunkirk (2017 film)
+M|Oppenheimer (film)
+M|Tenet (film)
+M|Barbie (film)
+M|Poor Things (film)
+M|The Substance (film)
+M|Anora
+M|Conclave (film)
+M|The Brutalist
+M|A Real Pain
+M|Challengers (film)
+M|Top Gun
+M|Top Gun: Maverick
+M|Mission: Impossible (film)
+M|Mission: Impossible – Fallout
+M|John Wick (film)
+M|John Wick: Chapter 4
+M|Speed (1994 film)
+M|The Rock (film)
+M|Pirates of the Caribbean: The Curse of the Black Pearl
+M|The Mummy (1999 film)
+M|National Treasure (film)
+M|Iron Man (2008 film)
+M|The Avengers (2012 film)
+M|Black Panther (film)
+M|Guardians of the Galaxy (film)
+M|Thor: Ragnarok
+M|Captain America: The Winter Soldier
+M|Avengers: Infinity War
+M|Avengers: Endgame
+M|Spider-Man (2002 film)
+M|Spider-Man 2
+M|Spider-Man: Into the Spider-Verse
+M|Spider-Man: Across the Spider-Verse
+M|Spider-Man: No Way Home
+M|Wonder Woman (2017 film)
+M|Logan (film)
+M|Deadpool (film)
+M|Joker (2019 film)
+M|The Batman (film)
+M|Superman (1978 film)
+M|Batman (1989 film)
+M|Gladiator (2000 film)
+M|The Lord of the Rings: The Fellowship of the Ring
+M|The Lord of the Rings: The Two Towers
+M|The Lord of the Rings: The Return of the King
+M|Harry Potter and the Philosopher's Stone (film)
+M|Harry Potter and the Chamber of Secrets (film)
+M|Harry Potter and the Prisoner of Azkaban (film)
+M|Harry Potter and the Goblet of Fire (film)
+M|Harry Potter and the Order of the Phoenix (film)
+M|Harry Potter and the Half-Blood Prince (film)
+M|Harry Potter and the Deathly Hallows – Part 1
+M|Harry Potter and the Deathly Hallows – Part 2
+M|The Hunger Games (film)
+M|The Hunger Games: Catching Fire
+M|Twilight (2008 film)
+M|The Fault in Our Stars (film)
+M|The Perks of Being a Wallflower (film)
+M|Dead Poets Society
+M|Hidden Figures
+M|The Imitation Game
+M|The Theory of Everything (2014 film)
+M|A Beautiful Mind (film)
+M|Spotlight (film)
+M|All the President's Men (film)
+M|The Big Short (film)
+M|Moneyball (film)
+M|Ford v Ferrari
+M|Rush (2013 film)
+M|Remember the Titans
+M|A League of Their Own
+M|Field of Dreams
+M|The Sandlot
+M|Rocky
+M|Creed (film)
+M|Bend It Like Beckham
+M|Million Dollar Baby
+M|The Blind Side (film)
+M|Warrior (2011 film)
+M|Toy Story
+M|Toy Story 2
+M|Toy Story 3
+M|Toy Story 4
+M|Finding Nemo
+M|Finding Dory
+M|The Incredibles
+M|Incredibles 2
+M|Monsters, Inc.
+M|Ratatouille (film)
+M|WALL-E
+M|Up (2009 film)
+M|Inside Out (2015 film)
+M|Inside Out 2
+M|Coco (2017 film)
+M|Soul (2021 film)
+M|Luca (2021 film)
+M|Turning Red
+M|Encanto (film)
+M|Moana (2016 film)
+M|Frozen (2013 film)
+M|Frozen II
+M|Tangled (2010 film)
+M|Zootopia
+M|Big Hero 6 (film)
+M|Wreck-It Ralph
+M|Brave (2012 film)
+M|The Lego Movie
+M|How to Train Your Dragon (film)
+M|Shrek
+M|Shrek 2
+M|Paddington (film)
+M|Paddington 2
+M|The Mitchells vs. the Machines
+M|Klaus (film)
+M|Guillermo del Toro's Pinocchio
+M|Wolfwalkers
+M|Song of the Sea
+M|The Secret of Kells
+M|The Lion King
+M|Beauty and the Beast (1991 film)
+M|Aladdin (1992 Disney film)
+M|The Little Mermaid (1989 film)
+M|Mulan (1998 film)
+M|Snow White and the Seven Dwarfs (1937 film)
+M|Cinderella (1950 film)
+M|Sleeping Beauty (1959 film)
+M|One Hundred and One Dalmatians
+M|Lady and the Tramp
+M|Peter Pan (1953 film)
+M|Alice in Wonderland (1951 film)
+M|The Jungle Book (1967 film)
+M|Bambi
+M|Pinocchio (1940 film)
+M|Dumbo (1941 film)
+M|Fantasia (1940 film)
+M|Hercules (1997 film)
+M|Tarzan (1999 film)
+M|Lilo & Stitch
+M|The Emperor's New Groove
+M|The Princess and the Frog
+M|Pocahontas (1995 film)
+M|The Hunchback of Notre Dame (1996 film)
+M|The Iron Giant
+M|Coraline (film)
+M|The Nightmare Before Christmas
+M|Kubo and the Two Strings
+M|ParaNorman
+M|Raya and the Last Dragon
+M|Elemental (2023 film)
+M|The Wild Robot
+M|Flow (2024 animated film)
+M|Spirited Away
+M|My Neighbor Totoro
+M|Princess Mononoke
+M|Howl's Moving Castle (film)
+M|Kiki's Delivery Service
+M|Castle in the Sky
+M|Nausicaä of the Valley of the Wind (film)
+M|Porco Rosso
+M|Ponyo
+M|The Wind Rises
+M|The Boy and the Heron
+M|The Tale of the Princess Kaguya
+M|Whisper of the Heart
+M|When Marnie Was There
+M|From Up on Poppy Hill
+M|The Secret World of Arrietty
+M|Grave of the Fireflies
+M|Your Name (film)
+M|Weathering with You
+M|Suzume (film)
+M|A Silent Voice (film)
+M|Wolf Children
+M|The Girl Who Leapt Through Time (2006 film)
+M|Summer Wars
+M|Paprika (2006 film)
+M|Perfect Blue
+M|Millennium Actress
+M|Tokyo Godfathers
+M|Akira (1988 film)
+M|Ghost in the Shell (1995 film)
+M|Mirai (film)
+M|Belle (2021 film)
+M|Pan's Labyrinth
+M|Amélie
+M|Cinema Paradiso
+M|Life Is Beautiful
+M|The Intouchables
+M|Amour (2012 film)
+M|The Lives of Others
+M|Run Lola Run
+M|Good Bye, Lenin!
+M|Crouching Tiger, Hidden Dragon
+M|In the Mood for Love
+M|Chungking Express
+M|Seven Samurai
+M|Rashomon
+M|Train to Busan
+M|The Handmaiden
+M|Decision to Leave
+M|Memories of Murder
+M|Oldboy (2003 film)
+M|City of God (2002 film)
+M|Roma (2018 film)
+M|The Motorcycle Diaries (film)
+M|Y tu mamá también
+M|Amores perros
+M|The Secret in Their Eyes (2009 film)
+M|Central Station (1998 film)
+M|Wild Tales (film)
+M|Slumdog Millionaire
+M|Lagaan
+M|3 Idiots
+M|Dangal (film)
+M|PK (film)
+M|Queen (2014 film)
+M|Andhadhun
+M|Gully Boy
+M|Zindagi Na Milegi Dobara
+M|Dilwale Dulhania Le Jayenge
+M|The Lunchbox
+M|RRR (film)
+M|Baahubali: The Beginning
+M|Baahubali 2: The Conclusion
+M|Monsoon Wedding
+M|Gandhi (film)
+M|Persepolis (film)
+M|Waltz with Bashir
+M|The Red Turtle
+M|Flee (film)
+M|My Octopus Teacher
+M|Free Solo
+M|Won't You Be My Neighbor?
+M|Summer of Soul (...Or, When the Revolution Could Not Be Televised)|Summer of Soul
+M|20 Feet from Stardom
+M|Searching for Sugar Man
+M|Jiro Dreams of Sushi
+M|Apollo 11 (2019 film)
+M|March of the Penguins
+M|Icarus (2017 film)
+M|13th (film)
+M|Hoop Dreams
+M|Stop Making Sense
+M|Amy (2015 film)
+M|Super Size Me
+M|Man on Wire
+M|Grizzly Man
+M|Blackfish (film)
+M|Citizenfour
+M|The Act of Killing
+M|Bowling for Columbine
+M|Roger & Me
+M|Harlan County, USA
+M|Grey Gardens
+M|Paris Is Burning (film)
+M|The Thin Blue Line (1988 film)
+M|Woodstock (film)
+M|Buena Vista Social Club (film)
+M|What Happened, Miss Simone?
+M|Moonage Daydream
+M|Apollo 13 (film)
+M|Contact (1997 American film)
+M|First Man (film)
+M|October Sky
+M|The Right Stuff (film)
+M|A Few Good Men
+M|Good Will Hunting
+M|The Green Mile (film)
+M|Cast Away
+M|Philadelphia (film)
+M|Rain Man
+M|Kramer vs. Kramer
+M|Ordinary People
+M|Terms of Endearment
+M|Steel Magnolias
+M|Fried Green Tomatoes
+M|The Help (film)
+M|The Color Purple (1985 film)
+M|Moonlight (2016 film)
+M|If Beale Street Could Talk (film)
+M|Selma (film)
+M|Malcolm X (1992 film)
+M|Judas and the Black Messiah
+M|One Night in Miami...
+M|King Richard (film)
+M|The Color Purple (2023 film)
+M|Boyz n the Hood
+M|Friday (1995 film)
+M|Coming to America
+M|The Nutty Professor (1996 film)
+M|Sister Act
+M|The Bodyguard (1992 film)
+M|Waiting to Exhale
+M|Love & Basketball
+M|Brown Sugar (2002 film)
+M|The Photograph (2020 film)
+M|Queen & Slim
+M|Little Miss Sunshine
+M|Juno (film)
+M|The Farewell (2019 film)
+M|Minari (film)
+M|The Joy Luck Club (film)
+M|Eat Drink Man Woman
+M|Yi Yi
+M|A Brighter Summer Day
+M|Happy Together (1997 film)
+M|Fallen Angels (1995 film)
+M|Infernal Affairs
+M|Hero (2002 film)
+M|House of Flying Daggers
+M|Kung Fu Hustle
+M|Shaolin Soccer
+M|Ip Man (film)
+M|Enter the Dragon
+M|Police Story (1985 film)
+M|Drunken Master
+M|The Grandmaster (film)
+M|Ash Is Purest White
+M|Long Day's Journey into Night (2018 film)
+M|An Elephant Sitting Still
+M|So Long, My Son
+M|Shang-Chi and the Legend of the Ten Rings
+M|Joy Ride (2023 film)
+M|The Namesake (film)
+M|Bride and Prejudice
+M|Devdas (2002 Hindi film)
+M|Kabhi Khushi Kabhie Gham
+M|Kal Ho Naa Ho
+M|Swades
+M|Rang De Basanti
+M|Taare Zameen Par
+M|Barfi!
+M|Kahaani
+M|Piku
+M|Pink (2016 film)
+M|Article 15 (film)
+M|Drishyam (2015 film)
+M|Kumbalangi Nights
+M|Jalikattu
+M|The Great Indian Kitchen
+M|Super Deluxe (film)
+M|96 (film)
+M|Jai Bhim (film)
+M|Sarpatta Parambarai
+M|Kantara (film)
+M|K.G.F: Chapter 1
+M|K.G.F: Chapter 2
+M|Pushpa: The Rise
+M|Sita Ramam
+M|Hi Nanna
+M|Premam
+M|Bangalore Days
+M|Charlie (2015 Malayalam film)
+M|Uyare
+M|Jaya Jaya Jaya Jaya Hey
+M|2018 (film)
+M|Manjummel Boys
+M|Aavesham
+M|Kishkindha Kaandam
+M|Premalu
+M|ARM (film)
+M|Lubber Pandhu
+M|Meiyazhagan
+M|Amaran (2024 film)
+M|Lucky Baskhar
+S|The Sopranos
+S|The Wire
+S|Breaking Bad
+S|Better Call Saul
+S|Mad Men
+S|Game of Thrones
+S|House of the Dragon
+S|The Crown (TV series)|The Crown
+S|The Office (American TV series)|The Office
+S|The Office (British TV series)|The Office (UK)
+S|Parks and Recreation
+S|The Good Place
+S|Brooklyn Nine-Nine
+S|Friends
+S|Seinfeld
+S|Frasier
+S|Cheers
+S|The Simpsons
+S|Futurama
+S|Bob's Burgers
+S|King of the Hill
+S|Avatar: The Last Airbender
+S|The Legend of Korra
+S|Gravity Falls
+S|Steven Universe
+S|Adventure Time
+S|Over the Garden Wall
+S|Rick and Morty
+S|BoJack Horseman
+S|Arcane (TV series)|Arcane
+S|Blue Eye Samurai
+S|Castlevania (TV series)|Castlevania
+S|Cyberpunk: Edgerunners
+S|Bluey (2018 TV series)|Bluey
+S|Stranger Things
+S|Dark (2017 TV series)|Dark
+S|Black Mirror
+S|Twin Peaks
+S|The X-Files
+S|Buffy the Vampire Slayer
+S|Firefly (TV series)|Firefly
+S|Battlestar Galactica (2004 TV series)|Battlestar Galactica
+S|The Expanse (TV series)|The Expanse
+S|Star Trek: The Next Generation
+S|Star Trek: The Original Series
+S|Star Trek: Deep Space Nine
+S|Star Trek: Strange New Worlds
+S|The Mandalorian
+S|Andor (TV series)|Andor
+S|WandaVision
+S|Loki (TV series)|Loki
+S|The Bear (TV series)|The Bear
+S|Ted Lasso
+S|Schitt's Creek
+S|Fleabag
+S|The Marvelous Mrs. Maisel
+S|Gilmore Girls
+S|Friday Night Lights (TV series)|Friday Night Lights
+S|This Is Us
+S|Modern Family
+S|Arrested Development
+S|30 Rock
+S|Community (TV series)|Community
+S|The IT Crowd
+S|What We Do in the Shadows (TV series)|What We Do in the Shadows
+S|Only Murders in the Building
+S|Sherlock (TV series)|Sherlock
+S|Broadchurch
+S|Happy Valley (TV series)|Happy Valley
+S|Line of Duty
+S|True Detective
+S|Mare of Easttown
+S|Chernobyl (miniseries)|Chernobyl
+S|Band of Brothers (miniseries)|Band of Brothers
+S|The Pacific (miniseries)|The Pacific
+S|The Queen's Gambit (miniseries)|The Queen's Gambit
+S|Watchmen (TV series)|Watchmen
+S|The Boys (TV series)|The Boys
+S|The Umbrella Academy (TV series)|The Umbrella Academy
+S|Invincible (TV series)|Invincible
+S|The Witcher (TV series)|The Witcher
+S|The Last of Us (TV series)|The Last of Us
+S|Fallout (American TV series)|Fallout
+S|Shōgun (2024 TV series)|Shōgun
+S|Wednesday (TV series)|Wednesday
+S|House (TV series)|House
+S|Grey's Anatomy
+S|ER (TV series)|ER
+S|Scrubs (TV series)|Scrubs
+S|The West Wing
+S|Veep
+S|Succession (TV series)|Succession
+S|The White Lotus
+S|Ozark (TV series)|Ozark
+S|Narcos
+S|Peaky Blinders
+S|Boardwalk Empire
+S|Deadwood (TV series)|Deadwood
+S|Justified
+S|Yellowstone (American TV series)|Yellowstone
+S|The Last Kingdom
+S|Vikings (2013 TV series)|Vikings
+S|Downton Abbey
+S|Bridgerton
+S|The Great British Bake Off
+S|Queer Eye (2018 TV series)|Queer Eye
+S|Planet Earth (2006 TV series)|Planet Earth
+S|Planet Earth II
+S|Blue Planet II
+S|Our Planet
+S|Cosmos: A Spacetime Odyssey
+S|Abbott Elementary
+S|Hacks (TV series)|Hacks
+S|The Righteous Gemstones
+S|Barry (TV series)|Barry
+S|Atlanta (TV series)|Atlanta
+S|Reservation Dogs
+S|Insecure (TV series)|Insecure
+S|Pose (TV series)|Pose
+S|I May Destroy You
+S|Derry Girls
+S|Sex Education (TV series)|Sex Education
+S|Heartstopper (TV series)|Heartstopper
+S|Never Have I Ever
+S|Jane the Virgin
+S|Crazy Ex-Girlfriend (TV series)|Crazy Ex-Girlfriend
+S|Russian Doll (TV series)|Russian Doll
+S|Severance (TV series)|Severance
+S|Silo (TV series)|Silo
+S|Foundation (TV series)|Foundation
+S|For All Mankind (TV series)|For All Mankind
+S|Lost (TV series)|Lost
+S|Alias (TV series)|Alias
+S|24 (TV series)|24
+S|Prison Break
+S|Money Heist
+S|Squid Game
+S|Crash Landing on You
+S|Extraordinary Attorney Woo
+S|It's Okay to Not Be Okay
+S|Hospital Playlist
+S|Reply 1988
+S|Kingdom (South Korean TV series)|Kingdom
+S|Signal (South Korean TV series)|Signal
+S|The Glory (TV series)|The Glory
+S|All of Us Are Dead
+S|Sweet Home (TV series)|Sweet Home
+S|Guardian: The Lonely and Great God
+S|Hometown Cha-Cha-Cha
+S|Business Proposal (TV series)|Business Proposal
+S|Vincenzo (TV series)|Vincenzo
+S|Itaewon Class
+S|Start-Up (South Korean TV series)|Start-Up
+S|Twenty-Five Twenty-One
+S|Our Beloved Summer
+S|Queen of Tears
+S|Lovely Runner
+S|Moving (2023 TV series)|Moving
+S|Alchemy of Souls
+S|Fullmetal Alchemist: Brotherhood
+S|Death Note
+S|Attack on Titan (TV series)|Attack on Titan
+S|Demon Slayer: Kimetsu no Yaiba
+S|Spy × Family
+S|Jujutsu Kaisen
+S|My Hero Academia
+S|Hunter × Hunter (2011 TV series)|Hunter × Hunter
+S|Cowboy Bebop
+S|Samurai Champloo
+S|Neon Genesis Evangelion
+S|Steins;Gate
+S|Mob Psycho 100
+S|One-Punch Man
+S|Haikyu!!
+S|Frieren
+S|Delicious in Dungeon
+S|Pluto (TV series)|Pluto
+S|Odd Taxi
+S|Ranking of Kings
+S|Vinland Saga (TV series)|Vinland Saga
+S|Monster (2004 TV series)|Monster
+S|Naruto
+S|One Piece
+S|Dragon Ball Z
+S|Sailor Moon (TV series)|Sailor Moon
+S|Fruits Basket (2019 TV series)|Fruits Basket
+S|Laid-Back Camp
+S|March Comes In like a Lion (TV series)|March Comes In like a Lion
+S|Violet Evergarden (TV series)|Violet Evergarden
+S|A Place Further than the Universe
+S|Keep Your Hands Off Eizouken!
+S|Barakamon
+S|K-On!
+S|Nichijou
+S|Aggretsuko
+S|Beastars
+S|Great Pretender (TV series)|Great Pretender
+S|Carole & Tuesday
+S|Sonny Boy (TV series)|Sonny Boy
+S|The Tatami Galaxy
+S|Ping Pong (TV series)|Ping Pong the Animation
+S|Mushishi
+S|Natsume's Book of Friends
+S|Silver Spoon (TV series)|Silver Spoon
+S|Space Brothers (TV series)|Space Brothers
+S|Dr. Stone
+S|Cells at Work!
+S|The Apothecary Diaries
+S|Dandadan
+S|The Elusive Samurai
+S|Oshi no Ko
+S|Bocchi the Rock!
+S|Skip and Loafer
+S|Insomniacs After School
+S|My Dress-Up Darling
+S|Horimiya
+S|Wotakoi: Love Is Hard for Otaku
+S|Kaguya-sama: Love Is War
+S|Toradora!
+S|Clannad (2007 TV series)|Clannad
+S|Anohana: The Flower We Saw That Day
+S|Your Lie in April
+S|Erased (2016 TV series)|Erased
+S|Paranoia Agent
+S|Code Geass
+S|Psycho-Pass
+S|Ghost in the Shell: Stand Alone Complex
+S|Trigun (1998 TV series)|Trigun
+S|Trigun Stampede
+S|Space Dandy
+S|Kill la Kill
+S|Gurren Lagann
+S|FLCL
+S|Serial Experiments Lain
+S|Texhnolyze
+S|Haibane Renmei
+S|Shirobako
+S|Bakuman (TV series)|Bakuman
+S|Hikaru no Go (TV series)|Hikaru no Go
+S|Chihayafuru
+S|Yuri on Ice
+S|Free! (TV series)|Free!
+S|Run with the Wind
+S|Hajime no Ippo
+S|Initial D
+S|Captain Tsubasa (2018 TV series)|Captain Tsubasa
+S|Slam Dunk (TV series)|Slam Dunk
+S|Prince of Tennis
+S|Kuroko's Basketball
+S|Blue Lock
+S|Ao Ashi
+S|Diamond no Ace
+S|Major (Japanese TV series)|Major
+S|Eyeshield 21
+S|One Outs
+S|Baby Steps (TV series)|Baby Steps
+S|3-gatsu no Lion
+S|Gin no Saji
+S|Moyashimon
+S|Bartender (2006 TV series)|Bartender
+S|Wakakozake
+S|Isekai Izakaya
+S|Food Wars!: Shokugeki no Soma
+S|Yakitate!! Japan
+S|Sweetness and Lightning
+S|Today's Menu for the Emiya Family
+S|Restaurant to Another World
+S|Campfire Cooking in Another World
+S|Super Cub (TV series)|Super Cub
+S|Kino's Journey
+S|Flying Witch
+S|Non Non Biyori
+S|Is the Order a Rabbit?
+S|Hidamari Sketch
+S|Azumanga Daioh
+S|Lucky Star (manga)
+S|Daily Lives of High School Boys
+S|Gekkan Shoujo Nozaki-kun
+S|My Love Story!!
+S|Kimi ni Todoke
+S|Ouran High School Host Club
+S|Skip Beat!
+S|Nana (TV series)|Nana
+S|Paradise Kiss
+S|Honey and Clover
+S|Nodame Cantabile
+S|Kids on the Slope
+S|Beck (manga)
+S|Given (TV series)|Given
+S|Hibike! Euphonium
+S|Sound! Euphonium
+S|Liz and the Blue Bird
+S|The Cat Returns
+S|Doctor Who
+S|Torchwood
+S|Luther (TV series)|Luther
+S|Killing Eve
+S|Bodyguard (British TV series)|Bodyguard
+S|The Night Of
+S|Fargo (TV series)|Fargo
+S|The Leftovers
+S|Station Eleven (miniseries)|Station Eleven
+S|The Terror (TV series)|The Terror
+S|Sharp Objects (miniseries)|Sharp Objects
+S|Big Little Lies (TV series)|Big Little Lies
+S|The Night Manager (British TV series)|The Night Manager
+S|Slow Horses
+S|Shrinking (TV series)|Shrinking
+S|Superstore (TV series)|Superstore
+S|New Girl
+S|How I Met Your Mother
+S|The Big Bang Theory
+S|Young Sheldon
+S|Kim's Convenience
+S|Letterkenny
+S|Mythic Quest
+S|Silicon Valley (TV series)|Silicon Valley
+S|Halt and Catch Fire
+S|Mr. Robot
+S|Person of Interest (TV series)|Person of Interest
+S|Fringe (TV series)|Fringe
+S|Orphan Black
+S|Sense8
+S|The OA
+S|Devs (TV series)|Devs
+S|Maniac (miniseries)|Maniac
+S|The Twilight Zone (1959 TV series)|The Twilight Zone
+S|Alfred Hitchcock Presents
+S|Tales from the Crypt (TV series)|Tales from the Crypt
+S|Are You Afraid of the Dark?
+S|Ghosts (2019 BBC TV series)|Ghosts
+S|Pushing Daisies
+S|Veronica Mars
+S|Nancy Drew (TV series)|Nancy Drew
+S|Pretty Little Liars
+S|Gossip Girl
+S|The O.C.
+S|Dawson's Creek
+S|One Tree Hill (TV series)|One Tree Hill
+S|Glee (TV series)|Glee
+S|GLOW (TV series)|GLOW
+S|Physical (TV series)|Physical
+S|Queen Charlotte: A Bridgerton Story
+S|The Gilded Age (TV series)|The Gilded Age
+S|Call the Midwife
+S|All Creatures Great and Small (2020 TV series)|All Creatures Great and Small
+S|Doc Martin
+S|Father Brown (2013 TV series)|Father Brown
+S|Death in Paradise (TV series)|Death in Paradise
+S|Midsomer Murders
+S|Agatha Christie's Poirot
+S|Miss Marple
+S|Columbo
+S|Murder, She Wrote
+S|Monk (TV series)|Monk
+S|Psych (TV series)|Psych
+S|The Mentalist
+S|Bones (TV series)|Bones
+S|Castle (TV series)|Castle
+S|Elementary (TV series)|Elementary
+S|Poker Face (TV series)|Poker Face
+S|Elsbeth (TV series)|Elsbeth
+S|The Afterparty
+S|Dead Like Me
+S|Wonderfalls
+S|Joan of Arcadia
+S|Six Feet Under
+S|Oz (TV series)|Oz
+S|The Shield
+S|Sons of Anarchy
+S|Narcos: Mexico

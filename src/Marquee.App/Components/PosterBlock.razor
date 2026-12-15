@@ -1,0 +1,29 @@
+<div class="poster" style="@($"--hue: {PosterStyle.Hue(Title)}")">
+    @if (!string.IsNullOrWhiteSpace(Url) && !_failed)
+    {
+        <img class="poster-img" src="@Url" alt="@Alt" @onerror="Fail" />
+    }
+    else
+    {
+        <div class="poster-fallback" role="img" aria-label="@Alt">
+            <span class="poster-kicker">@KindLabel</span>
+            <span class="poster-title">@Title</span>
+            @if (Year >= 1888)
+            {
+                <span class="poster-year">@Year</span>
+            }
+        </div>
+    }
+</div>
+
+@code {
+    [Parameter, EditorRequired] public string Title { get; set; } = "";
+    [Parameter] public int Year { get; set; }
+    [Parameter] public string? Url { get; set; }
+    [Parameter] public string KindLabel { get; set; } = "Feature";
+
+    private bool _failed;
+    private string Alt => $"Poster for {Title}";
+
+    private void Fail() => _failed = true;
+}

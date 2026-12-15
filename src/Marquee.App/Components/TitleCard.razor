@@ -1,0 +1,30 @@
+<article class="title-card">
+    <a href="@TitleText.Href(Entry)">
+        <PosterBlock Title="@Entry.Title" Year="@Entry.Year" Url="@Entry.PosterUrl" KindLabel="@(Entry.Kind == TitleKind.Movie ? "Movie" : "Series")" />
+    </a>
+    <div>
+        <h3><a href="@TitleText.Href(Entry)">@Entry.Title</a></h3>
+        <p class="meta">
+            @TitleText.Meta(Entry)
+            @if (!string.IsNullOrWhiteSpace(Entry.ContentRating))
+            {
+                <span class="badge @(ContentRatings.IsAdult(Entry.ContentRating) ? "adult" : "")">@Entry.ContentRating</span>
+            }
+        </p>
+        <p class="genres">@string.Join(" · ", Entry.Genres)</p>
+        @if (ShowSynopsis)
+        {
+            <p class="clamp">@Entry.Synopsis</p>
+        }
+        @if (MoreLike.HasDelegate)
+        {
+            <button type="button" class="btn" @onclick="() => MoreLike.InvokeAsync(Entry)">More like this</button>
+        }
+    </div>
+</article>
+
+@code {
+    [Parameter, EditorRequired] public TitleEntry Entry { get; set; } = default!;
+    [Parameter] public bool ShowSynopsis { get; set; } = true;
+    [Parameter] public EventCallback<TitleEntry> MoreLike { get; set; }
+}

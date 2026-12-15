@@ -1,0 +1,176 @@
+using Marquee.Domain.Catalog;
+using Marquee.Domain.Recommend;
+
+namespace Marquee.Domain.Chat;
+
+public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine engine, IntentParser parser) : IChatBrain
+{
+    public ChatReply Reply(ChatRequest request)
+    {
+        var intent = parser.Parse(request.Message);
+        var includeAdult = request.IncludeAdult || intent.IncludeAdult;
+        intent = intent with { IncludeAdult = includeAdult };
+        return intent.Kind switch
+        {
+            IntentKind.Help => Text(IntentKind.Help, ReplyTemplates.Help()),
+            IntentKind.Greeting => Text(IntentKind.Greeting, ReplyTemplates.Greeting(request.Message)),
+            IntentKind.OffTopic => new ChatReply
+            {
+                Intent = IntentKind.OffTopic,
+                IsRedirect = true,
+                Text = ReplyTemplates.Redirect(request.Message)
+            },
+            IntentKind.RevealSpoilers => Text(IntentKind.RevealSpoilers, ReplyTemplates.Reveal(request.SpoilersRevealed)),
+            IntentKind.RandomFact => RandomFact(request),
+            IntentKind.MoreLike => MoreLike(request, intent),
+            IntentKind.AboutTitle => About(request, intent),
+            IntentKind.Trivia => Trivia(request, intent),
+            IntentKind.Recommend or IntentKind.More => Recommend(request, intent),
+            _ => Text(IntentKind.Help, ReplyTemplates.Help())
+        };
+    }
+
+    private ChatReply Recommend(ChatRequest request, ParsedIntent intent)
+    {
+        var query = ToQuery(intent, request.ShownTitleIds);
+        var result = engine.Recommend(query, 4);
+        if (result.Titles.Count == 0)
+        {
+            return new ChatReply
+            {
+                Intent = intent.Kind,
+                KnowsAnswer = false,
+                AdultTitlesHidden = result.AdultTitlesHidden,
+                Text = result.AdultTitlesHidden
+                    ? "I don't know a match I can hand you without going into the adult aisle. Ask for something R-rated or TV-MA if that's what you want."
+                    : ReplyTemplates.NoMatch(request.Message)
+            };
+        }
+
+        return new ChatReply
+        {
+            Intent = intent.Kind,
+            Text = ReplyTemplates.Recommend(request.Message, intent.Mood, result.AdultTitlesHidden),
+            Titles = result.Titles.ToArray(),
+            AdultTitlesHidden = result.AdultTitlesHidden
+        };
+    }
+
+    private ChatReply MoreLike(ChatRequest request, ParsedIntent intent)
+    {
+        var seed = catalog.FindBestTitle(intent.TitleQuery ?? "");
+        if (seed is null)
+        {
+            return Unknown(intent.Kind, intent.TitleQuery, request.Message);
+        }
+
+        var includeAdult = intent.IncludeAdult || ContentRatings.IsAdult(seed.ContentRating);
+        var matches = engine.MoreLike(seed, ToQuery(intent, request.ShownTitleIds) with { IncludeAdult = includeAdult }, 4);
+        return new ChatReply
+        {
+            Intent = IntentKind.MoreLike,
+            Text = matches.Count == 0
+                ? $"I know {seed.Title}, and I don't know a close neighbor that fits the rest of that."
+                : ReplyTemplates.MoreLike(request.Message, seed.Title),
+            Titles = matches.ToArray(),
+            KnowsAnswer = true
+        };
+    }
+
+    private ChatReply About(ChatRequest request, ParsedIntent intent)
+    {
+        var title = catalog.FindBestTitle(intent.TitleQuery ?? "");
+        if (title is null)
+        {
+            return Unknown(IntentKind.AboutTitle, intent.TitleQuery, request.Message);
+        }
+
+        var (synopsis, _) = SpoilerGuard.Partition(title.Synopsis);
+        if (string.IsNullOrWhiteSpace(synopsis))
+        {
+            synopsis = "I have this one, but the summary on the card isn't safe to read out loud.";
+        }
+
+        return new ChatReply
+        {
+            Intent = IntentKind.AboutTitle,
+            Text = ReplyTemplates.About(request.Message, title, synopsis),
+            Titles = [title],
+            Facts = VisibleFacts(title, request.SpoilersRevealed).Take(2).ToArray()
+        };
+    }
+
+    private ChatReply Trivia(ChatRequest request, ParsedIntent intent)
+    {
+        var title = catalog.FindBestTitle(intent.TitleQuery ?? "");
+        if (title is null)
+        {
+            return Unknown(IntentKind.Trivia, intent.TitleQuery, request.Message);
+        }
+
+        var facts = VisibleFacts(title, request.SpoilersRevealed).ToArray();
+        var text = facts.Length == 0
+            ? $"I don't know a spoiler-safe fact for {title.Title}. Turn on Reveal spoilers if you want the flagged notes, and I still won't invent one."
+            : ReplyTemplates.TriviaIntro(request.Message, title.Title);
+        return new ChatReply
+        {
+            Intent = IntentKind.Trivia,
+            Text = text,
+            Titles = [title],
+            Facts = facts,
+            KnowsAnswer = facts.Length > 0 || request.SpoilersRevealed
+        };
+    }
+
+    private ChatReply RandomFact(ChatRequest request)
+    {
+        var pick = catalog.RandomAttributedFact(request.Random ?? Random.Shared, request.SpoilersRevealed);
+        if (pick is null)
+        {
+            return new ChatReply
+            {
+                Intent = IntentKind.RandomFact,
+                KnowsAnswer = false,
+                Text = "I don't know a fact I can stand behind right now."
+            };
+        }
+
+        return new ChatReply
+        {
+            Intent = IntentKind.RandomFact,
+            Text = ReplyTemplates.RandomIntro(request.Message),
+            Facts = [pick.Value.Fact],
+            FactTitle = pick.Value.Entry.Title,
+            FactTitleId = pick.Value.Entry.Id
+        };
+    }
+
+    private static ChatReply Unknown(IntentKind kind, string? title, string seed) => new()
+    {
+        Intent = kind,
+        KnowsAnswer = false,
+        UnresolvedTitle = title,
+        Text = ReplyTemplates.UnknownTitle(seed)
+    };
+
+    private static IEnumerable<TriviaFact> VisibleFacts(TitleEntry title, bool spoilers) =>
+        title.Trivia.Where(fact => spoilers || !fact.Spoiler);
+
+    private static RecommendationQuery ToQuery(ParsedIntent intent, IReadOnlyList<string> exclude) => new()
+    {
+        Kind = intent.Type,
+        Mood = intent.Mood,
+        Genres = intent.Genres,
+        Year = intent.Year,
+        DecadeStart = intent.DecadeStart,
+        Runtime = intent.Runtime,
+        IncludeAdult = intent.IncludeAdult,
+        ExcludeIds = exclude
+    };
+
+    private static ChatReply Text(IntentKind kind, string text) => new()
+    {
+        Intent = kind,
+        Text = text
+    };
+}

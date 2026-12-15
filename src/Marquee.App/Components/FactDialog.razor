@@ -1,0 +1,48 @@
+@if (_fact is not null)
+{
+    <div class="dialog-backdrop" @onclick="Close">
+        <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="fact-title" @onclick:stopPropagation="true" @onkeydown="OnKey">
+            <p class="who">Rita Marlowe</p>
+            <h2 id="fact-title">Did you know?</h2>
+            @if (!string.IsNullOrWhiteSpace(_title))
+            {
+                <p>From <a href="@_href">@_title</a>@Rating</p>
+            }
+            <TriviaList Facts="[_fact]" />
+            <div class="dialog-actions">
+                <button type="button" class="btn accent" @ref="_close" @onclick="Close">Close</button>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private TriviaFact? _fact;
+    private string? _title;
+    private string? _href;
+    private string? _rating;
+    private ElementReference _close;
+
+    private string Rating => string.IsNullOrWhiteSpace(_rating) ? "" : $" · {_rating}";
+
+    public async Task Show(TriviaFact fact, TitleEntry title)
+    {
+        _fact = fact;
+        _title = title.Title;
+        _href = TitleText.Href(title);
+        _rating = title.ContentRating;
+        StateHasChanged();
+        await Task.Yield();
+        await _close.FocusAsync();
+    }
+
+    private void Close() => _fact = null;
+
+    private void OnKey(KeyboardEventArgs key)
+    {
+        if (key.Key == "Escape")
+        {
+            Close();
+        }
+    }
+}

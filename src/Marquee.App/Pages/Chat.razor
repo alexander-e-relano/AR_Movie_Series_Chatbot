@@ -1,0 +1,88 @@
+@page "/"
+@implements IDisposable
+
+<PageTitle>Chat · Rita Marlowe</PageTitle>
+
+<section class="chat" aria-labelledby="chat-heading">
+    <h1 id="chat-heading">Ask Rita</h1>
+    @if (!_ready)
+    {
+        <p>Pulling your ticket…</p>
+    }
+    else
+    {
+        <div class="transcript" role="log" aria-live="polite">
+            @foreach (var turn in Session.Turns)
+            {
+                <article class="bubble @(turn.Role == "you" ? "you" : "rita")">
+                    <span class="who">@(turn.Role == "you" ? "You" : "Rita")</span>
+                    <p class="@(turn.IsRedirect ? "redirect" : null)">@turn.Text</p>
+                    @if (!string.IsNullOrWhiteSpace(turn.FactTitle))
+                    {
+                        <p>From <a href="@FactHref(turn)">@turn.FactTitle</a></p>
+                    }
+                    @if (turn.Facts.Length > 0)
+                    {
+                        <TriviaList Facts="@turn.Facts" />
+                    }
+                    @if (turn.Titles.Length > 0)
+                    {
+                        <div class="card-row">
+                            @foreach (var title in turn.Titles)
+                            {
+                                <TitleCard Entry="title" ShowSynopsis="false" MoreLike="AskMore" />
+                            }
+                        </div>
+                    }
+                </article>
+            }
+        </div>
+        <div class="chips" aria-label="Quick replies">
+            @foreach (var chip in Persona.Chips)
+            {
+                <button type="button" class="chip" @onclick="() => Send(chip)">@chip</button>
+            }
+        </div>
+        <form class="composer" @onsubmit="Submit" @onsubmit:preventDefault="true">
+            <label class="visually-hidden" for="message">Message to Rita</label>
+            <input id="message" @bind="_draft" @bind:event="oninput" maxlength="300" autocomplete="off" placeholder="A cozy movie, more like The Office, trivia about Inception…" disabled="@Session.IsBusy" />
+            <button class="btn accent" type="submit" disabled="@(Session.IsBusy || string.IsNullOrWhiteSpace(_draft))">Send</button>
+        </form>
+    }
+</section>
+
+@code {
+    [Inject] private ChatSession Session { get; set; } = default!;
+
+    private string _draft = "";
+    private bool _ready;
+
+    protected override void OnInitialized() => Session.Changed += OnChanged;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await Session.LoadAsync();
+            _ready = true;
+            StateHasChanged();
+        }
+    }
+
+    private void OnChanged() => _ = InvokeAsync(StateHasChanged);
+
+    private async Task Submit() => await Send(_draft);
+
+    private async Task Send(string message)
+    {
+        _draft = "";
+        await Session.SendAsync(message);
+    }
+
+    private async Task AskMore(TitleEntry entry) => await Session.SendAsync($"more like {entry.Title}");
+
+    private static string FactHref(ChatTurn turn) =>
+        string.IsNullOrWhiteSpace(turn.FactTitleId) ? "discover" : $"title/{turn.FactTitleId}";
+
+    public void Dispose() => Session.Changed -= OnChanged;
+}

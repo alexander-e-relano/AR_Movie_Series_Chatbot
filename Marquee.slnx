@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Marquee.App/Marquee.App.csproj" />
+    <Project Path="src/Marquee.CatalogBuilder/Marquee.CatalogBuilder.csproj" />
+    <Project Path="src/Marquee.Domain/Marquee.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Marquee.Domain.Tests/Marquee.Domain.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,136 @@
+@page "/discover"
+@implements IDisposable
+
+<PageTitle>Discover · Rita Marlowe</PageTitle>
+
+<section class="page-intro">
+    <h1>Discover</h1>
+    <p class="lede">Same shelf Rita uses. Adult ratings stay in the back unless you ask.</p>
+</section>
+
+<div class="filters">
+    <label>Type
+        <select @bind="_kind">
+            <option value="">Any</option>
+            <option value="movie">Movie</option>
+            <option value="series">Series</option>
+        </select>
+    </label>
+    <label>Genre
+        <select @bind="_genre">
+            <option value="">Any</option>
+            @foreach (var genre in Genres)
+            {
+                <option value="@genre">@genre</option>
+            }
+        </select>
+    </label>
+    <label>Mood
+        <select @bind="_mood">
+            <option value="">Any</option>
+            @foreach (var mood in MoodMap.All)
+            {
+                <option value="@mood.Id">@mood.Label</option>
+            }
+        </select>
+    </label>
+    <label>Decade
+        <select @bind="_decade">
+            <option value="">Any</option>
+            @foreach (var decade in Decades)
+            {
+                <option value="@decade">@decade</option>
+            }
+        </select>
+    </label>
+    <label>Runtime
+        <select @bind="_runtime">
+            <option value="">Any</option>
+            <option value="short">Short</option>
+            <option value="medium">Medium</option>
+            <option value="long">Long</option>
+        </select>
+    </label>
+    <label class="check">
+        <input type="checkbox" checked="@Preferences.IncludeAdult" @onchange="ToggleAdult" />
+        Include adult ratings
+    </label>
+    <label class="search">Search
+        <input @bind="_text" @bind:event="oninput" placeholder="Title" />
+    </label>
+</div>
+
+<p>@Results.Count on the shelf</p>
+@if (Results.Count == 0)
+{
+    <p>Nothing on the shelf matches. Ease a filter and I'll look again.</p>
+}
+else
+{
+    <div class="catalog-grid discover">
+        @foreach (var entry in Results)
+        {
+            <TitleCard Entry="entry" />
+        }
+    </div>
+}
+
+@code {
+    [Inject] private ITitleCatalog Catalog { get; set; } = default!;
+    [Inject] private IRecommendationEngine Engine { get; set; } = default!;
+    [Inject] private ViewerPreferences Preferences { get; set; } = default!;
+
+    private string _kind = "";
+    private string _genre = "";
+    private string _mood = "";
+    private string _decade = "";
+    private string _runtime = "";
+    private string _text = "";
+
+    private IReadOnlyList<TitleEntry> Results => Engine.Browse(Query());
+
+    private IEnumerable<string> Genres => Catalog.All
+        .SelectMany(entry => entry.Genres)
+        .Distinct(StringComparer.OrdinalIgnoreCase)
+        .OrderBy(genre => genre, StringComparer.OrdinalIgnoreCase);
+
+    private IEnumerable<int> Decades => Catalog.All
+        .Select(entry => entry.Year / 10 * 10)
+        .Where(decade => decade >= 1880)
+        .Distinct()
+        .OrderBy(decade => decade);
+
+    protected override void OnInitialized() => Preferences.Changed += Refresh;
+
+    private RecommendationQuery Query() => new()
+    {
+        Kind = _kind switch
+        {
+            "movie" => TitleKind.Movie,
+            "series" => TitleKind.Series,
+            _ => null
+        },
+        Mood = string.IsNullOrWhiteSpace(_mood) ? null : _mood,
+        Genres = string.IsNullOrWhiteSpace(_genre) ? [] : [_genre],
+        DecadeStart = int.TryParse(_decade, out var decade) ? decade : null,
+        Runtime = _runtime switch
+        {
+            "short" => RuntimeBand.Short,
+            "medium" => RuntimeBand.Medium,
+            "long" => RuntimeBand.Long,
+            _ => null
+        },
+        IncludeAdult = Preferences.IncludeAdult,
+        Text = string.IsNullOrWhiteSpace(_text) ? null : _text
+    };
+
+    private async Task ToggleAdult(ChangeEventArgs change)
+    {
+        var value = change.Value is bool flag && flag;
+        await Preferences.SetAdultAsync(value);
+    }
+
+    private void Refresh() => _ = InvokeAsync(StateHasChanged);
+
+    public void Dispose() => Preferences.Changed -= Refresh;
+}

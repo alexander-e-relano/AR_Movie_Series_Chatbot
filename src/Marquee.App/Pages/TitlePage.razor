@@ -1,0 +1,89 @@
+@page "/title/{Id}"
+@implements IDisposable
+
+<PageTitle>@(_entry?.Title ?? "Title") · Rita Marlowe</PageTitle>
+
+@if (_entry is null)
+{
+    <h1>I don't know that title</h1>
+    <p>It isn't on my shelf, and I won't guess. <a href="discover">Browse the shelf</a>.</p>
+}
+else
+{
+    <article class="detail">
+        <p><a href="discover">All titles</a></p>
+        <div class="detail-hero">
+            <PosterBlock Title="@_entry.Title" Year="@_entry.Year" Url="@_entry.PosterUrl" KindLabel="@(_entry.Kind == TitleKind.Movie ? "Movie" : "Series")" />
+            <div>
+                <h1>@_entry.Title</h1>
+                <p class="meta">
+                    @TitleText.Meta(_entry)
+                    @if (!string.IsNullOrWhiteSpace(_entry.ContentRating))
+                    {
+                        <span class="badge @(ContentRatings.IsAdult(_entry.ContentRating) ? "adult" : "")">@_entry.ContentRating</span>
+                    }
+                </p>
+                <p class="genres">@string.Join(" · ", _entry.Genres)</p>
+                <p>@_entry.Synopsis</p>
+                @if (_entry.SynopsisFromWikipedia && !string.IsNullOrWhiteSpace(_entry.WikipediaUrl))
+                {
+                    <p class="source-note">Synopsis shortened from the <a href="@_entry.WikipediaUrl" target="_blank" rel="noopener noreferrer">Wikipedia introduction</a>.</p>
+                }
+                else if (!string.IsNullOrWhiteSpace(_entry.TvmazeUrl))
+                {
+                    <p class="source-note">Series summary from <a href="@_entry.TvmazeUrl" target="_blank" rel="noopener noreferrer">TVmaze</a>.</p>
+                }
+                @if (_entry.People.Length > 0)
+                {
+                    <h2>People</h2>
+                    <p class="people">@string.Join(", ", _entry.People)</p>
+                }
+            </div>
+        </div>
+        <section>
+            <h2>Trivia</h2>
+            <TriviaList Facts="VisibleFacts" />
+            @if (HiddenSpoilers > 0 && !Preferences.SpoilersRevealed)
+            {
+                <button type="button" class="btn" @onclick="Reveal">Reveal @HiddenSpoilers spoiler note@(HiddenSpoilers == 1 ? "" : "s")</button>
+            }
+        </section>
+        <section>
+            <h2>More like this</h2>
+            <div class="catalog-grid">
+                @foreach (var neighbor in Neighbors)
+                {
+                    <TitleCard Entry="neighbor" ShowSynopsis="false" />
+                }
+            </div>
+        </section>
+    </article>
+}
+
+@code {
+    [Parameter] public string Id { get; set; } = "";
+    [Inject] private ITitleCatalog Catalog { get; set; } = default!;
+    [Inject] private IRecommendationEngine Engine { get; set; } = default!;
+    [Inject] private ViewerPreferences Preferences { get; set; } = default!;
+
+    private TitleEntry? _entry;
+
+    private IReadOnlyList<TriviaFact> VisibleFacts =>
+        _entry?.Trivia.Where(fact => Preferences.SpoilersRevealed || !fact.Spoiler).ToArray() ?? [];
+
+    private int HiddenSpoilers => _entry?.Trivia.Count(fact => fact.Spoiler) ?? 0;
+
+    private IReadOnlyList<TitleEntry> Neighbors => _entry is null
+        ? []
+        : Engine.MoreLike(_entry, new RecommendationQuery { IncludeAdult = Preferences.IncludeAdult }, 4);
+
+    protected override void OnInitialized() => Preferences.Changed += Refresh;
+
+    protected override void OnParametersSet() => _entry = Catalog.FindById(Id);
+
+    private async Task Reveal() => await Preferences.SetSpoilersAsync(true);
+
+    private void Refresh() => _ = InvokeAsync(StateHasChanged);
+
+    public void Dispose() => Preferences.Changed -= Refresh;
+}
