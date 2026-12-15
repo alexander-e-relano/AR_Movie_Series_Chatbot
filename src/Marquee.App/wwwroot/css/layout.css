@@ -224,7 +224,11 @@
     }
 
     .stage {
-        padding-bottom: 4.2rem;
+        padding-bottom: 5.4rem;
+    }
+
+    .nav a {
+        min-height: 52px;
     }
 }
 
