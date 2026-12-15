@@ -12,8 +12,9 @@ internal static class RecentDiscovery
     public static async Task<IReadOnlyList<SeedTitle>> FindAsync(CachedHttp http, CancellationToken cancellationToken)
     {
         var movies = await QueryAsync(http, FilmQuery, TitleKind.Movie, MovieLimit, cancellationToken);
+        var restricted = await QueryAsync(http, Nc17Query, TitleKind.Movie, 8, cancellationToken);
         var series = await QueryAsync(http, SeriesQuery, TitleKind.Series, SeriesLimit, cancellationToken);
-        return movies.Concat(series).ToArray();
+        return movies.Concat(restricted).Concat(series).ToArray();
     }
 
     public static IReadOnlyList<SeedTitle> Novel(IReadOnlyList<SeedTitle> found, IReadOnlyList<SeedTitle> seeds, CatalogDocument? existing)
@@ -126,5 +127,20 @@ internal static class RecentDiscovery
         }
         ORDER BY DESC(?date)
         LIMIT 20
+        """;
+
+    private const string Nc17Query = """
+        SELECT DISTINCT ?title ?date WHERE {
+          ?item wdt:P31 wd:Q11424 .
+          ?item wdt:P1657 ?rating .
+          ?rating rdfs:label "NC-17"@en .
+          ?item wdt:P577 ?date .
+          FILTER(?date >= "2018-01-01T00:00:00Z"^^xsd:dateTime && ?date < "2027-01-01T00:00:00Z"^^xsd:dateTime)
+          ?sitelink schema:about ?item ;
+                    schema:isPartOf <https://en.wikipedia.org/> ;
+                    schema:name ?title .
+        }
+        ORDER BY DESC(?date)
+        LIMIT 8
         """;
 }

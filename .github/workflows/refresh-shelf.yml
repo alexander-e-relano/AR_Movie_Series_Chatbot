@@ -33,7 +33,7 @@ jobs:
         run: dotnet test Marquee.slnx --configuration Release --no-restore
 
       - name: Refresh the shelf
-        run: dotnet run --project src/Marquee.CatalogBuilder/Marquee.CatalogBuilder.csproj --configuration Release --no-restore -- --refresh src/Marquee.App/wwwroot/data/catalog.json
+        run: dotnet run --project src/Marquee.CatalogBuilder/Marquee.CatalogBuilder.csproj --configuration Release -- --refresh src/Marquee.App/wwwroot/data/catalog.json
 
       - name: Commit a valid change
         run: |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:10:11.8945888+00:00",
+  "generatedAt": "2026-12-15T17:15:58.7352235+00:00",
   "entries": [
     {
       "id": "10-things-i-hate-about-you",
@@ -4293,6 +4293,59 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 31582
+    },
+    {
+      "id": "blonde-2022-film",
+      "title": "Blonde (2022 film)",
+      "kind": "Movie",
+      "year": 2022,
+      "genres": [
+        "History",
+        "Drama",
+        "Biography"
+      ],
+      "runtimeMinutes": 167,
+      "contentRating": "NC-17",
+      "synopsis": "Blonde is a 2022 American psychological drama film written and directed by Andrew Dominik, based on the 2000 novel by Joyce Carol Oates. The film is a fictionalized account of the life and career of American actress Marilyn Monroe, played by Ana de Armas.",
+      "people": [
+        "Andrew Dominik",
+        "Ana de Armas",
+        "Adrien Brody",
+        "Bobby Cannavale",
+        "Julianne Nicholson",
+        "Evan Williams"
+      ],
+      "trivia": [
+        {
+          "text": "Dede Gardner, Jeremy Kleiner, Tracey Landon, Brad Pitt, and Scott Robertson produced the film.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Blonde_(2022_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Blonde premiered at the 79th Venice International Film Festival on September 8, 2022, where it received a 14-minute standing ovation.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Blonde_(2022_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It is the first NC-17-rated film to be released exclusively to a streaming service.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Blonde_(2022_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Blonde received eight nominations at the 43rd Golden Raspberry Awards, winning Worst Picture and Worst Screenplay, while De Armas was nominated for the Academy Award, Actor Award, BAFTA Award, and Golden Globe Award, all for Best Actress.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Blonde_(2022_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blonde_(2022_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q66823622",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 100653
     },
     {
       "id": "blue-eye-samurai",
@@ -18140,6 +18193,51 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "notability": 59246
+    },
+    {
+      "id": "ladybug-cat-noir-the-movie",
+      "title": "Ladybug \u0026 Cat Noir: The Movie",
+      "kind": "Movie",
+      "year": 2023,
+      "genres": [
+        "Music",
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Action"
+      ],
+      "runtimeMinutes": 105,
+      "contentRating": "PG",
+      "synopsis": "Ladybug \u0026 Cat Noir: The Movie (French: Miraculous, le film), also titled Miraculous: Ladybug \u0026 Cat Noir, The Movie in some territories, is a 2023 French animated musical romantic superhero film directed, co-written, and scored by Jeremy Zag. It is an adaptation of the animated television series Miraculous: Tales of Ladybug \u0026 Cat Noir, and follows two Parisian teenagers, Marinette Dupain-Cheng and Adrien Agreste, who transform into the superheroes Ladybug and Cat Noir, respectively, to protect Paris from supervillains led by Hawk Moth.",
+      "people": [
+        "Jeremy Zag",
+        "Thomas Astruc"
+      ],
+      "trivia": [
+        {
+          "text": "On a budget of \u20AC80 million, it is currently the second most expensive French film ever made.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ladybug_%26_Cat_Noir:_The_Movie",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Ladybug \u0026 Cat Noir: The Movie premiered at the Grand Rex on 11 June 2023, and was released in France on 5 July 2023, by SND.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ladybug_%26_Cat_Noir:_The_Movie",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Internationally, it was released theatrically from the same date onwards in select regions, and was released on 28 July 2023 on Netflix in others.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ladybug_%26_Cat_Noir:_The_Movie",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ladybug_%26_Cat_Noir:_The_Movie",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q57958005",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 52645
     },
     {
       "id": "lagaan",
@@ -36658,6 +36756,54 @@
         "Arrietty"
       ],
       "notability": 63390
+    },
+    {
+      "id": "the-shadow-strays",
+      "title": "The Shadow Strays",
+      "kind": "Movie",
+      "year": 2024,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtimeMinutes": 144,
+      "contentRating": "NC-17",
+      "synopsis": "The Shadow Strays is a 2024 Indonesian action crime thriller film written and directed by Timo Tjahjanto. Netflix released it on 17 October 2024.",
+      "people": [
+        "Timo Tjahjanto"
+      ],
+      "trivia": [
+        {
+          "text": "The film stars Aurora Ribero as Codename 13, a 17-year-old assassin suspended after a botched mission in Japan.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Shadow_Strays",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Timo Tjahjanto.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q130191924#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 144 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q130191924#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Filming location: Jakarta.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q130191924#P915",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Shadow_Strays",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q130191924",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "notability": 13204
     },
     {
       "id": "the-shawshank-redemption",

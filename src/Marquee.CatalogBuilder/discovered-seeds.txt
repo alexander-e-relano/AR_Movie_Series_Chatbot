@@ -54,3 +54,7 @@ S|Sword & Silence|
 S|12 12 12|
 S|The Secret Lives of Mormon Wives: Orange County|
 S|What a Boss Wants|
+M|Maya & Samar|
+M|The Shadow Strays|
+M|Ladybug & Cat Noir: The Movie|
+M|Blonde (2022 film)|
