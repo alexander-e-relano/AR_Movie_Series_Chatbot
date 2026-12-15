@@ -47,7 +47,7 @@ jobs:
             git push
           fi
 
-      - name: Inject Gemini key
+      - name: Inject GEMINI_API_KEY
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/inject-gemini-key.py
