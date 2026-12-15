@@ -53,7 +53,11 @@ public sealed class ChatSession(
                         Facts = turn.Facts,
                         IsRedirect = turn.IsRedirect,
                         FactTitle = turn.FactTitle,
-                        FactTitleId = turn.FactTitleId
+                        FactTitleId = turn.FactTitleId,
+                        MemeMediaId = turn.MemeMediaId,
+                        MemeProvider = turn.MemeProvider,
+                        MemeAttribution = turn.MemeAttribution,
+                        MemeAlt = turn.MemeAlt
                     });
                 }
             }
@@ -109,7 +113,11 @@ public sealed class ChatSession(
                 Facts = reply.Facts,
                 IsRedirect = reply.IsRedirect,
                 FactTitle = reply.FactTitle,
-                FactTitleId = reply.FactTitleId
+                FactTitleId = reply.FactTitleId,
+                MemeMediaId = reply.MemeMediaId,
+                MemeProvider = reply.MemeProvider,
+                MemeAttribution = reply.MemeAttribution,
+                MemeAlt = reply.MemeAlt
             });
             await SaveAsync();
         }
@@ -146,7 +154,11 @@ public sealed class ChatSession(
             Facts = turn.Facts,
             IsRedirect = turn.IsRedirect,
             FactTitle = turn.FactTitle,
-            FactTitleId = turn.FactTitleId
+            FactTitleId = turn.FactTitleId,
+            MemeMediaId = turn.MemeMediaId,
+            MemeProvider = turn.MemeProvider,
+            MemeAttribution = turn.MemeAttribution,
+            MemeAlt = turn.MemeAlt
         }).ToArray();
         var json = JsonSerializer.Serialize(stored, SessionJsonContext.Default.StoredTurnArray);
         await js.InvokeVoidAsync("marqueeSession.set", "marquee.chat", json);

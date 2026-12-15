@@ -32,5 +32,6 @@ The builder sends a descriptive User-Agent and waits between requests. HTTP resp
 - Series data and images: [TVmaze](https://www.tvmaze.com/api), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - Structured facts: [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - Quoted text: [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License), CC BY-SA 4.0.
+- Meme clips: [GIPHY](https://giphy.com/), loaded by a fixed GIF id with [Powered by GIPHY](https://support.giphy.com/hc/en-us/articles/360028134111-GIPHY-API-Terms-of-Service) attribution. The files are not stored in this repository.
 
 Movie posters in the UI are generated title cards. Studio poster art is not included.

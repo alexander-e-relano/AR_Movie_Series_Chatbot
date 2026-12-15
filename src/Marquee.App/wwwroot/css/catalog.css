@@ -42,7 +42,7 @@
 .filters select {
     min-height: 44px;
     border: 1px solid var(--line);
-    background: #181818;
+    background: var(--bg-raised);
     padding: 0.4rem 0.65rem;
     text-transform: none;
     letter-spacing: 0;
@@ -96,7 +96,7 @@
 .poster {
     aspect-ratio: 2 / 3;
     overflow: hidden;
-    background: #1a1a1a;
+    background: var(--poster-bottom);
 }
 
 .poster-img,
@@ -113,7 +113,7 @@
     justify-content: flex-end;
     gap: 0.2rem;
     padding: 0.65rem 0.55rem;
-    background: linear-gradient(180deg, #3c3c3c, #1a1a1a 72%);
+    background: linear-gradient(180deg, var(--poster-top), var(--poster-bottom) 72%);
     filter: brightness(var(--tone, 1));
 }
 
@@ -123,7 +123,7 @@
     font-size: 0.68rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: #f2f2f2;
+    color: var(--poster-ink);
 }
 
 .poster-title {
@@ -131,7 +131,7 @@
     font-size: 1.05rem;
     line-height: 1.05;
     text-transform: uppercase;
-    color: #f7f7f7;
+    color: var(--poster-ink);
 }
 
 .badge {
@@ -166,7 +166,7 @@
 .iconic {
     margin: 0;
     padding: 0.8rem 0 0.8rem 0.9rem;
-    border-left: 4px solid #8a8a8a;
+    border-left: 4px solid var(--accent);
 }
 
 .iconic p {
@@ -182,8 +182,8 @@
 }
 
 .trivia li {
-    background: #181818;
-    border-left: 3px solid #6a6a6a;
+    background: var(--bg-raised);
+    border-left: 3px solid var(--accent);
     padding: 0.75rem 0.85rem;
 }
 

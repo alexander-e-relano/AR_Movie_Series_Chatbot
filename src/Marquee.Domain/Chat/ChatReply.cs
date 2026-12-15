@@ -22,5 +22,13 @@ public sealed record ChatReply
 
     public string? FactTitleId { get; init; }
 
+    public string? MemeMediaId { get; init; }
+
+    public string? MemeProvider { get; init; }
+
+    public string? MemeAttribution { get; init; }
+
+    public string? MemeAlt { get; init; }
+
     public bool AdultTitlesHidden { get; init; }
 }

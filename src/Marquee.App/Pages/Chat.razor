@@ -7,33 +7,58 @@
     <h1 id="chat-heading">Ask @Persona.Name</h1>
     @if (!_ready)
     {
-        <p>Pulling your ticket…</p>
+        <p class="empty-state">Opening the counter…</p>
+    }
+    else if (Session.Turns.Count == 0)
+    {
+        <p class="empty-state">The counter is open. Say hello, or drop a meme.</p>
     }
     else
     {
         <div class="transcript" role="log" aria-live="polite">
             @foreach (var turn in Session.Turns)
             {
-                <article class="bubble @(turn.Role == "you" ? "you" : "clerk")">
-                    <span class="who">@(turn.Role == "you" ? "You" : Persona.Name)</span>
-                    <p class="@(turn.IsRedirect ? "redirect" : null)">@turn.Text</p>
-                    @if (!string.IsNullOrWhiteSpace(turn.FactTitle))
+                var yours = turn.Role == "you";
+                <article class="turn @(yours ? "you" : "clerk")">
+                    @if (!yours)
                     {
-                        <p>From <a href="@FactHref(turn)">@turn.FactTitle</a></p>
+                        <span class="avatar" aria-hidden="true">MP</span>
                     }
-                    @if (turn.Facts.Length > 0)
-                    {
-                        <TriviaList Facts="@turn.Facts" />
-                    }
-                    @if (turn.Titles.Length > 0)
-                    {
-                        <div class="card-row">
-                            @foreach (var title in turn.Titles)
-                            {
-                                <TitleCard Entry="title" ShowSynopsis="false" MoreLike="AskMore" />
-                            }
-                        </div>
-                    }
+                    <div class="bubble">
+                        <span class="visually-hidden">@(yours ? "You said" : Persona.Name + " says")</span>
+                        <p class="@(turn.IsRedirect ? "redirect" : null)">@turn.Text</p>
+                        @if (!string.IsNullOrWhiteSpace(turn.MemeAlt))
+                        {
+                            <MemeClip MediaId="@turn.MemeMediaId" Alt="@turn.MemeAlt" Note="@(turn.MemeAttribution ?? GiphyMedia.NoClipNote)" />
+                        }
+                        @if (!string.IsNullOrWhiteSpace(turn.FactTitle))
+                        {
+                            <p>From <a href="@FactHref(turn)">@turn.FactTitle</a></p>
+                        }
+                        @if (turn.Facts.Length > 0)
+                        {
+                            <TriviaList Facts="@turn.Facts" />
+                        }
+                        @if (turn.Titles.Length > 0)
+                        {
+                            <div class="card-row">
+                                @foreach (var title in turn.Titles)
+                                {
+                                    <TitleCard Entry="title" ShowSynopsis="false" MoreLike="AskMore" />
+                                }
+                            </div>
+                        }
+                    </div>
+                </article>
+            }
+            @if (Session.IsBusy)
+            {
+                <article class="turn clerk" aria-live="polite">
+                    <span class="avatar" aria-hidden="true">MP</span>
+                    <div class="bubble typing">
+                        <span class="visually-hidden">@Persona.Name is typing</span>
+                        <span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                    </div>
                 </article>
             }
         </div>
@@ -53,9 +78,12 @@
 
 @code {
     [Inject] private ChatSession Session { get; set; } = default!;
+    [Inject] private IJSRuntime Js { get; set; } = default!;
 
     private string _draft = "";
     private bool _ready;
+    private int _pinnedCount = -1;
+    private bool _pinnedBusy;
 
     protected override void OnInitialized() => Session.Changed += OnChanged;
 
@@ -66,6 +94,14 @@
             await Session.LoadAsync();
             _ready = true;
             StateHasChanged();
+            return;
+        }
+
+        if (_ready && (_pinnedCount != Session.Turns.Count || _pinnedBusy != Session.IsBusy))
+        {
+            _pinnedCount = Session.Turns.Count;
+            _pinnedBusy = Session.IsBusy;
+            await Js.InvokeVoidAsync("marqueeChat.pin");
         }
     }
 

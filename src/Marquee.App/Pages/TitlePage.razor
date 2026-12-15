@@ -49,6 +49,7 @@ else
                     <blockquote class="iconic">
                         <p>“@line.Quote”</p>
                         <p class="source-note">@(string.IsNullOrWhiteSpace(line.Speaker) ? line.Work : $"{line.Speaker}, {line.Work}")</p>
+                        <MemeClip MediaId="@line.MediaId" Alt="@($"{line.Quote} — {line.Work}")" Note="@line.Attribution" />
                     </blockquote>
                 }
             </section>

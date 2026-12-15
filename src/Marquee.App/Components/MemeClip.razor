@@ -1,0 +1,42 @@
+<figure class="meme-clip" data-media-id="@MediaId">
+    @if (string.IsNullOrWhiteSpace(MediaId) || _failed)
+    {
+        <p class="meme-fallback">@(string.IsNullOrWhiteSpace(MediaId) ? Note : "The clip didn't load. The line above still stands.")</p>
+    }
+    else
+    {
+        <img class="meme-gif" src="@GiphyMedia.GifUrl(MediaId)" alt="@Alt" loading="lazy" @onload="Pin" @onerror="Fail" />
+    }
+    @if (!string.IsNullOrWhiteSpace(MediaId))
+    {
+        <figcaption>
+            <a href="@GiphyMedia.PageUrl(MediaId)" target="_blank" rel="noopener noreferrer">@GiphyMedia.Attribution</a>
+        </figcaption>
+    }
+</figure>
+
+@code {
+    [Parameter] public string? MediaId { get; set; }
+    [Parameter] public string Alt { get; set; } = "Meme clip";
+    [Parameter] public string Note { get; set; } = GiphyMedia.NoClipNote;
+    [Inject] private IJSRuntime Js { get; set; } = default!;
+
+    private bool _failed;
+
+    private async Task Fail()
+    {
+        _failed = true;
+        await Pin();
+    }
+
+    private async Task Pin()
+    {
+        try
+        {
+            await Js.InvokeVoidAsync("marqueeChat.pin");
+        }
+        catch (JSException)
+        {
+        }
+    }
+}

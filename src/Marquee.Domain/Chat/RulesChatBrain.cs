@@ -89,7 +89,11 @@ public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine 
         return new ChatReply
         {
             Intent = IntentKind.Meme,
-            Text = ReplyTemplates.Meme(line)
+            Text = ReplyTemplates.Meme(line),
+            MemeMediaId = line.MediaId,
+            MemeProvider = line.Provider,
+            MemeAttribution = line.Attribution,
+            MemeAlt = $"{line.Quote} — {line.Work}"
         };
     }
 

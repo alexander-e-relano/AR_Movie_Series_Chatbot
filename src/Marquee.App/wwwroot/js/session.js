@@ -2,3 +2,25 @@ window.marqueeSession = {
   get: (key) => sessionStorage.getItem(key),
   set: (key, value) => sessionStorage.setItem(key, value)
 };
+
+window.marqueeChat = {
+  pin: () => {
+    const last = document.querySelector(".transcript .turn:last-of-type");
+    const chips = document.querySelector(".chips");
+    if (!last || !chips) return;
+    const limit = chips.getBoundingClientRect().top - 12;
+    const bottom = last.getBoundingClientRect().bottom;
+    if (bottom > limit) window.scrollBy(0, bottom - limit);
+  }
+};
+
+window.marqueeTheme = {
+  read: () => localStorage.getItem("marquee.theme"),
+  prefersDark: () => window.matchMedia("(prefers-color-scheme: dark)").matches,
+  apply: (theme) => {
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem("marquee.theme", theme);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", theme === "light" ? "#e7eef4" : "#1c2833");
+  }
+};

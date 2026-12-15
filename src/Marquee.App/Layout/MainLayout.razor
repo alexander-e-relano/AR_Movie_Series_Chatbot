@@ -10,6 +10,9 @@
             <p class="role">@Persona.Role</p>
         </div>
         <div class="rail-actions">
+            <button type="button" class="btn ghost" aria-pressed="@(_theme == ThemePreference.Light)" @onclick="ToggleTheme">
+                @(_theme == ThemePreference.Light ? "Light theme" : "Dark theme")
+            </button>
             <button type="button" class="btn ghost" aria-pressed="@_spoilers" @onclick="ToggleSpoilers">
                 @(_spoilers ? "Spoilers shown" : "Spoilers hidden")
             </button>
@@ -50,9 +53,11 @@
     [Inject] private CatalogState _catalog { get; set; } = default!;
     [Inject] private HttpClient Http { get; set; } = default!;
     [Inject] private ViewerPreferences Preferences { get; set; } = default!;
+    [Inject] private IJSRuntime Js { get; set; } = default!;
 
     private FactDialog? _dialog;
     private bool _spoilers;
+    private string _theme = ThemePreference.Dark;
 
     protected override async Task OnInitializedAsync()
     {
@@ -69,7 +74,17 @@
         {
             await Preferences.LoadAsync();
             _spoilers = Preferences.SpoilersRevealed;
+            var stored = await Js.InvokeAsync<string?>("marqueeTheme.read");
+            var prefersDark = await Js.InvokeAsync<bool>("marqueeTheme.prefersDark");
+            _theme = ThemePreference.Resolve(stored, prefersDark);
+            await Js.InvokeVoidAsync("marqueeTheme.apply", _theme);
         }
+    }
+
+    private async Task ToggleTheme()
+    {
+        _theme = _theme == ThemePreference.Light ? ThemePreference.Dark : ThemePreference.Light;
+        await Js.InvokeVoidAsync("marqueeTheme.apply", _theme);
     }
 
     private void OnPrefs()

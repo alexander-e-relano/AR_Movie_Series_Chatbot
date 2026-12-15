@@ -20,6 +20,14 @@ public sealed class StoredTurn
     public string? FactTitle { get; init; }
 
     public string? FactTitleId { get; init; }
+
+    public string? MemeMediaId { get; init; }
+
+    public string? MemeProvider { get; init; }
+
+    public string? MemeAttribution { get; init; }
+
+    public string? MemeAlt { get; init; }
 }
 
 [JsonSourceGenerationOptions(PropertyNamingPolicy = JsonKnownNamingPolicy.CamelCase, UseStringEnumConverter = true)]
