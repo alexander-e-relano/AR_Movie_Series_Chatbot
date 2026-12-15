@@ -12,14 +12,16 @@
     <label>Type
         <select @bind="_kind">
             <option value="">Any</option>
-            <option value="movie">Movie</option>
-            <option value="series">Series</option>
+            @foreach (var kind in KindOptions)
+            {
+                <option value="@kind">@(kind == "movie" ? "Movie" : "Series")</option>
+            }
         </select>
     </label>
     <label>Genre
         <select @bind="_genre">
             <option value="">Any</option>
-            @foreach (var genre in Genres)
+            @foreach (var genre in GenreOptions)
             {
                 <option value="@genre">@genre</option>
             }
@@ -28,7 +30,7 @@
     <label>Mood
         <select @bind="_mood">
             <option value="">Any</option>
-            @foreach (var mood in MoodMap.All)
+            @foreach (var mood in MoodOptions)
             {
                 <option value="@mood.Id">@mood.Label</option>
             }
@@ -37,7 +39,7 @@
     <label>Decade
         <select @bind="_decade">
             <option value="">Any</option>
-            @foreach (var decade in Decades)
+            @foreach (var decade in DecadeOptions)
             {
                 <option value="@decade">@decade</option>
             }
@@ -46,26 +48,42 @@
     <label>Runtime
         <select @bind="_runtime">
             <option value="">Any</option>
-            <option value="short">Short</option>
-            <option value="medium">Medium</option>
-            <option value="long">Long</option>
+            @foreach (var runtime in RuntimeOptions)
+            {
+                <option value="@runtime">@RuntimeLabel(runtime)</option>
+            }
         </select>
     </label>
     <label>Rating
         <select @bind="_rating">
             <option value="">Any</option>
-            <option value="G">G</option>
-            <option value="PG">PG</option>
-            <option value="PG-13">PG-13</option>
-            <option value="R">R</option>
-            <option value="NC-17">NC-17</option>
-            <option value="NR">Not Rated (NR)</option>
-            <option value="TV-Y">TV-Y</option>
-            <option value="TV-Y7">TV-Y7</option>
-            <option value="TV-G">TV-G</option>
-            <option value="TV-PG">TV-PG</option>
-            <option value="TV-14">TV-14</option>
-            <option value="TV-MA">TV-MA</option>
+            @foreach (var rating in RatingOptions)
+            {
+                <option value="@rating">@ContentRatings.Label(rating)</option>
+            }
+        </select>
+    </label>
+    <label>Language
+        <select @bind="_language" aria-label="Language">
+            <option value="">Any</option>
+            @if (LanguageOptions.Groups.Count > 0)
+            {
+                <optgroup label="Group">
+                    @foreach (var group in LanguageOptions.Groups)
+                    {
+                        <option value="@group">@group</option>
+                    }
+                </optgroup>
+            }
+            @if (LanguageOptions.Names.Count > 0)
+            {
+                <optgroup label="Language">
+                    @foreach (var name in LanguageOptions.Names)
+                    {
+                        <option value="@name">@name</option>
+                    }
+                </optgroup>
+            }
         </select>
     </label>
     <label>Sort
@@ -112,6 +130,10 @@
     {
         <button type="button" class="chip" @onclick="ClearRating">Rating: @ContentRatings.Label(_rating) <span aria-hidden="true">×</span></button>
     }
+    @if (!string.IsNullOrEmpty(_language))
+    {
+        <button type="button" class="chip" @onclick="ClearLanguage">Language: @_language <span aria-hidden="true">×</span></button>
+    }
     @if (!string.IsNullOrWhiteSpace(_text))
     {
         <button type="button" class="chip" @onclick="ClearText">Search: @_text <span aria-hidden="true">×</span></button>
@@ -138,7 +160,6 @@ else
 }
 
 @code {
-    [Inject] private ITitleCatalog Catalog { get; set; } = default!;
     [Inject] private IRecommendationEngine Engine { get; set; } = default!;
     [Inject] private ViewerPreferences Preferences { get; set; } = default!;
 
@@ -148,26 +169,33 @@ else
     private string _decade = "";
     private string _runtime = "";
     private string _rating = "";
+    private string _language = "";
     private string _sort = "";
     private string _text = "";
 
     private bool HasFilters =>
         !string.IsNullOrEmpty(_kind) || !string.IsNullOrEmpty(_genre) || !string.IsNullOrEmpty(_mood)
         || !string.IsNullOrEmpty(_decade) || !string.IsNullOrEmpty(_runtime) || !string.IsNullOrEmpty(_rating)
-        || !string.IsNullOrWhiteSpace(_text);
+        || !string.IsNullOrEmpty(_language) || !string.IsNullOrWhiteSpace(_text);
 
     private IReadOnlyList<TitleEntry> Results => Engine.Browse(Query());
 
-    private IEnumerable<string> Genres => Catalog.All
-        .SelectMany(entry => entry.Genres)
-        .Distinct(StringComparer.OrdinalIgnoreCase)
-        .OrderBy(genre => genre, StringComparer.OrdinalIgnoreCase);
+    private IReadOnlyList<string> KindOptions => DiscoverFacets.Kinds(Engine, Basis(), _kind);
 
-    private IEnumerable<int> Decades => Catalog.All
-        .Select(entry => entry.Year / 10 * 10)
-        .Where(decade => decade >= 1880)
-        .Distinct()
-        .OrderBy(decade => decade);
+    private IReadOnlyList<string> GenreOptions => DiscoverFacets.Genres(Engine, Basis(), _genre);
+
+    private IEnumerable<Mood> MoodOptions => DiscoverFacets.Moods(Engine, Basis(), _mood)
+        .Select(id => MoodMap.All.FirstOrDefault(mood => mood.Id.Equals(id, StringComparison.OrdinalIgnoreCase)))
+        .Where(mood => mood is not null)
+        .Cast<Mood>();
+
+    private IReadOnlyList<string> DecadeOptions => DiscoverFacets.Decades(Engine, Basis(), _decade);
+
+    private IReadOnlyList<string> RuntimeOptions => DiscoverFacets.Runtimes(Engine, Basis(), _runtime);
+
+    private IReadOnlyList<string> RatingOptions => DiscoverFacets.Ratings(Engine, Basis(), Preferences.IncludeAdult, _rating);
+
+    private LanguageChoices LanguageOptions => DiscoverFacets.LanguageOptions(Engine, Basis(), _language);
 
     protected override void OnInitialized() => Preferences.Changed += Refresh;
 
@@ -190,9 +218,20 @@ else
             _ => null
         },
         Rating = string.IsNullOrWhiteSpace(_rating) ? null : _rating,
+        Language = string.IsNullOrWhiteSpace(_language) ? null : _language,
         Sort = string.IsNullOrWhiteSpace(_sort) ? null : _sort,
         IncludeAdult = Preferences.IncludeAdult || ContentRatings.IsAdult(_rating),
         Text = string.IsNullOrWhiteSpace(_text) ? null : _text
+    };
+
+    private RecommendationQuery Basis() => Query() with { Sort = null };
+
+    private static string RuntimeLabel(string runtime) => runtime switch
+    {
+        "short" => "Short",
+        "medium" => "Medium",
+        "long" => "Long",
+        _ => runtime
     };
 
     private void ClearKind() => _kind = "";
@@ -201,11 +240,12 @@ else
     private void ClearDecade() => _decade = "";
     private void ClearRuntime() => _runtime = "";
     private void ClearRating() => _rating = "";
+    private void ClearLanguage() => _language = "";
     private void ClearText() => _text = "";
 
     private void ClearFilters()
     {
-        _kind = _genre = _mood = _decade = _runtime = _rating = _text = "";
+        _kind = _genre = _mood = _decade = _runtime = _rating = _language = _text = "";
     }
 
     private async Task ToggleAdult(ChangeEventArgs change)

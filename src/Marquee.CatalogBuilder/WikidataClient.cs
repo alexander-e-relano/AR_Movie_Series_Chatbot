@@ -109,7 +109,8 @@ internal sealed class WikidataClient(CachedHttp http)
             years,
             Minutes(claims, "P2047"),
             Whole(claims, "P2437"),
-            BoxOffice(claims));
+            BoxOffice(claims),
+            Items(claims, "P364"));
     }
 
     private static string? LabelOf(JsonElement entity)

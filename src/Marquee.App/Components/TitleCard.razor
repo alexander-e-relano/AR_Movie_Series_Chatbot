@@ -1,3 +1,5 @@
+@implements IDisposable
+
 <article class="title-card">
     <a href="@TitleText.Href(Entry)">
         <PosterBlock Title="@Entry.Title" Year="@Entry.Year" Url="@Entry.PosterUrl" KindLabel="@(Entry.Kind == TitleKind.Movie ? "Movie" : "Series")" />
@@ -20,6 +22,7 @@
         {
             <button type="button" class="btn" @onclick="() => MoreLike.InvokeAsync(Entry)">More like this</button>
         }
+        <button type="button" class="btn ghost" aria-pressed="@(_saved ? "true" : "false")" @onclick="ToggleWatch">@(_saved ? "On watchlist" : "Add to watchlist")</button>
     </div>
 </article>
 
@@ -27,4 +30,25 @@
     [Parameter, EditorRequired] public TitleEntry Entry { get; set; } = default!;
     [Parameter] public bool ShowSynopsis { get; set; } = true;
     [Parameter] public EventCallback<TitleEntry> MoreLike { get; set; }
+    [Inject] private WatchlistStore Watch { get; set; } = default!;
+
+    private bool _saved;
+
+    protected override void OnInitialized()
+    {
+        Watch.Changed += Refresh;
+        _saved = Watch.Contains(Entry.Id);
+    }
+
+    protected override void OnParametersSet() => _saved = Watch.Contains(Entry.Id);
+
+    private async Task ToggleWatch() => await Watch.ToggleAsync(Entry.Id);
+
+    private void Refresh()
+    {
+        _saved = Watch.Contains(Entry.Id);
+        _ = InvokeAsync(StateHasChanged);
+    }
+
+    public void Dispose() => Watch.Changed -= Refresh;
 }

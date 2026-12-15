@@ -105,7 +105,10 @@ internal sealed partial class TvmazeClient(CachedHttp http)
             ? genreElement.EnumerateArray().Select(genre => genre.GetString() ?? "").Where(genre => genre.Length > 0).ToArray()
             : [];
         var summary = show.TryGetProperty("summary", out var summaryElement) ? summaryElement.GetString() : null;
-        return new MazeShow(idElement.GetInt32(), name, year, runtime, null, genres, summary, image, url);
+        var language = show.TryGetProperty("language", out var languageElement) && languageElement.ValueKind == JsonValueKind.String
+            ? languageElement.GetString()
+            : null;
+        return new MazeShow(idElement.GetInt32(), name, year, runtime, null, genres, summary, image, url, language);
     }
 
     private static string SearchQuery(SeedTitle seed)

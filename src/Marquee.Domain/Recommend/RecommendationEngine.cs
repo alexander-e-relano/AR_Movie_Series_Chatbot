@@ -76,6 +76,11 @@ public sealed class RecommendationEngine(ITitleCatalog catalog, SimilarityRanker
                 continue;
             }
 
+            if (!Languages.Matches(entry, query.Language))
+            {
+                continue;
+            }
+
             if (text is not null && !MatchesText(entry, text))
             {
                 continue;

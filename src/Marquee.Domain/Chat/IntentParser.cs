@@ -90,7 +90,7 @@ public sealed partial class IntentParser
             return draft;
         }
 
-        if ((draft.Mood is not null || draft.Genres.Length > 0 || draft.Type is not null) && Leftover(text).Length < 2)
+        if ((draft.Mood is not null || draft.Genres.Length > 0 || draft.Type is not null || draft.Language is not null) && Leftover(text).Length < 2)
         {
             return draft;
         }
@@ -127,13 +127,14 @@ public sealed partial class IntentParser
             DecadeStart = FindDecade(slots),
             Runtime = FindRuntime(slots),
             Rating = ContentRatings.FindIn(text),
+            Language = Languages.Mention(slots),
             IncludeAdult = AdultPattern().IsMatch(text) || ContentRatings.IsAdult(ContentRatings.FindIn(text))
         };
     }
 
     private static string Leftover(string text)
     {
-        var stripped = text;
+        var stripped = Languages.Strip(text);
         foreach (var mood in MoodMap.All)
         {
             foreach (var phrase in mood.Phrases)

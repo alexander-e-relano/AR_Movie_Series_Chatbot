@@ -21,6 +21,7 @@ builder.Services.AddSingleton<IChatBrain>(sp => new SwitchingChatBrain(
     sp.GetRequiredService<RulesChatBrain>(),
     new HttpClient { Timeout = TimeSpan.FromSeconds(20) }));
 builder.Services.AddScoped<ViewerPreferences>();
+builder.Services.AddScoped<WatchlistStore>();
 builder.Services.AddScoped<ChatSession>();
 builder.Services.AddScoped<TvmazeLookup>();
 

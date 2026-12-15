@@ -36,5 +36,7 @@ public sealed record TitleEntry
 
     public string[] Aliases { get; init; } = [];
 
+    public string[] OriginalLanguages { get; init; } = [];
+
     public int Notability { get; init; }
 }

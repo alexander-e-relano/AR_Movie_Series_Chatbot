@@ -88,7 +88,7 @@ public static class ReplyTemplates
         "Pull up a stool. This one I can stand behind.");
 
     public static string Help() =>
-        "I'm Mr. Poopybutthole. Ask me for a mood (cozy, scary, mind-bending), a genre, a movie or a series, a decade, or something short. " +
+        "I'm Mr. Poopybutthole. Ask me for a mood (cozy, scary, mind-bending), a genre, a language (Korean movies, something international), a movie or a series, a decade, or something short. " +
         "Say more like a title, tell me about a title, trivia about a title, or drop a meme. " +
         "I won't spoil a plot unless you reveal spoilers, and I won't hand you an adult-rated title unless you ask.";
 

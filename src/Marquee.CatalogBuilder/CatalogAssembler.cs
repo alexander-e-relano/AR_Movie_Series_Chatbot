@@ -238,6 +238,7 @@ internal sealed partial class CatalogAssembler
             TvmazeUrl = show?.Url,
             SynopsisFromWikipedia = fromWikipedia,
             Aliases = aliases.ToArray(),
+            OriginalLanguages = LanguagesOf(seed, entity, labels, show),
             Notability = page.Length
         };
     }
@@ -278,6 +279,27 @@ internal sealed partial class CatalogAssembler
         }
 
         return lower.Contains("television") || lower.Contains("miniseries") || lower.Contains("web series") || lower.Contains("anime");
+    }
+
+    private static string[] LanguagesOf(SeedTitle seed, WdEntity? entity, IReadOnlyDictionary<string, string> labels, MazeShow? show)
+    {
+        if (seed.Kind == TitleKind.Series)
+        {
+            var name = Languages.Normalize(show?.Language);
+            return name is null ? [] : [name];
+        }
+
+        if (entity is null)
+        {
+            return [];
+        }
+
+        return entity.Languages
+            .Select(id => labels.TryGetValue(id, out var label) ? Languages.Normalize(label) : null)
+            .Where(name => name is not null)
+            .Cast<string>()
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .ToArray();
     }
 
     private static int? ChooseYear(string text, WdEntity? entity, MazeShow? show)

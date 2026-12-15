@@ -76,6 +76,17 @@ public static partial class CatalogValidator
             errors.Add($"{label}: runtime or season count is required.");
         }
 
+        if (entry.OriginalLanguages is not null)
+        {
+            foreach (var language in entry.OriginalLanguages)
+            {
+                if (!string.Equals(Languages.Normalize(language), language, StringComparison.Ordinal))
+                {
+                    errors.Add($"{label}: language '{language}' is not a sourced language name.");
+                }
+            }
+        }
+
         if (entry.Kind == TitleKind.Movie && !ContentRatings.IsMpaOrNr(entry.ContentRating))
         {
             errors.Add($"{label}: movies need an MPA rating or NR.");

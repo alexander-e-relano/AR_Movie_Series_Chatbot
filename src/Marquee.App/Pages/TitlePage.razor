@@ -24,7 +24,22 @@ else
                     }
                 </p>
                 <p class="genres">@string.Join(" · ", _entry.Genres)</p>
+                @if (_entry.OriginalLanguages.Length > 0)
+                {
+                    <p class="source-note">
+                        Original language: @string.Join(", ", _entry.OriginalLanguages).
+                        @if (_entry.Kind == TitleKind.Movie && !string.IsNullOrWhiteSpace(_entry.WikidataUrl))
+                        {
+                            <a href="@_entry.WikidataUrl" target="_blank" rel="noopener noreferrer">Wikidata</a>
+                        }
+                        else if (!string.IsNullOrWhiteSpace(_entry.TvmazeUrl))
+                        {
+                            <a href="@_entry.TvmazeUrl" target="_blank" rel="noopener noreferrer">TVmaze</a>
+                        }
+                    </p>
+                }
                 <p>@_entry.Synopsis</p>
+                <button type="button" class="btn ghost" aria-pressed="@(_saved ? "true" : "false")" @onclick="ToggleWatch">@(_saved ? "On watchlist" : "Add to watchlist")</button>
                 @if (_entry.SynopsisFromWikipedia && !string.IsNullOrWhiteSpace(_entry.WikipediaUrl))
                 {
                     <p class="source-note">Synopsis shortened from the <a href="@_entry.WikipediaUrl" target="_blank" rel="noopener noreferrer">Wikipedia introduction</a>.</p>
@@ -79,8 +94,10 @@ else
     [Inject] private ITitleCatalog Catalog { get; set; } = default!;
     [Inject] private IRecommendationEngine Engine { get; set; } = default!;
     [Inject] private ViewerPreferences Preferences { get; set; } = default!;
+    [Inject] private WatchlistStore Watch { get; set; } = default!;
 
     private TitleEntry? _entry;
+    private bool _saved;
 
     private IReadOnlyList<TriviaFact> VisibleFacts =>
         _entry?.Trivia.Where(fact => Preferences.SpoilersRevealed || !fact.Spoiler).ToArray() ?? [];
@@ -94,13 +111,31 @@ else
         ? []
         : Engine.MoreLike(_entry, new RecommendationQuery { IncludeAdult = Preferences.IncludeAdult }, 4);
 
-    protected override void OnInitialized() => Preferences.Changed += Refresh;
+    protected override void OnInitialized()
+    {
+        Preferences.Changed += Refresh;
+        Watch.Changed += Refresh;
+    }
 
-    protected override void OnParametersSet() => _entry = Catalog.FindById(Id);
+    protected override void OnParametersSet()
+    {
+        _entry = Catalog.FindById(Id);
+        _saved = Watch.Contains(Id);
+    }
 
     private async Task Reveal() => await Preferences.SetSpoilersAsync(true);
 
-    private void Refresh() => _ = InvokeAsync(StateHasChanged);
+    private async Task ToggleWatch() => await Watch.ToggleAsync(Id);
 
-    public void Dispose() => Preferences.Changed -= Refresh;
+    private void Refresh()
+    {
+        _saved = Watch.Contains(Id);
+        _ = InvokeAsync(StateHasChanged);
+    }
+
+    public void Dispose()
+    {
+        Preferences.Changed -= Refresh;
+        Watch.Changed -= Refresh;
+    }
 }

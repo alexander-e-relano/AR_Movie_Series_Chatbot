@@ -21,9 +21,13 @@ public static class CatalogMerge
 
             var current = kept[index];
             var rating = PreserveRating(current, entry);
-            if (!string.Equals(rating, current.ContentRating, StringComparison.Ordinal))
+            var languages = entry.OriginalLanguages is { Length: > 0 }
+                ? entry.OriginalLanguages
+                : current.OriginalLanguages ?? [];
+            var languageChanged = !(current.OriginalLanguages ?? []).SequenceEqual(languages, StringComparer.Ordinal);
+            if (!string.Equals(rating, current.ContentRating, StringComparison.Ordinal) || languageChanged)
             {
-                kept[index] = current with { ContentRating = rating };
+                kept[index] = current with { ContentRating = rating, OriginalLanguages = languages };
             }
         }
 
@@ -53,7 +57,8 @@ public static class CatalogMerge
                 || !string.Equals(a.ContentRating, b.ContentRating, StringComparison.Ordinal)
                 || !string.Equals(a.Synopsis, b.Synopsis, StringComparison.Ordinal)
                 || !string.Equals(a.PosterUrl, b.PosterUrl, StringComparison.Ordinal)
-                || a.Trivia.Length != b.Trivia.Length)
+                || a.Trivia.Length != b.Trivia.Length
+                || !(a.OriginalLanguages ?? []).SequenceEqual(b.OriginalLanguages ?? [], StringComparer.Ordinal))
             {
                 return false;
             }

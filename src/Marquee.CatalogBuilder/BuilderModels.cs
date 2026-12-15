@@ -32,12 +32,13 @@ internal sealed record WdEntity(
     int[] Years,
     int? RuntimeMinutes,
     int? Seasons,
-    long? BoxOfficeUsd)
+    long? BoxOfficeUsd,
+    string[] Languages)
 {
     public IEnumerable<string> ReferencedIds() =>
         InstanceOf.Concat(Genres).Concat(Directors).Concat(Writers).Concat(Cast).Concat(Creators)
             .Concat(Composers).Concat(BasedOn).Concat(Networks).Concat(Companies).Concat(Locations)
-            .Concat(Awards).Concat(Ratings);
+            .Concat(Awards).Concat(Ratings).Concat(Languages);
 }
 
 internal sealed record MazeShow(
@@ -49,4 +50,5 @@ internal sealed record MazeShow(
     string[] Genres,
     string? Summary,
     string? ImageUrl,
-    string Url);
+    string Url,
+    string? Language);

@@ -24,5 +24,7 @@ public sealed record RecommendationQuery
 
     public string? Text { get; init; }
 
+    public string? Language { get; init; }
+
     public IReadOnlyList<string> ExcludeIds { get; init; } = [];
 }

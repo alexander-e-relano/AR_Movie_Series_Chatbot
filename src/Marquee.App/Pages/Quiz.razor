@@ -1,0 +1,100 @@
+@page "/quiz"
+@implements IDisposable
+
+<PageTitle>Quiz · @Persona.Name</PageTitle>
+
+<section class="page-intro">
+    <h1>Quiz</h1>
+    <p class="lede">One sourced fact at a time. Spoilers stay covered unless you ask, and the answer links the source.</p>
+    <p class="quiz-score" aria-live="polite">@_correct of @_asked</p>
+</section>
+
+@if (_round is null)
+{
+    <p>I don't know a sourced fact I can ask, and I won't invent one.</p>
+}
+else
+{
+    <article class="detail">
+        <h2>Which title is this about?</h2>
+        <ul class="trivia">
+            <li>
+                <p class="fact-copy"><q>@_round.Prompt</q></p>
+                @if (_picked is not null)
+                {
+                    <a class="source-link" href="@_round.SourceUrl" target="_blank" rel="noopener noreferrer">Source: @_round.SourceName</a>
+                }
+            </li>
+        </ul>
+        <div class="quiz-choices" role="group" aria-label="Answers">
+            @foreach (var choice in _round.Choices)
+            {
+                var right = _picked is not null && choice.Id == _round.CorrectId;
+                var wrong = _picked == choice.Id && choice.Id != _round.CorrectId;
+                <button type="button" class="btn @(right ? "right" : "") @(wrong ? "wrong" : "")" disabled="@(_picked is not null)" @onclick="() => Answer(choice.Id)">
+                    @choice.Title (@choice.Year)
+                </button>
+            }
+        </div>
+        @if (_picked is not null)
+        {
+            <p role="status">@(_picked == _round.CorrectId ? "That's the one." : "Not that shelf. The source is under the fact.")</p>
+            <button type="button" class="btn solid" @onclick="Next">Next fact</button>
+        }
+    </article>
+}
+
+@code {
+    [Inject] private ITitleCatalog Catalog { get; set; } = default!;
+    [Inject] private ViewerPreferences Preferences { get; set; } = default!;
+
+    private readonly HashSet<string> _used = new(StringComparer.Ordinal);
+    private QuizRound? _round;
+    private string? _picked;
+    private int _asked;
+    private int _correct;
+
+    protected override void OnInitialized()
+    {
+        Preferences.Changed += Deal;
+        Deal();
+    }
+
+    private void Deal()
+    {
+        _picked = null;
+        _round = TriviaQuiz.Create(Catalog.All, Random.Shared, Preferences.SpoilersRevealed, Preferences.IncludeAdult, _used);
+        if (_round is null && _used.Count > 0)
+        {
+            _used.Clear();
+            _round = TriviaQuiz.Create(Catalog.All, Random.Shared, Preferences.SpoilersRevealed, Preferences.IncludeAdult, _used);
+        }
+
+        _ = InvokeAsync(StateHasChanged);
+    }
+
+    private void Answer(string id)
+    {
+        if (_round is null || _picked is not null)
+        {
+            return;
+        }
+
+        _picked = id;
+        _asked++;
+        if (id == _round.CorrectId)
+        {
+            _correct++;
+        }
+
+        var fact = Catalog.FindById(_round.CorrectId)?.Trivia.FirstOrDefault(item => item.Text == _round.FactText);
+        if (fact is not null && Catalog.FindById(_round.CorrectId) is TitleEntry entry)
+        {
+            _used.Add(TriviaQuiz.Key(entry, fact));
+        }
+    }
+
+    private void Next() => Deal();
+
+    public void Dispose() => Preferences.Changed -= Deal;
+}

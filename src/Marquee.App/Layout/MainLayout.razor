@@ -45,6 +45,14 @@
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.2" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2" /></svg>
                 <span class="label">Discover</span>
             </NavLink>
+            <NavLink href="quiz" title="Quiz" aria-label="Quiz">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M9.2 9.3a2.8 2.8 0 1 1 3.5 2.6c-.6.3-.9.8-.9 1.5V14.2" /><path d="M12 17h.01" /></svg>
+                <span class="label">Quiz</span>
+            </NavLink>
+            <NavLink href="watchlist" title="Watchlist" aria-label="Watchlist">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-3.2L6 20V5.5a1 1 0 0 1 1-1z" /></svg>
+                <span class="label">Watchlist</span>
+            </NavLink>
             <NavLink href="about" title="About" aria-label="About">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" /><path d="M12 11v5M12 8h.01" /></svg>
                 <span class="label">About</span>
@@ -89,6 +97,7 @@
     [Inject] private ViewerPreferences Preferences { get; set; } = default!;
     [Inject] private IJSRuntime Js { get; set; } = default!;
     [Inject] private NavigationManager Nav { get; set; } = default!;
+    [Inject] private WatchlistStore Watch { get; set; } = default!;
 
     private FactDialog? _dialog;
     private bool _spoilers;
@@ -112,6 +121,7 @@
         if (firstRender)
         {
             await Preferences.LoadAsync();
+            await Watch.LoadAsync();
             _spoilers = Preferences.SpoilersRevealed;
             var stored = await Js.InvokeAsync<string?>("marqueeTheme.read");
             var prefersDark = await Js.InvokeAsync<bool>("marqueeTheme.prefersDark");

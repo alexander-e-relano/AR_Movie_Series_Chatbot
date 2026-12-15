@@ -1,0 +1,42 @@
+@page "/watchlist"
+@implements IDisposable
+
+<PageTitle>Watchlist · @Persona.Name</PageTitle>
+
+<section class="page-intro">
+    <h1>Watchlist</h1>
+    <p class="lede">Saved in this browser. It stays when you close the tab.</p>
+</section>
+
+@if (Titles.Count == 0)
+{
+    <p>Nothing saved yet. Add a title from Discover, or from its card.</p>
+    <p><a href="discover">Browse the shelf</a></p>
+}
+else
+{
+    <p aria-live="polite">@Titles.Count saved</p>
+    <div class="catalog-grid">
+        @foreach (var entry in Titles)
+        {
+            <TitleCard Entry="entry" ShowSynopsis="false" />
+        }
+    </div>
+}
+
+@code {
+    [Inject] private ITitleCatalog Catalog { get; set; } = default!;
+    [Inject] private WatchlistStore Watch { get; set; } = default!;
+
+    private IReadOnlyList<TitleEntry> Titles => Watch.Ids
+        .Select(id => Catalog.FindById(id))
+        .Where(entry => entry is not null)
+        .Cast<TitleEntry>()
+        .ToArray();
+
+    protected override void OnInitialized() => Watch.Changed += Refresh;
+
+    private void Refresh() => _ = InvokeAsync(StateHasChanged);
+
+    public void Dispose() => Watch.Changed -= Refresh;
+}

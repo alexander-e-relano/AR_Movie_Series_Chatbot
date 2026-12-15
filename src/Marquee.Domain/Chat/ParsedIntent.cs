@@ -22,5 +22,7 @@ public sealed record ParsedIntent
 
     public string? Rating { get; init; }
 
+    public string? Language { get; init; }
+
     public bool IncludeAdult { get; init; }
 }

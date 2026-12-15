@@ -1,13 +1,15 @@
+using System.Text.RegularExpressions;
 using Marquee.Domain.Catalog;
 using Marquee.Domain.Recommend;
 
 namespace Marquee.Domain.Chat;
 
-public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine engine, IntentParser parser) : IChatBrain
+public sealed partial class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine engine, IntentParser parser) : IChatBrain
 {
     public ChatReply Reply(ChatRequest request)
     {
         var intent = parser.Parse(request.Message);
+        intent = AttachShelfLanguage(intent, request.Message);
         var includeAdult = request.IncludeAdult || intent.IncludeAdult;
         intent = intent with { IncludeAdult = includeAdult };
         return intent.Kind switch
@@ -244,6 +246,39 @@ public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine 
     private static IEnumerable<TriviaFact> VisibleFacts(TitleEntry title, bool spoilers) =>
         title.Trivia.Where(fact => spoilers || !fact.Spoiler);
 
+    private ParsedIntent AttachShelfLanguage(ParsedIntent intent, string message)
+    {
+        if (intent.Language is not null)
+        {
+            return intent;
+        }
+
+        var shelfNames = catalog.All.SelectMany(Languages.Of).Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
+        var language = intent.Language ?? Languages.Mention(message, shelfNames);
+        if (language is null)
+        {
+            return intent;
+        }
+
+        var next = intent.Language is null ? intent with { Language = language } : intent;
+        if (next.Kind is IntentKind.Recommend or IntentKind.More or IntentKind.MoreLike)
+        {
+            return next;
+        }
+
+        var stripped = KindWords().Replace(Languages.Strip(message, shelfNames), " ");
+        stripped = Space().Replace(stripped, " ").Trim();
+        return stripped.Length < 2 && next.Kind is IntentKind.AboutTitle or IntentKind.Help
+            ? next with { Kind = IntentKind.Recommend, TitleQuery = null }
+            : next;
+    }
+
+    [GeneratedRegex(@"\b(movies|movie|films|film|shows|show|series|tv|television)\b", RegexOptions.IgnoreCase)]
+    private static partial Regex KindWords();
+
+    [GeneratedRegex(@"\s+")]
+    private static partial Regex Space();
+
     private static RecommendationQuery ToQuery(ParsedIntent intent, IReadOnlyList<string> exclude) => new()
     {
         Kind = intent.Type,
@@ -253,6 +288,7 @@ public sealed class RulesChatBrain(ITitleCatalog catalog, IRecommendationEngine 
         DecadeStart = intent.DecadeStart,
         Runtime = intent.Runtime,
         Rating = intent.Rating,
+        Language = intent.Language,
         IncludeAdult = intent.IncludeAdult,
         ExcludeIds = exclude
     };

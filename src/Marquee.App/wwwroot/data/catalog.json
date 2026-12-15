@@ -42,6 +42,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q169082",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 48715
     },
     {
@@ -104,6 +107,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/84261/12-12-12",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 30810
     },
     {
@@ -151,6 +157,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "12 Angry Men"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 58607
     },
@@ -209,6 +218,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q26824229",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 23730
     },
     {
@@ -249,6 +261,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q15052276",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Japanese"
+      ],
       "notability": 21741
     },
     {
@@ -303,6 +319,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q103474",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 191541
     },
     {
@@ -368,6 +387,9 @@
       "aliases": [
         "24 (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 155043
     },
     {
@@ -429,6 +451,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q229633",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 176699
     },
     {
@@ -488,6 +513,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/537/30-rock",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 132497
     },
     {
@@ -543,6 +571,9 @@
       "aliases": [
         "A Beautiful Mind"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 59149
     },
     {
@@ -594,6 +625,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q710745",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Mandarin",
+        "Standard Taiwanese Mandarin"
+      ],
       "notability": 20216
     },
     {
@@ -642,6 +677,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q108946",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 47997
     },
     {
@@ -690,6 +728,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1306472",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 36451
     },
     {
@@ -751,6 +792,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q329434",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 92306
     },
     {
@@ -804,6 +848,7 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q42895115",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [],
       "notability": 40412
     },
     {
@@ -849,6 +894,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q123690368",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69480
     },
     {
@@ -902,6 +950,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q23925035",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese",
+        "Japanese Sign Language"
+      ],
       "notability": 64118
     },
     {
@@ -960,6 +1012,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/55350/abbott-elementary",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 74420
     },
     {
@@ -1003,6 +1058,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q4668586",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German",
+        "English"
+      ],
       "notability": 28869
     },
     {
@@ -1062,6 +1121,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/290/adventure-time",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 207315
     },
     {
@@ -1116,6 +1178,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1166/agatha-christie-poirot",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 59845
     },
     {
@@ -1164,6 +1229,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1905968",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 126574
     },
     {
@@ -1219,6 +1287,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q215518",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 132427
     },
     {
@@ -1280,6 +1351,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/62248/alchemy-of-souls",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 90267
     },
     {
@@ -1326,6 +1400,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/3738/alfred-hitchcock-presents",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 33949
     },
     {
@@ -1384,6 +1461,9 @@
       "aliases": [
         "Alias (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 67205
     },
     {
@@ -1438,6 +1518,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q189875",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 85461
     },
     {
@@ -1501,6 +1584,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q103569",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 175414
     },
     {
@@ -1563,6 +1649,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q104814",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 214280
     },
     {
@@ -1614,6 +1703,9 @@
       "aliases": [
         "All Creatures Great and Small (2020 TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 96954
     },
     {
@@ -1662,6 +1754,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/47199/all-of-us-are-dead",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 55630
     },
     {
@@ -1717,6 +1812,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q466781",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "English"
+      ],
       "notability": 62886
     },
     {
@@ -1764,6 +1863,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q474098",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish"
+      ],
       "notability": 27158
     },
     {
@@ -1803,6 +1905,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q637820",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French"
+      ],
       "notability": 56068
     },
     {
@@ -1863,6 +1968,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19803462",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49713
     },
     {
@@ -1917,6 +2025,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q484048",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French"
+      ],
       "notability": 48126
     },
     {
@@ -1954,6 +2065,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q56874855",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Putonghua"
+      ],
       "notability": 23769
     },
     {
@@ -2015,6 +2129,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q44612834",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 74087
     },
     {
@@ -2078,6 +2195,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/52341/andor",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 258934
     },
     {
@@ -2130,6 +2250,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Anohana"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 50651
     },
@@ -2189,6 +2312,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q123185887",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Russian",
+        "Armenian"
+      ],
       "notability": 71642
     },
     {
@@ -2251,6 +2379,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q182692",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 148994
     },
     {
@@ -2291,6 +2422,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q61639822",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 26891
     },
     {
@@ -2346,6 +2480,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q106428",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 74191
     },
     {
@@ -2392,6 +2529,7 @@
       "aliases": [
         "Arcane (TV series)"
       ],
+      "originalLanguages": [],
       "notability": 106185
     },
     {
@@ -2448,6 +2586,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/43830/are-you-afraid-of-the-dark",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 71265
     },
     {
@@ -2510,6 +2651,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q20382729",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69189
     },
     {
@@ -2548,6 +2692,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q62073524",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 35610
     },
     {
@@ -2587,6 +2734,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q51797794",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Standard Chinese"
+      ],
       "notability": 13483
     },
     {
@@ -2649,6 +2799,9 @@
       "aliases": [
         "Atlanta (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69784
     },
     {
@@ -2695,6 +2848,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/38753/avatar-the-last-airbender",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 121992
     },
     {
@@ -2755,6 +2911,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q23781155",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 212021
     },
     {
@@ -2816,6 +2975,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q23780914",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 206696
     },
     {
@@ -2876,6 +3038,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q21001674",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Telugu"
+      ],
       "notability": 167606
     },
     {
@@ -2934,6 +3099,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q13897247",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Tamil",
+        "Telugu"
+      ],
       "notability": 101365
     },
     {
@@ -2995,6 +3164,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q91540",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 211027
     },
     {
@@ -3042,6 +3214,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q43051",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 65546
     },
     {
@@ -3095,6 +3270,9 @@
       "aliases": [
         "Band of Brothers (miniseries)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 88835
     },
     {
@@ -3135,6 +3313,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q16837651",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Malayalam"
+      ],
       "notability": 44678
     },
     {
@@ -3185,6 +3366,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q55436290",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 272767
     },
     {
@@ -3238,6 +3422,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q2558109",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 70485
     },
     {
@@ -3294,6 +3481,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Barry (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 173852
     },
@@ -3357,6 +3547,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q116852",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 105634
     },
     {
@@ -3418,6 +3611,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q166262",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 115376
     },
     {
@@ -3483,6 +3679,9 @@
       "aliases": [
         "Battlestar Galactica (2004 TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 89235
     },
     {
@@ -3541,6 +3740,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q179673",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 186457
     },
     {
@@ -3591,6 +3793,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q320384",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49677
     },
     {
@@ -3644,6 +3849,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q659609",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 29102
     },
     {
@@ -3702,6 +3910,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q652186",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 37128
     },
     {
@@ -3738,6 +3949,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q104184744",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 51348
     },
     {
@@ -3786,6 +4000,12 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q369492",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German",
+        "Hindi",
+        "English",
+        "Punjabi"
+      ],
       "notability": 42358
     },
     {
@@ -3848,6 +4068,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/618/better-call-saul",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 174658
     },
     {
@@ -3906,6 +4129,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q13091172",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 125058
     },
     {
@@ -3971,6 +4197,9 @@
       "aliases": [
         "Big Little Lies (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 119340
     },
     {
@@ -4028,6 +4257,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/305/black-mirror",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 220042
     },
     {
@@ -4088,6 +4320,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q23780734",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "American English"
+      ],
       "notability": 316405
     },
     {
@@ -4127,6 +4362,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q4922844",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49016
     },
     {
@@ -4190,6 +4428,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q184843",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 152185
     },
     {
@@ -4247,6 +4488,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q21500755",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 149330
     },
     {
@@ -4292,6 +4536,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/60458/blade-runner-2099",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 31582
     },
     {
@@ -4345,6 +4592,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q66823622",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 100653
     },
     {
@@ -4392,6 +4642,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/51112/blue-eye-samurai",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 41087
     },
     {
@@ -4446,6 +4699,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/25504/blue-planet-ii",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 65794
     },
     {
@@ -4497,6 +4753,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Bluey (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 199081
     },
@@ -4561,6 +4820,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/102/boardwalk-empire",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 67705
     },
     {
@@ -4612,6 +4874,9 @@
       "aliases": [
         "Bocchi the Rock! (TV series)"
       ],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 98187
     },
     {
@@ -4656,6 +4921,7 @@
       "aliases": [
         "Bodyguard (British TV series)"
       ],
+      "originalLanguages": [],
       "notability": 46303
     },
     {
@@ -4712,6 +4978,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/184/bojack-horseman",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 101865
     },
     {
@@ -4762,6 +5031,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Bones (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 76315
     },
@@ -4819,6 +5091,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q181776",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 56793
     },
     {
@@ -4866,6 +5141,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q55605752",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 61640
     },
     {
@@ -4922,6 +5200,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q165394",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 48061
     },
     {
@@ -4981,6 +5262,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q896103",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 29437
     },
     {
@@ -5032,6 +5316,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q126796",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 83718
     },
     {
@@ -5096,6 +5383,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/169/breaking-bad",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 219487
     },
     {
@@ -5155,6 +5445,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1354148",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi",
+        "English",
+        "Punjabi"
+      ],
       "notability": 17550
     },
     {
@@ -5215,6 +5510,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/42966/bridgerton",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 248096
     },
     {
@@ -5267,6 +5565,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/306/broadchurch",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 79234
     },
     {
@@ -5330,6 +5631,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/49/brooklyn-nine-nine",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 68661
     },
     {
@@ -5382,6 +5686,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q3280697",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 9688
     },
     {
@@ -5423,6 +5730,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q137356269",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 32616
     },
     {
@@ -5481,6 +5791,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q774269",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "English"
+      ],
       "notability": 10728
     },
     {
@@ -5526,6 +5840,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/427/buffy-the-vampire-slayer",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 204597
     },
     {
@@ -5569,6 +5886,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q232000",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "English"
+      ],
       "notability": 46715
     },
     {
@@ -5616,6 +5937,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q25136757",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French",
+        "Italian",
+        "English"
+      ],
       "notability": 226633
     },
     {
@@ -5678,6 +6004,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/394/call-the-midwife",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 50516
     },
     {
@@ -5722,6 +6051,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/91075/call-the-midwife-sisters-in-arms",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 6354
     },
     {
@@ -5783,6 +6115,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1765358",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 195246
     },
     {
@@ -5831,6 +6166,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/39824/carole-tuesday",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 45666
     },
     {
@@ -5893,6 +6231,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q162672",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 56407
     },
     {
@@ -5958,6 +6299,9 @@
       "aliases": [
         "Casablanca (film)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 113875
     },
     {
@@ -6005,6 +6349,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q213411",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 57218
     },
     {
@@ -6069,6 +6416,9 @@
       "aliases": [
         "Castle (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 84684
     },
     {
@@ -6125,6 +6475,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q498577",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 135317
     },
     {
@@ -6184,6 +6537,9 @@
       "aliases": [
         "Castlevania (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 99717
     },
     {
@@ -6228,6 +6584,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q208108",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 56993
     },
     {
@@ -6277,6 +6636,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q111458251",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 52685
     },
     {
@@ -6326,6 +6688,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/553/cheers",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 102639
     },
     {
@@ -6388,6 +6753,9 @@
       "aliases": [
         "Chernobyl (miniseries)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 134953
     },
     {
@@ -6449,6 +6817,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q644987",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 75189
     },
     {
@@ -6503,6 +6874,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q766263",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Cantonese"
+      ],
       "notability": 45306
     },
     {
@@ -6562,6 +6936,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q191753",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 80217
     },
     {
@@ -6613,6 +6990,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q464032",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Italian"
+      ],
       "notability": 28323
     },
     {
@@ -6672,6 +7052,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q24815",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 200845
     },
     {
@@ -6710,6 +7093,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q18218448",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German",
+        "English",
+        "Portuguese"
+      ],
       "notability": 45638
     },
     {
@@ -6758,6 +7146,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q220741",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Portuguese"
+      ],
       "notability": 59474
     },
     {
@@ -6819,6 +7210,9 @@
       "aliases": [
         "Clueless"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 71158
     },
     {
@@ -6876,6 +7270,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q5815826",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "English"
+      ],
       "notability": 105288
     },
     {
@@ -6926,6 +7324,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/466/columbo",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 70464
     },
     {
@@ -6985,6 +7386,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q493755",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 39817
     },
     {
@@ -7046,6 +7450,9 @@
       "aliases": [
         "Community (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 154265
     },
     {
@@ -7094,6 +7501,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q116701124",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 113247
     },
     {
@@ -7154,6 +7564,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q270215",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 67929
     },
     {
@@ -7205,6 +7618,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q632668",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 39070
     },
     {
@@ -7259,6 +7675,7 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q5174583",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [],
       "notability": 89249
     },
     {
@@ -7315,6 +7732,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/42756/crash-landing-on-you",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 236458
     },
     {
@@ -7359,6 +7779,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/2260/crazy-ex-girlfriend",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 108770
     },
     {
@@ -7422,6 +7845,14 @@
       "aliases": [
         "Crazy Rich Asians"
       ],
+      "originalLanguages": [
+        "French",
+        "English",
+        "Cantonese",
+        "Malay",
+        "Singaporean Mandarin",
+        "Singaporean Hokkien"
+      ],
       "notability": 186142
     },
     {
@@ -7480,6 +7911,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q18822138",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 66811
     },
     {
@@ -7543,6 +7977,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q273978",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Chinese",
+        "Mandarin",
+        "Standard Chinese"
+      ],
       "notability": 89274
     },
     {
@@ -7596,6 +8035,9 @@
       "aliases": [
         "Dark (TV series)"
       ],
+      "originalLanguages": [
+        "German"
+      ],
       "notability": 123704
     },
     {
@@ -7644,6 +8086,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/845/dawsons-creek",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 98651
     },
     {
@@ -7686,6 +8131,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/436/dead-like-me",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 38532
     },
     {
@@ -7744,6 +8192,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q106316",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 43006
     },
     {
@@ -7805,6 +8256,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19347291",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 179146
     },
     {
@@ -7870,6 +8324,9 @@
       "aliases": [
         "Deadwood (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 82986
     },
     {
@@ -7914,6 +8371,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1437/death-in-paradise",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 57460
     },
     {
@@ -7974,6 +8434,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q100889636",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean",
+        "Mandarin"
+      ],
       "notability": 96370
     },
     {
@@ -8020,6 +8484,7 @@
       "aliases": [
         "Demon Slayer: Kimetsu no Yaiba (TV series)"
       ],
+      "originalLanguages": [],
       "notability": 159602
     },
     {
@@ -8079,6 +8544,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/33320/derry-girls",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 87443
     },
     {
@@ -8139,6 +8607,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q247854",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 162050
     },
     {
@@ -8201,6 +8672,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Devs (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 39343
     },
@@ -8268,6 +8742,9 @@
       "aliases": [
         "Dexter (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 99507
     },
     {
@@ -8328,6 +8805,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q105598",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 187019
     },
     {
@@ -8380,6 +8860,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/84536/dig",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 16493
     },
     {
@@ -8429,6 +8912,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q849343",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 103646
     },
     {
@@ -8481,6 +8967,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1141252",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Italian",
+        "Spanish",
+        "English"
+      ],
       "notability": 64846
     },
     {
@@ -8529,6 +9020,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/990/doc-martin",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 42901
     },
     {
@@ -8574,6 +9068,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/210/doctor-who",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 276538
     },
     {
@@ -8620,6 +9117,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/251/downton-abbey",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 148865
     },
     {
@@ -8680,6 +9180,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q105702",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 86311
     },
     {
@@ -8726,6 +9229,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19824636",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 29064
     },
     {
@@ -8768,6 +9274,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q838514",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Yue Chinese"
+      ],
       "notability": 29297
     },
     {
@@ -8821,6 +9330,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Dumbo"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 76933
     },
@@ -8883,6 +9395,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q60834962",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 209691
     },
     {
@@ -8928,6 +9443,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q124714245",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 97417
     },
     {
@@ -8988,6 +9506,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q109228991",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 168571
     },
     {
@@ -9034,6 +9555,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q21935651",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French",
+        "German",
+        "English"
+      ],
       "notability": 158438
     },
     {
@@ -9094,6 +9620,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q11621",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 127004
     },
     {
@@ -9140,6 +9669,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q696905",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Mandarin"
+      ],
       "notability": 30120
     },
     {
@@ -9198,6 +9730,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q112801489",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 123921
     },
     {
@@ -9254,6 +9789,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Elementary (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 258442
     },
@@ -9313,6 +9851,9 @@
       "aliases": [
         "Elsbeth (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 177800
     },
     {
@@ -9370,6 +9911,9 @@
       "aliases": [
         "Encanto"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 164425
     },
     {
@@ -9417,6 +9961,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q331617",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 82590
     },
     {
@@ -9461,6 +10008,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "ER (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 54601
     },
@@ -9512,6 +10062,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q208269",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 96909
     },
     {
@@ -9573,6 +10126,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q83808444",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Cantonese",
+        "Mandarin"
+      ],
       "notability": 114306
     },
     {
@@ -9632,6 +10190,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q16635326",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49466
     },
     {
@@ -9679,6 +10240,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Exit 8 (film)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 45587
     },
@@ -9740,6 +10304,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/62357/extraordinary-attorney-woo",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 116993
     },
     {
@@ -9782,6 +10349,12 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1353408",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Japanese",
+        "Cantonese",
+        "Mandarin"
+      ],
       "notability": 34953
     },
     {
@@ -9848,6 +10421,9 @@
       "aliases": [
         "Fallout (American TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 63939
     },
     {
@@ -9904,6 +10480,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q943192",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 151871
     },
     {
@@ -9947,6 +10526,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q465275",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 53849
     },
     {
@@ -9998,6 +10580,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Fargo (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 63715
     },
@@ -10061,6 +10646,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q222720",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 71451
     },
     {
@@ -10108,6 +10696,9 @@
       "aliases": [
         "Father Brown (2013 TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 56189
     },
     {
@@ -10154,6 +10745,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q498906",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 117693
     },
     {
@@ -10210,6 +10804,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q517958",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 53955
     },
     {
@@ -10266,6 +10863,9 @@
       "aliases": [
         "Fight Club"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 109456
     },
     {
@@ -10317,6 +10917,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q9321426",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 121088
     },
     {
@@ -10373,6 +10976,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q132863",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 112638
     },
     {
@@ -10438,6 +11044,9 @@
       "aliases": [
         "Firefly (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 136510
     },
     {
@@ -10491,6 +11100,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q42708010",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 57751
     },
     {
@@ -10549,6 +11161,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/16149/fleabag",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69620
     },
     {
@@ -10597,6 +11212,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q76450209",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Danish"
+      ],
       "notability": 59060
     },
     {
@@ -10659,6 +11278,9 @@
       "aliases": [
         "For All Mankind (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 134493
     },
     {
@@ -10703,6 +11325,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q55081822",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 68690
     },
     {
@@ -10764,6 +11389,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q134773",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 102605
     },
     {
@@ -10816,6 +11444,9 @@
       "aliases": [
         "Foundation (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 113316
     },
     {
@@ -10864,6 +11495,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q901213",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 62489
     },
     {
@@ -10919,6 +11553,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/53775/frasier",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 80508
     },
     {
@@ -10954,6 +11591,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q58814632",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 36161
     },
     {
@@ -11010,6 +11650,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/9747/free",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 59176
     },
     {
@@ -11056,6 +11699,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q673486",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 21305
     },
     {
@@ -11118,6 +11764,9 @@
       "aliases": [
         "Friday Night Lights (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 84146
     },
     {
@@ -11161,6 +11810,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q118375",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 36152
     },
     {
@@ -11210,6 +11862,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/431/friends",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 163591
     },
     {
@@ -11260,6 +11915,7 @@
       "aliases": [
         "Frieren (TV series)"
       ],
+      "originalLanguages": [],
       "notability": 63615
     },
     {
@@ -11320,6 +11976,9 @@
       "aliases": [
         "Fringe (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 151370
     },
     {
@@ -11357,6 +12016,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/85216/frisco-king",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 14138
     },
     {
@@ -11406,6 +12068,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q194726",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 50752
     },
     {
@@ -11463,6 +12128,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q246283",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 291381
     },
     {
@@ -11523,6 +12191,9 @@
       "aliases": [
         "Frozen 2"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 130406
     },
     {
@@ -11581,6 +12252,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/2071/fullmetal-alchemist-brotherhood",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 56988
     },
     {
@@ -11640,6 +12314,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/538/futurama",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 155877
     },
     {
@@ -11703,6 +12380,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/82/game-of-thrones",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 336282
     },
     {
@@ -11751,6 +12431,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q202211",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 57960
     },
     {
@@ -11793,6 +12476,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q25136235",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 76679
     },
     {
@@ -11849,6 +12535,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1066948",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 69799
     },
     {
@@ -11912,6 +12601,9 @@
       "aliases": [
         "Ghostbusters"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 210668
     },
     {
@@ -11951,6 +12643,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/95121/gift",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 22320
     },
     {
@@ -12006,6 +12701,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/525/gilmore-girls",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 139628
     },
     {
@@ -12062,6 +12760,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q128518",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 74706
     },
     {
@@ -12117,6 +12818,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q84712797",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 81345
     },
     {
@@ -12183,6 +12887,9 @@
       "aliases": [
         "Glee (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 191048
     },
     {
@@ -12240,6 +12947,9 @@
       "aliases": [
         "GLOW (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 66584
     },
     {
@@ -12289,6 +12999,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q14920425",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 70898
     },
     {
@@ -12348,6 +13061,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q154817",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German"
+      ],
       "notability": 30718
     },
     {
@@ -12400,6 +13116,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q193835",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 113142
     },
     {
@@ -12462,6 +13181,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q42047",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 81144
     },
     {
@@ -12504,6 +13226,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/567/gossip-girl",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 129055
     },
     {
@@ -12548,6 +13273,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q274520",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 67581
     },
     {
@@ -12609,6 +13337,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q2579784",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 113586
     },
     {
@@ -12663,6 +13394,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/396/gravity-falls",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 147195
     },
     {
@@ -12702,6 +13436,9 @@
       "aliases": [
         "Great Pretender (TV series)"
       ],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 26061
     },
     {
@@ -12738,6 +13475,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q2104352",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 23990
     },
     {
@@ -12798,6 +13538,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/67/greys-anatomy",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 330563
     },
     {
@@ -12840,6 +13583,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1067409",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 22197
     },
     {
@@ -12902,6 +13648,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q488655",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 189114
     },
     {
@@ -12963,6 +13712,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/16150/guardian-the-lonely-and-great-god",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 83840
     },
     {
@@ -13025,6 +13777,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q5887360",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 240906
     },
     {
@@ -13074,6 +13829,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q73895818",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 67093
     },
     {
@@ -13123,6 +13881,7 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q4277",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [],
       "notability": 73079
     },
     {
@@ -13184,6 +13943,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/54914/hacks",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 156206
     },
     {
@@ -13243,6 +14005,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/11862/haibane-renmei",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 51189
     },
     {
@@ -13293,6 +14058,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q221103",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 111251
     },
     {
@@ -13357,6 +14125,9 @@
       "aliases": [
         "Halt and Catch Fire (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 223156
     },
     {
@@ -13413,6 +14184,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1204213",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "Cantonese"
+      ],
       "notability": 42097
     },
     {
@@ -13475,6 +14250,9 @@
       "aliases": [
         "Happy Valley (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 37961
     },
     {
@@ -13522,6 +14300,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1752675",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 18953
     },
     {
@@ -13578,6 +14359,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Harry Potter (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 87334
     },
@@ -13640,6 +14424,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q102244",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 97421
     },
     {
@@ -13700,6 +14487,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q161678",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "parseltongue"
+      ],
       "notability": 95655
     },
     {
@@ -13759,6 +14550,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q232009",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 112453
     },
     {
@@ -13819,6 +14613,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q102225",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 113443
     },
     {
@@ -13877,6 +14674,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q161687",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 122515
     },
     {
@@ -13936,6 +14736,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q102235",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 119626
     },
     {
@@ -13997,6 +14800,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q102438",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 165378
     },
     {
@@ -14058,6 +14864,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q102448",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 122136
     },
     {
@@ -14121,6 +14930,9 @@
       "aliases": [
         "Heartstopper (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 72247
     },
     {
@@ -14181,6 +14993,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q42198",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69876
     },
     {
@@ -14235,6 +15050,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1551916",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 50980
     },
     {
@@ -14295,6 +15113,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q788822",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69538
     },
     {
@@ -14351,6 +15172,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q271189",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 103474
     },
     {
@@ -14397,6 +15221,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q260379",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Mandarin"
+      ],
       "notability": 40790
     },
     {
@@ -14443,6 +15270,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q123169099",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Telugu"
+      ],
       "notability": 32182
     },
     {
@@ -14496,6 +15326,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q23755544",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 63757
     },
     {
@@ -14555,6 +15388,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/56464/hometown-cha-cha-cha",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 207897
     },
     {
@@ -14601,6 +15437,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Honey (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 11541
     },
@@ -14657,6 +15496,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q511914",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 43981
     },
     {
@@ -14714,6 +15556,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Horimiya (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 13887
     },
@@ -14775,6 +15620,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/46260/hospital-playlist",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 120747
     },
     {
@@ -14839,6 +15687,9 @@
       "aliases": [
         "House (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 189116
     },
     {
@@ -14882,6 +15733,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q369388",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Standard Chinese"
+      ],
       "notability": 27481
     },
     {
@@ -14944,6 +15798,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/44778/house-of-the-dragon",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 115753
     },
     {
@@ -14988,6 +15845,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/171/how-i-met-your-mother",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 160827
     },
     {
@@ -15044,6 +15904,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q29011",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 58573
     },
     {
@@ -15092,6 +15955,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/38317/i-may-destroy-you",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49760
     },
     {
@@ -15141,6 +16007,9 @@
       "aliases": [
         "I Swear (film)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 33893
     },
     {
@@ -15181,6 +16050,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q34905518",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 20082
     },
     {
@@ -15227,6 +16099,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q38685547",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 26956
     },
     {
@@ -15273,6 +16148,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1056853",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Cantonese"
+      ],
       "notability": 54799
     },
     {
@@ -15333,6 +16211,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q25188",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French",
+        "English",
+        "Japanese"
+      ],
       "notability": 142664
     },
     {
@@ -15387,6 +16270,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q24832112",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 114985
     },
     {
@@ -15449,6 +16335,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q714057",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Cantonese"
+      ],
       "notability": 48843
     },
     {
@@ -15490,6 +16379,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q136391219",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 27257
     },
     {
@@ -15541,6 +16433,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Insecure (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 123388
     },
@@ -15602,6 +16497,9 @@
       "aliases": [
         "Inside Out"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 178773
     },
     {
@@ -15650,6 +16548,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q113877606",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 100118
     },
     {
@@ -15710,6 +16611,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q13417189",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 156438
     },
     {
@@ -15768,6 +16672,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Invincible (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 89861
     },
@@ -15831,6 +16738,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q573743",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Cantonese"
+      ],
       "notability": 54726
     },
     {
@@ -15892,6 +16802,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q192724",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 135527
     },
     {
@@ -15947,6 +16860,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q28065409",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Japanese"
+      ],
       "notability": 76883
     },
     {
@@ -16006,6 +16923,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q138095047",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Italian"
+      ],
       "notability": 8745
     },
     {
@@ -16068,6 +16988,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q204191",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 109732
     },
     {
@@ -16122,6 +17045,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/48104/its-okay-to-not-be-okay",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 103099
     },
     {
@@ -16181,6 +17107,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/45540/itaewon-class",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 81273
     },
     {
@@ -16238,6 +17167,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q108376991",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Tamil"
+      ],
       "notability": 94394
     },
     {
@@ -16301,6 +17233,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/128/jane-the-virgin",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 76234
     },
     {
@@ -16363,6 +17298,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q189505",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 172718
     },
     {
@@ -16410,6 +17348,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1279290",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 11732
     },
     {
@@ -16454,6 +17395,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/3588/joan-of-arcadia",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 94358
     },
     {
@@ -16509,6 +17453,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q15732802",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Russian",
+        "Hungarian"
+      ],
       "notability": 190027
     },
     {
@@ -16565,6 +17514,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q80322358",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 111074
     },
     {
@@ -16619,6 +17571,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q42759035",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 208595
     },
     {
@@ -16661,6 +17616,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q108940271",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Korean",
+        "Mandarin"
+      ],
       "notability": 30885
     },
     {
@@ -16714,6 +17674,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q73536766",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 65071
     },
     {
@@ -16768,6 +17731,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q79503",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 95385
     },
     {
@@ -16831,6 +17797,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Jurassic Park"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 245044
     },
@@ -16896,6 +17865,9 @@
       "aliases": [
         "Justified (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 76971
     },
     {
@@ -16954,6 +17926,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "K-On! (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 67138
     },
@@ -17015,6 +17990,9 @@
       "aliases": [
         "KGF: Chapter 1"
       ],
+      "originalLanguages": [
+        "Kannada"
+      ],
       "notability": 133138
     },
     {
@@ -17061,6 +18039,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "KGF: Chapter 2"
+      ],
+      "originalLanguages": [
+        "Kannada"
       ],
       "notability": 147760
     },
@@ -17122,6 +18103,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q466443",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 60352
     },
     {
@@ -17179,6 +18163,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q219396",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 98711
     },
     {
@@ -17239,6 +18226,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q507490",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 83531
     },
     {
@@ -17293,6 +18283,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q196602",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 59675
     },
     {
@@ -17354,6 +18347,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/22904/killing-eve",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 152410
     },
     {
@@ -17416,6 +18412,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/17312/kims-convenience",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49747
     },
     {
@@ -17473,6 +18472,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/115/king-of-the-hill",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 100382
     },
     {
@@ -17521,6 +18523,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q84203429",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 77699
     },
     {
@@ -17582,6 +18587,9 @@
       "aliases": [
         "Kingdom (South Korean TV series)"
       ],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 87598
     },
     {
@@ -17632,6 +18640,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q67208596",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 38796
     },
     {
@@ -17693,6 +18704,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q57982486",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 156833
     },
     {
@@ -17750,6 +18764,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q193577",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 44704
     },
     {
@@ -17806,6 +18823,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q18786471",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 36579
     },
     {
@@ -17864,6 +18884,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q470759",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Cantonese"
+      ],
       "notability": 93699
     },
     {
@@ -17917,6 +18940,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q134548431",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish"
+      ],
       "notability": 154574
     },
     {
@@ -17952,6 +18978,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q139374374",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French",
+        "Italian"
+      ],
       "notability": 47576
     },
     {
@@ -18012,6 +19042,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q20856802",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 123748
     },
     {
@@ -18074,6 +19107,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q278053",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 123179
     },
     {
@@ -18134,6 +19170,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q172284",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 102028
     },
     {
@@ -18192,6 +19231,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q27480769",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 59246
     },
     {
@@ -18237,6 +19279,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q57958005",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French"
+      ],
       "notability": 52645
     },
     {
@@ -18297,6 +19342,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q843949",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi",
+        "English"
+      ],
       "notability": 68739
     },
     {
@@ -18359,6 +19408,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q228186",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 103316
     },
     {
@@ -18418,6 +19470,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q500093",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 72796
     },
     {
@@ -18458,6 +19513,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19355",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German",
+        "Italian"
+      ],
       "notability": 48970
     },
     {
@@ -18513,6 +19572,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q36092",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Hawaiian"
+      ],
       "notability": 82587
     },
     {
@@ -18574,6 +19637,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/353/line-of-duty",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 114345
     },
     {
@@ -18634,6 +19700,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q192073",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 83265
     },
     {
@@ -18691,6 +19760,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q56881140",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 81580
     },
     {
@@ -18753,6 +19825,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q24053263",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 226359
     },
     {
@@ -18817,6 +19892,9 @@
       "aliases": [
         "Loki (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 117240
     },
     {
@@ -18868,6 +19946,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q51879925",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Standard Chinese"
+      ],
       "notability": 19606
     },
     {
@@ -18922,6 +20003,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Lost (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 178918
     },
@@ -18984,6 +20068,12 @@
       "aliases": [
         "Lost in Translation"
       ],
+      "originalLanguages": [
+        "French",
+        "German",
+        "English",
+        "Japanese"
+      ],
       "notability": 139412
     },
     {
@@ -19038,6 +20128,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1146503",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 28541
     },
     {
@@ -19096,6 +20189,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q190588",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 55229
     },
     {
@@ -19143,6 +20239,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/75084/lovely-runner",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 100005
     },
     {
@@ -19201,6 +20300,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q97925311",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 114694
     },
     {
@@ -19247,6 +20349,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q125453590",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Telugu"
+      ],
       "notability": 25259
     },
     {
@@ -19310,6 +20415,9 @@
       "aliases": [
         "Luther (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 43959
     },
     {
@@ -19370,6 +20478,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1757288",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 132157
     },
     {
@@ -19417,6 +20528,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/385/mad-men",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 162612
     },
     {
@@ -19469,6 +20583,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q923925",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 54339
     },
     {
@@ -19518,6 +20635,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1417721",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French",
+        "English"
+      ],
       "notability": 22492
     },
     {
@@ -19581,6 +20702,9 @@
       "aliases": [
         "Maniac (miniseries)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 43420
     },
     {
@@ -19638,6 +20762,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q124636001",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Malayalam"
+      ],
       "notability": 60177
     },
     {
@@ -19679,6 +20806,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q330113",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French"
+      ],
       "notability": 47405
     },
     {
@@ -19723,6 +20853,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/40546/mare-of-easttown",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 84191
     },
     {
@@ -19783,6 +20916,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q631103",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 136771
     },
     {
@@ -19837,6 +20973,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q190525",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 79488
     },
     {
@@ -19880,6 +21019,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q488169",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 34420
     },
     {
@@ -19925,6 +21067,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/328/midsomer-murders",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 54745
     },
     {
@@ -19979,6 +21124,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q939736",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 30128
     },
     {
@@ -20037,6 +21185,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q184255",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 39523
     },
     {
@@ -20090,6 +21241,10 @@
       "aliases": [
         "Minari"
       ],
+      "originalLanguages": [
+        "English",
+        "Korean"
+      ],
       "notability": 47596
     },
     {
@@ -20129,6 +21284,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Miss Marple (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 32291
     },
@@ -20185,6 +21343,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1741232",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 51451
     },
     {
@@ -20238,6 +21399,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q29261993",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French",
+        "English"
+      ],
       "notability": 186693
     },
     {
@@ -20298,6 +21463,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q18647981",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 127639
     },
     {
@@ -20338,6 +21506,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Mob Psycho 100 (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 58291
     },
@@ -20400,6 +21571,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/80/modern-family",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 162407
     },
     {
@@ -20462,6 +21636,7 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q29647346",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [],
       "notability": 157323
     },
     {
@@ -20511,6 +21686,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q221820",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 53036
     },
     {
@@ -20569,6 +21747,9 @@
       "aliases": [
         "Monk (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49142
     },
     {
@@ -20623,6 +21804,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q945586",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 26074
     },
     {
@@ -20682,6 +21866,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q187726",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 87710
     },
     {
@@ -20718,6 +21905,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Moonage Daydream (film)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 32798
     },
@@ -20777,6 +21967,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q21527875",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 80090
     },
     {
@@ -20819,6 +22012,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q217112",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 84971
     },
     {
@@ -20880,6 +22076,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1871/mr-robot",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 130203
     },
     {
@@ -20939,6 +22138,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q537407",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 105334
     },
     {
@@ -21002,6 +22204,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/2083/murder-she-wrote",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 57289
     },
     {
@@ -21043,6 +22248,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "My Hero Academia (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 217465
     },
@@ -21087,6 +22295,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q39571",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 90632
     },
     {
@@ -21134,6 +22345,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q99372651",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 22377
     },
     {
@@ -21194,6 +22408,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/41530/mythic-quest",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 68883
     },
     {
@@ -21257,6 +22474,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/2705/narcos",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 70848
     },
     {
@@ -21306,6 +22526,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/37787/narcos-mexico",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 63651
     },
     {
@@ -21365,6 +22588,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Naruto (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 93833
     },
@@ -21428,6 +22654,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q309366",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 33398
     },
     {
@@ -21485,6 +22714,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q8885676",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 87200
     },
     {
@@ -21532,6 +22764,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1925/neon-genesis-evangelion",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 147399
     },
     {
@@ -21596,6 +22831,9 @@
       "aliases": [
         "Never Have I Ever (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 110515
     },
     {
@@ -21652,6 +22890,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/58/new-girl",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 93003
     },
     {
@@ -21705,6 +22946,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q15154975",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 79099
     },
     {
@@ -21764,6 +23008,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/91455/nine-to-six",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 14149
     },
     {
@@ -21812,6 +23059,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q107176162",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "English"
+      ],
       "notability": 151164
     },
     {
@@ -21868,6 +23119,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q223139",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 74601
     },
     {
@@ -21916,6 +23170,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q200672",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "English"
+      ],
       "notability": 47625
     },
     {
@@ -21960,6 +23218,9 @@
       "aliases": [
         "November 1963 (film)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 16055
     },
     {
@@ -22003,6 +23264,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1141420",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 26939
     },
     {
@@ -22058,6 +23322,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/53962/odd-taxi",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 66013
     },
     {
@@ -22119,6 +23386,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q475693",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 54430
     },
     {
@@ -22166,6 +23436,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/95719/on-your-ground",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 10119
     },
     {
@@ -22225,6 +23498,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q165512",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 89927
     },
     {
@@ -22284,6 +23560,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q83973479",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 51695
     },
     {
@@ -22347,6 +23626,9 @@
       "aliases": [
         "One Tree Hill (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 117557
     },
     {
@@ -22401,6 +23683,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 95643
     },
     {
@@ -22444,6 +23729,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/95410/oobah-scams-for-a-better-tomorrow",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 4627
     },
     {
@@ -22503,6 +23791,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q108839994",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 240069
     },
     {
@@ -22562,6 +23853,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q503313",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 29885
     },
     {
@@ -22625,6 +23919,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/61/orphan-black",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 92337
     },
     {
@@ -22684,6 +23981,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/58766/our-beloved-summer",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 44264
     },
     {
@@ -22739,6 +24039,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/17868/our-planet",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49133
     },
     {
@@ -22798,6 +24101,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1744/over-the-garden-wall",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69527
     },
     {
@@ -22861,6 +24167,9 @@
       "aliases": [
         "Oz (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 44400
     },
     {
@@ -22916,6 +24225,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Ozark (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 110345
     },
@@ -22976,6 +24288,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q15055478",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 52456
     },
     {
@@ -23030,6 +24345,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q27590871",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 75306
     },
     {
@@ -23077,6 +24395,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q216006",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish"
+      ],
       "notability": 81397
     },
     {
@@ -23125,6 +24446,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q578595",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 57491
     },
     {
@@ -23183,6 +24507,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/2482/paranoia-agent",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 56724
     },
     {
@@ -23234,6 +24561,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q198028",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 45400
     },
     {
@@ -23294,6 +24624,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q61448040",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 134990
     },
     {
@@ -23340,6 +24673,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q7137311",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 38082
     },
     {
@@ -23400,6 +24736,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/174/parks-and-recreation",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 199864
     },
     {
@@ -23444,6 +24783,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q116025865",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Korean"
+      ],
       "notability": 94128
     },
     {
@@ -23506,6 +24849,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/269/peaky-blinders",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 94274
     },
     {
@@ -23556,6 +24902,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1205051",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 49869
     },
     {
@@ -23600,6 +24949,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q477965",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French"
+      ],
       "notability": 35229
     },
     {
@@ -23660,6 +25012,9 @@
       "aliases": [
         "Person of Interest (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 85669
     },
     {
@@ -23718,6 +25073,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q270470",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 82563
     },
     {
@@ -23776,6 +25134,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q204057",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 40175
     },
     {
@@ -23818,6 +25179,9 @@
       "aliases": [
         "Physical (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 24027
     },
     {
@@ -23857,6 +25221,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Ping Pong (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 10014
     },
@@ -23903,6 +25270,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q23647131",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 37591
     },
     {
@@ -23955,6 +25325,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q4341553",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 84834
     },
     {
@@ -24017,6 +25390,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q46717",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 81383
     },
     {
@@ -24077,6 +25453,12 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q7117022",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi",
+        "Urdu",
+        "Rajasthani",
+        "Bhojpuri"
+      ],
       "notability": 119841
     },
     {
@@ -24122,6 +25504,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Planet Earth (2006 TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 72617
     },
@@ -24171,6 +25556,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/22036/planet-earth-ii",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 58465
     },
     {
@@ -24230,6 +25618,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q218894",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 127685
     },
     {
@@ -24283,6 +25674,9 @@
       "aliases": [
         "Poker Face (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 95944
     },
     {
@@ -24330,6 +25724,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q594033",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Yue Chinese"
+      ],
       "notability": 49004
     },
     {
@@ -24384,6 +25781,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q236728",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 47320
     },
     {
@@ -24439,6 +25839,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q108760382",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 70220
     },
     {
@@ -24475,6 +25878,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q498375",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 34200
     },
     {
@@ -24534,6 +25940,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q63246568",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French"
+      ],
       "notability": 87621
     },
     {
@@ -24596,6 +26005,9 @@
       "aliases": [
         "Pose (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 145085
     },
     {
@@ -24648,6 +26060,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q124467044",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Malayalam"
+      ],
       "notability": 33112
     },
     {
@@ -24705,6 +26120,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19895421",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Malayalam"
+      ],
       "notability": 72975
     },
     {
@@ -24768,6 +26186,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/177/pretty-little-liars",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 135331
     },
     {
@@ -24827,6 +26248,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q270385",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 114292
     },
     {
@@ -24882,6 +26306,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q186572",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 125081
     },
     {
@@ -24944,6 +26371,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/541/prison-break",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 114506
     },
     {
@@ -24991,6 +26421,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q3404003",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 29721
     },
     {
@@ -25053,6 +26486,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/517/psych",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 45806
     },
     {
@@ -25116,6 +26552,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q163038",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 138670
     },
     {
@@ -25166,6 +26605,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q104123",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 173732
     },
     {
@@ -25211,6 +26653,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/918/pushing-daisies",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 56009
     },
     {
@@ -25265,6 +26710,9 @@
       "aliases": [
         "Queen (2013 film)"
       ],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 76593
     },
     {
@@ -25316,6 +26764,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q60683357",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 31245
     },
     {
@@ -25378,6 +26829,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/60126/queen-charlotte-a-bridgerton-story",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 47465
     },
     {
@@ -25426,6 +26880,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/67633/queen-of-tears",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 129332
     },
     {
@@ -25486,6 +26943,9 @@
       "aliases": [
         "Queer Eye (2018 TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 132184
     },
     {
@@ -25545,6 +27005,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q174284",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 215836
     },
     {
@@ -25605,6 +27068,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q188845",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 52983
     },
     {
@@ -25666,6 +27132,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q924135",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi",
+        "English",
+        "Punjabi"
+      ],
       "notability": 115385
     },
     {
@@ -25713,6 +27184,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q135465",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 92007
     },
     {
@@ -25767,6 +27241,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q170035",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French",
+        "English"
+      ],
       "notability": 104572
     },
     {
@@ -25818,6 +27296,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q66738105",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 114765
     },
     {
@@ -25862,6 +27343,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q34414",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 53166
     },
     {
@@ -25915,6 +27399,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q117696",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 40026
     },
     {
@@ -25960,6 +27447,7 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19657395",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [],
       "notability": 122049
     },
     {
@@ -26015,6 +27503,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/44909/reservation-dogs",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 114694
     },
     {
@@ -26077,6 +27568,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q181803",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 106263
     },
     {
@@ -26134,6 +27628,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/216/rick-and-morty",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 143742
     },
     {
@@ -26192,6 +27689,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q188652",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 94453
     },
     {
@@ -26230,6 +27730,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1569662",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 30827
     },
     {
@@ -26281,6 +27784,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q27959455",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "Mixtec"
+      ],
       "notability": 48220
     },
     {
@@ -26327,6 +27834,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q136458718",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German"
+      ],
       "notability": 36592
     },
     {
@@ -26386,6 +27896,9 @@
       "aliases": [
         "RRR"
       ],
+      "originalLanguages": [
+        "Telugu"
+      ],
       "notability": 279671
     },
     {
@@ -26427,6 +27940,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q468697",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German"
+      ],
       "notability": 34672
     },
     {
@@ -26470,6 +27986,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1768437",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 34763
     },
     {
@@ -26521,6 +28040,9 @@
       "aliases": [
         "Russian Doll (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 57904
     },
     {
@@ -26570,6 +28092,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/91452/sacred-jewel",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 9180
     },
     {
@@ -26626,6 +28151,7 @@
       "aliases": [
         "Sailor Moon (TV series)"
       ],
+      "originalLanguages": [],
       "notability": 73748
     },
     {
@@ -26678,6 +28204,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/4924/samurai-champloo",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 86052
     },
     {
@@ -26738,6 +28267,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q165817",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 190875
     },
     {
@@ -26799,6 +28331,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q483941",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 115076
     },
     {
@@ -26857,6 +28392,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1775/schitts-creek",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 108924
     },
     {
@@ -26913,6 +28451,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q287708",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 21394
     },
     {
@@ -26962,6 +28503,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/530/seinfeld",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 150360
     },
     {
@@ -27022,6 +28566,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q17183770",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 76641
     },
     {
@@ -27084,6 +28631,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1367/sense8",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 142009
     },
     {
@@ -27140,6 +28690,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1938/serial-experiments-lain",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 83350
     },
     {
@@ -27201,6 +28754,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q189540",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 125215
     },
     {
@@ -27268,6 +28824,9 @@
       "aliases": [
         "Severance (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 123795
     },
     {
@@ -27323,6 +28882,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Sex Education (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 95585
     },
@@ -27383,6 +28945,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q65768589",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Mandarin"
+      ],
       "notability": 224635
     },
     {
@@ -27441,6 +29007,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q536299",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Cantonese",
+        "Mandarin"
+      ],
       "notability": 40109
     },
     {
@@ -27485,6 +29055,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Sharp Objects (miniseries)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 72368
     },
@@ -27551,6 +29124,9 @@
       "aliases": [
         "Sherlock (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 129163
     },
     {
@@ -27608,6 +29184,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1966/shirobako",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 50517
     },
     {
@@ -27665,6 +29244,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q483815",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 134617
     },
     {
@@ -27725,6 +29307,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q485983",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 76489
     },
     {
@@ -27785,6 +29370,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/58323/shrinking",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 88348
     },
     {
@@ -27849,6 +29437,9 @@
       "aliases": [
         "Sh\u014Dgun (2024 TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 131120
     },
     {
@@ -27899,6 +29490,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q17337292",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 38853
     },
     {
@@ -27949,6 +29543,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Signal (South Korean TV series)"
+      ],
+      "originalLanguages": [
+        "Korean"
       ],
       "notability": 56363
     },
@@ -28013,6 +29610,9 @@
       "aliases": [
         "Silicon Valley (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 82451
     },
     {
@@ -28070,6 +29670,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Silo (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 119113
     },
@@ -28132,6 +29735,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q309153",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69448
     },
     {
@@ -28173,6 +29779,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q776302",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 36238
     },
     {
@@ -28217,6 +29826,9 @@
       "aliases": [
         "Six Feet Under (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 66810
     },
     {
@@ -28257,6 +29869,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Skip Beat! (Taiwanese TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 15110
     },
@@ -28315,6 +29930,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q215617",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 157579
     },
     {
@@ -28369,6 +29987,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/45039/slow-horses",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 166670
     },
     {
@@ -28418,6 +30039,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q125076",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi",
+        "English"
+      ],
       "notability": 94367
     },
     {
@@ -28478,6 +30103,9 @@
       "aliases": [
         "Snow White and the Seven Dwarfs (film)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 131125
     },
     {
@@ -28535,6 +30163,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q60738683",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Standard Chinese",
+        "Putonghua"
+      ],
       "notability": 8827
     },
     {
@@ -28585,6 +30217,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q190086",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 67685
     },
     {
@@ -28641,6 +30276,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Sonny Boy (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 46786
     },
@@ -28704,6 +30342,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/76/sons-of-anarchy",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 108939
     },
     {
@@ -28765,6 +30406,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q108006",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 70053
     },
     {
@@ -28827,6 +30471,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q484442",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 144905
     },
     {
@@ -28884,6 +30531,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q190145",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 122998
     },
     {
@@ -28942,6 +30592,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q76448600",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 195369
     },
     {
@@ -29001,6 +30654,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q29588607",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 154019
     },
     {
@@ -29062,6 +30718,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q68934496",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 252291
     },
     {
@@ -29118,6 +30777,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q155653",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 106219
     },
     {
@@ -29177,6 +30839,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q18154496",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 66378
     },
     {
@@ -29222,6 +30887,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Spy \u00D7 Family (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 98597
     },
@@ -29284,6 +30952,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/43687/squid-game",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 134189
     },
     {
@@ -29345,6 +31016,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q494722",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69109
     },
     {
@@ -29401,6 +31075,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/493/star-trek-deep-space-nine",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 102421
     },
     {
@@ -29463,6 +31140,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/48090/star-trek-strange-new-worlds",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 143840
     },
     {
@@ -29518,6 +31198,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/491/star-trek-the-next-generation",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 138774
     },
     {
@@ -29576,6 +31259,7 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1077",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [],
       "notability": 149156
     },
     {
@@ -29637,6 +31321,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Star Wars (film)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 202661
     },
@@ -29700,6 +31387,9 @@
       "aliases": [
         "Station Eleven (miniseries)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49448
     },
     {
@@ -29753,6 +31443,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q762140",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 21849
     },
     {
@@ -29794,6 +31487,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Steins;Gate (TV series)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 43849
     },
@@ -29853,6 +31549,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1615/steven-universe",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 175972
     },
     {
@@ -29899,6 +31598,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q2351784",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 40345
     },
     {
@@ -29963,6 +31665,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/2993/stranger-things",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 129618
     },
     {
@@ -30025,6 +31730,9 @@
       "aliases": [
         "Succession (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 103967
     },
     {
@@ -30065,6 +31773,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q104213699",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 56271
     },
     {
@@ -30119,6 +31830,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q715526",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 84889
     },
     {
@@ -30173,6 +31887,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q193570",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 93211
     },
     {
@@ -30213,6 +31930,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q738662",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 29625
     },
     {
@@ -30274,6 +31994,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q213053",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 116459
     },
     {
@@ -30315,6 +32038,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Superstore (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 80690
     },
@@ -30372,6 +32098,9 @@
       "aliases": [
         "Suzume"
       ],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 122330
     },
     {
@@ -30428,6 +32157,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1759650",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 40808
     },
     {
@@ -30478,6 +32210,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Sweet Home (TV series)"
+      ],
+      "originalLanguages": [
+        "Korean"
       ],
       "notability": 72449
     },
@@ -30533,6 +32268,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/89763/sword-silence",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 26310
     },
     {
@@ -30593,6 +32331,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1043614",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi",
+        "English"
+      ],
       "notability": 88967
     },
     {
@@ -30639,6 +32381,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Tales from the Crypt (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 30993
     },
@@ -30697,6 +32442,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Tangled"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 121913
     },
@@ -30760,6 +32508,9 @@
       "aliases": [
         "Tantara (TV series)"
       ],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 22875
     },
     {
@@ -30813,6 +32564,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q208696",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 80791
     },
     {
@@ -30874,6 +32628,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q47221",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 95080
     },
     {
@@ -30934,6 +32691,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/44458/ted-lasso",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 169458
     },
     {
@@ -30987,6 +32747,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Tenet"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 147903
     },
@@ -31045,6 +32808,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q170564",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 242449
     },
     {
@@ -31105,6 +32871,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q185071",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 33467
     },
     {
@@ -31158,6 +32927,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q7712287",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Indonesian"
+      ],
       "notability": 56999
     },
     {
@@ -31215,6 +32987,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Afterparty (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 70869
     },
@@ -31277,6 +33052,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/85058/the-altruists",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 13321
     },
     {
@@ -31337,6 +33115,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q270510",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 34061
     },
     {
@@ -31397,6 +33178,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q182218",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 238798
     },
     {
@@ -31459,6 +33243,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q61117344",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 213289
     },
     {
@@ -31519,6 +33306,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Bear (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 173508
     },
@@ -31581,6 +33371,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/66/the-big-bang-theory",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 165955
     },
     {
@@ -31623,6 +33416,12 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q337078",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German",
+        "Spanish",
+        "English",
+        "Hebrew"
+      ],
       "notability": 78162
     },
     {
@@ -31678,6 +33477,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19850715",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 50220
     },
     {
@@ -31725,6 +33527,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q206497",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49097
     },
     {
@@ -31768,6 +33573,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Blue Road (TV series)"
+      ],
+      "originalLanguages": [
+        "Korean"
       ],
       "notability": 14576
     },
@@ -31830,6 +33638,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q725946",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 85938
     },
     {
@@ -31884,6 +33695,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q47482560",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 124296
     },
     {
@@ -31951,6 +33765,9 @@
       "aliases": [
         "The Boys (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 245467
     },
     {
@@ -32009,6 +33826,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q499152",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 64241
     },
     {
@@ -32068,6 +33888,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q101112656",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 75975
     },
     {
@@ -32127,6 +33950,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q223299",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 48325
     },
     {
@@ -32187,6 +34013,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q111270010",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 77372
     },
     {
@@ -32231,6 +34060,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Crown (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 101559
     },
@@ -32294,6 +34126,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q163872",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 283722
     },
     {
@@ -32356,6 +34191,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q189330",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 213806
     },
     {
@@ -32395,6 +34233,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q133885802",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 46238
     },
     {
@@ -32451,6 +34292,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q172975",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 48758
     },
     {
@@ -32510,6 +34354,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q223316",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 129652
     },
     {
@@ -32565,6 +34412,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q223163",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 121604
     },
     {
@@ -32627,6 +34477,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q181795",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 218657
     },
     {
@@ -32691,6 +34544,9 @@
       "aliases": [
         "The Exorcist"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 212602
     },
     {
@@ -32740,6 +34596,9 @@
       "aliases": [
         "The Expanse (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 116217
     },
     {
@@ -32778,6 +34637,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q60611804",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Japanese",
+        "Standard Chinese"
+      ],
       "notability": 41824
     },
     {
@@ -32833,6 +34697,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q14704171",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 77318
     },
     {
@@ -32887,6 +34754,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Gallerist (film)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 17921
     },
@@ -32946,6 +34816,9 @@
       "aliases": [
         "The Gilded Age (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 157473
     },
     {
@@ -32989,6 +34862,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q336012",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 27240
     },
     {
@@ -33052,6 +34928,9 @@
       "aliases": [
         "The Glory (TV series)"
       ],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 80264
     },
     {
@@ -33113,6 +34992,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q47703",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Italian",
+        "English"
+      ],
       "notability": 174427
     },
     {
@@ -33175,6 +35058,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q184768",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Sicilian"
+      ],
       "notability": 61969
     },
     {
@@ -33218,6 +35105,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/2790/the-good-place",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 89904
     },
     {
@@ -33268,6 +35158,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q636043",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 52580
     },
     {
@@ -33329,6 +35222,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q217627",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 70690
     },
     {
@@ -33391,6 +35287,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q3521099",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 152595
     },
     {
@@ -33439,6 +35338,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1155695",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Chinese"
+      ],
       "notability": 30479
     },
     {
@@ -33479,6 +35381,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q208263",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 41923
     },
     {
@@ -33521,6 +35426,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q20444585",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese",
+        "Korean"
+      ],
       "notability": 53623
     },
     {
@@ -33573,6 +35482,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q204374",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 48652
     },
     {
@@ -33625,6 +35537,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q112114745",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 50251
     },
     {
@@ -33671,6 +35586,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q478748",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 38763
     },
     {
@@ -33729,6 +35647,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q213787",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 111422
     },
     {
@@ -33791,6 +35712,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q212965",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 138050
     },
     {
@@ -33853,6 +35777,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q574583",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 100672
     },
     {
@@ -33914,6 +35841,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q14918344",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 103734
     },
     {
@@ -33969,6 +35899,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q213326",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 101373
     },
     {
@@ -34017,6 +35950,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q595",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French"
+      ],
       "notability": 89318
     },
     {
@@ -34075,6 +36011,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q867283",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 82034
     },
     {
@@ -34122,6 +36061,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/539/the-it-crowd",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 37582
     },
     {
@@ -34181,6 +36123,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q2296376",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 49739
     },
     {
@@ -34236,6 +36181,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q199839",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 95238
     },
     {
@@ -34298,6 +36246,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Last Kingdom (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 49676
     },
@@ -34363,6 +36314,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Last of Us (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 345783
     },
@@ -34430,6 +36384,9 @@
       "aliases": [
         "The Leftovers (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 78054
     },
     {
@@ -34489,6 +36446,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/178/the-legend-of-korra",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 150912
     },
     {
@@ -34542,6 +36502,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q2608065",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 93929
     },
     {
@@ -34600,6 +36563,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q36479",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 195630
     },
     {
@@ -34656,6 +36622,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q190135",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 96164
     },
     {
@@ -34714,6 +36683,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q153882",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "German"
+      ],
       "notability": 43819
     },
     {
@@ -34775,6 +36747,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q127367",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 85703
     },
     {
@@ -34835,6 +36810,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q131074",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 116013
     },
     {
@@ -34896,6 +36874,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q164963",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 78002
     },
     {
@@ -34948,6 +36929,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q13423399",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi",
+        "English"
+      ],
       "notability": 55939
     },
     {
@@ -35012,6 +36997,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/38963/the-mandalorian",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 164722
     },
     {
@@ -35074,6 +37062,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q18547944",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 123087
     },
     {
@@ -35134,6 +37125,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/19807/the-marvelous-mrs-maisel",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 183880
     },
     {
@@ -35197,6 +37191,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q83495",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 180725
     },
     {
@@ -35259,6 +37256,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/116/the-mentalist",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 43038
     },
     {
@@ -35300,6 +37300,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q54021143",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 77753
     },
     {
@@ -35349,6 +37352,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q309246",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish"
+      ],
       "notability": 39862
     },
     {
@@ -35398,6 +37404,11 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q202508",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Arabic",
+        "Egyptian"
+      ],
       "notability": 69595
     },
     {
@@ -35442,6 +37453,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/79407/the-murder-of-jonbenet-ramsey",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 16070
     },
     {
@@ -35488,6 +37502,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1557308",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 19241
     },
     {
@@ -35530,6 +37547,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q316555",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 35993
     },
     {
@@ -35578,6 +37598,7 @@
       "aliases": [
         "The Night Manager (British TV series)"
       ],
+      "originalLanguages": [],
       "notability": 77383
     },
     {
@@ -35626,6 +37647,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/14157/the-night-of",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 46738
     },
     {
@@ -35683,6 +37707,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q322328",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 122959
     },
     {
@@ -35744,6 +37771,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q936576",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 22823
     },
     {
@@ -35793,6 +37823,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/776/the-oc",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 134482
     },
     {
@@ -35849,6 +37882,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/6763/the-oa",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 78489
     },
     {
@@ -35908,6 +37944,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Office (American TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 207598
     },
@@ -35969,6 +38008,7 @@
       "aliases": [
         "The Office (British TV series)"
       ],
+      "originalLanguages": [],
       "notability": 29196
     },
     {
@@ -36016,6 +38056,9 @@
       "aliases": [
         "The Pacific (miniseries)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 68986
     },
     {
@@ -36056,6 +38099,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q675468",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 64557
     },
     {
@@ -36100,6 +38146,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Prestige"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 55472
     },
@@ -36159,6 +38208,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q171300",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 140001
     },
     {
@@ -36214,6 +38266,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Princess Bride"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 77401
     },
@@ -36277,6 +38332,9 @@
       "aliases": [
         "The Queen\u0027s Gambit (miniseries)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 102883
     },
     {
@@ -36312,6 +38370,7 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19840623",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [],
       "notability": 25112
     },
     {
@@ -36366,6 +38425,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1197185",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 55327
     },
     {
@@ -36405,6 +38467,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/37387/the-righteous-gemstones",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 107375
     },
     {
@@ -36459,6 +38524,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q216720",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 41796
     },
     {
@@ -36506,6 +38574,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q935105",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 87502
     },
     {
@@ -36552,6 +38623,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q2369793",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 25469
     },
     {
@@ -36604,6 +38678,9 @@
       "aliases": [
         "The Secret in Their Eyes"
       ],
+      "originalLanguages": [
+        "Spanish"
+      ],
       "notability": 39152
     },
     {
@@ -36644,6 +38721,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Secret Lives of Mormon Wives"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 56901
     },
@@ -36696,6 +38776,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q908816",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Irish"
+      ],
       "notability": 28690
     },
     {
@@ -36755,6 +38839,9 @@
       "aliases": [
         "Arrietty"
       ],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 63390
     },
     {
@@ -36803,6 +38890,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q130191924",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Indonesian"
+      ],
       "notability": 13204
     },
     {
@@ -36861,6 +38951,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q172241",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 135048
     },
     {
@@ -36909,6 +39002,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/663/the-shield",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 68937
     },
     {
@@ -36959,6 +39055,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q186341",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 218989
     },
     {
@@ -37020,6 +39119,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q133654",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 83609
     },
     {
@@ -37076,6 +39178,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/83/the-simpsons",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 222687
     },
     {
@@ -37125,6 +39230,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q183063",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 39531
     },
     {
@@ -37184,6 +39292,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q185888",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 119743
     },
     {
@@ -37245,6 +39356,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/527/the-sopranos",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 195410
     },
     {
@@ -37307,6 +39421,9 @@
       "aliases": [
         "The Substance"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 174204
     },
     {
@@ -37362,6 +39479,9 @@
       "aliases": [
         "The Tale of the Princess Kaguya (film)"
       ],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 64635
     },
     {
@@ -37406,6 +39526,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q162255",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 92088
     },
     {
@@ -37462,6 +39585,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Terror (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 95843
     },
@@ -37524,6 +39650,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q15079318",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French",
+        "English"
+      ],
       "notability": 52247
     },
     {
@@ -37572,6 +39702,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q162997",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 37248
     },
     {
@@ -37635,6 +39768,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q210756",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 188367
     },
     {
@@ -37689,6 +39825,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q214801",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 80018
     },
     {
@@ -37747,6 +39886,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/787/the-twilight-zone",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 64325
     },
     {
@@ -37811,6 +39953,9 @@
       "aliases": [
         "The Umbrella Academy (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 109455
     },
     {
@@ -37866,6 +40011,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/523/the-west-wing",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 205185
     },
     {
@@ -37925,6 +40073,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/51394/the-white-lotus",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 89343
     },
     {
@@ -37979,6 +40130,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q124378349",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 99187
     },
     {
@@ -38020,6 +40174,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q888131",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 58144
     },
     {
@@ -38068,6 +40225,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/179/the-wire",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 145381
     },
     {
@@ -38131,6 +40291,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "The Witcher (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 191553
     },
@@ -38197,6 +40360,9 @@
       "aliases": [
         "The Wizard of Oz"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 174702
     },
     {
@@ -38258,6 +40424,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1392744",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 98220
     },
     {
@@ -38322,6 +40491,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/430/the-x-files",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 202178
     },
     {
@@ -38371,6 +40543,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/17128/this-is-us",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 51422
     },
     {
@@ -38434,6 +40609,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q22665878",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 221103
     },
     {
@@ -38493,6 +40671,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q44578",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 236153
     },
     {
@@ -38542,6 +40723,9 @@
       "aliases": [
         "To All the Boys I\u0027ve Loved Before (film)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 32093
     },
     {
@@ -38581,6 +40765,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q917278",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 27190
     },
     {
@@ -38642,6 +40829,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q110138",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 91339
     },
     {
@@ -38697,6 +40887,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q31202708",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 175688
     },
     {
@@ -38758,6 +40951,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/659/torchwood",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 157612
     },
     {
@@ -38814,6 +41010,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q171048",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "English"
+      ],
       "notability": 128079
     },
     {
@@ -38859,6 +41059,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q187266",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 86567
     },
     {
@@ -38913,6 +41116,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q187278",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish",
+        "English"
+      ],
       "notability": 105891
     },
     {
@@ -38970,6 +41177,10 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q18517638",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "American English"
+      ],
       "notability": 92842
     },
     {
@@ -39017,6 +41228,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q20948236",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 43420
     },
     {
@@ -39061,6 +41275,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/85583/trinity",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 25409
     },
     {
@@ -39120,6 +41337,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/5/true-detective",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 102377
     },
     {
@@ -39176,6 +41396,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q104845027",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 93335
     },
     {
@@ -39237,6 +41460,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/59683/twenty-five-twenty-one",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 103271
     },
     {
@@ -39299,6 +41525,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q160071",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 108248
     },
     {
@@ -39357,6 +41586,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/156/twin-peaks",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 147817
     },
     {
@@ -39412,6 +41644,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q174811",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 113653
     },
     {
@@ -39460,6 +41695,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q56000996",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 43733
     },
     {
@@ -39513,6 +41751,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/142/veep",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 82329
     },
     {
@@ -39574,6 +41815,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/473/veronica-mars",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 103797
     },
     {
@@ -39618,6 +41862,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q202548",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 100488
     },
     {
@@ -39671,6 +41918,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "Vikings (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 83672
     },
@@ -39736,6 +41986,9 @@
       "aliases": [
         "Vincenzo (TV series)"
       ],
+      "originalLanguages": [
+        "Korean"
+      ],
       "notability": 87492
     },
     {
@@ -39778,6 +42031,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q736254",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 17341
     },
     {
@@ -39835,6 +42091,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q104905",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 138299
     },
     {
@@ -39870,6 +42129,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q160793",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hebrew"
+      ],
       "notability": 38344
     },
     {
@@ -39934,6 +42196,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/41748/wandavision",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 306784
     },
     {
@@ -39975,6 +42240,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1415964",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 27553
     },
     {
@@ -40035,6 +42303,9 @@
       "aliases": [
         "Watchmen (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 153898
     },
     {
@@ -40088,6 +42359,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q59692464",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 104798
     },
     {
@@ -40154,6 +42428,9 @@
       "aliases": [
         "Wednesday (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 164638
     },
     {
@@ -40190,6 +42467,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q19264058",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 9002
     },
     {
@@ -40234,6 +42514,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "What We Do in the Shadows (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
       ],
       "notability": 230075
     },
@@ -40294,6 +42577,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q471169",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 55139
     },
     {
@@ -40344,6 +42630,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [
         "When Marnie Was There (film)"
+      ],
+      "originalLanguages": [
+        "Japanese"
       ],
       "notability": 39213
     },
@@ -40403,6 +42692,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q15648198",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 69906
     },
     {
@@ -40460,6 +42752,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q842292",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 28644
     },
     {
@@ -40523,6 +42818,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q379873",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 166812
     },
     {
@@ -40577,6 +42875,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q16672466",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish"
+      ],
       "notability": 106013
     },
     {
@@ -40633,6 +42934,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1371768",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 30990
     },
     {
@@ -40682,6 +42986,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q68681463",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 77517
     },
     {
@@ -40734,6 +43041,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q139620282",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "French"
+      ],
       "notability": 9774
     },
     {
@@ -40796,6 +43106,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q20502242",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 203344
     },
     {
@@ -40853,6 +43166,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/1042/wonderfalls",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 34643
     },
     {
@@ -40913,6 +43229,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q956288",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 28132
     },
     {
@@ -40965,6 +43284,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q28891",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 86648
     },
     {
@@ -41019,6 +43341,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q128848",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Spanish"
+      ],
       "notability": 37451
     },
     {
@@ -41081,6 +43406,9 @@
       "aliases": [
         "Yellowstone (TV series)"
       ],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 83878
     },
     {
@@ -41119,6 +43447,12 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q704513",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English",
+        "Mandarin",
+        "Taiwanese Hokkien",
+        "Standard Taiwanese Mandarin"
+      ],
       "notability": 19686
     },
     {
@@ -41162,6 +43496,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q141336617",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 106820
     },
     {
@@ -41224,6 +43561,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/26020/young-sheldon",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 99496
     },
     {
@@ -41280,6 +43620,9 @@
       "tvmazeUrl": "https://www.tvmaze.com/shows/20409/yuri-on-ice",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Japanese"
+      ],
       "notability": 113247
     },
     {
@@ -41339,6 +43682,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q3067642",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "Hindi"
+      ],
       "notability": 75915
     },
     {
@@ -41388,6 +43734,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q218172",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 83050
     },
     {
@@ -41441,6 +43790,9 @@
       "wikidataUrl": "https://www.wikidata.org/wiki/Q15270647",
       "synopsisFromWikipedia": true,
       "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
       "notability": 147964
     }
   ]

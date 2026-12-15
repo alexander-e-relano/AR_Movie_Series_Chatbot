@@ -12,6 +12,11 @@ if (args.Any(argument => string.Equals(argument, "--clean-titles", StringCompari
     return await CleanTitlesAsync(output);
 }
 
+if (args.Any(argument => string.Equals(argument, "--languages", StringComparison.OrdinalIgnoreCase)))
+{
+    return await FillLanguagesAsync(output, cache);
+}
+
 var refresh = args.Any(argument => string.Equals(argument, "--refresh", StringComparison.OrdinalIgnoreCase));
 var seeds = SeedLoader.Load().ToList();
 using var http = new CachedHttp(cache);
@@ -201,6 +206,41 @@ if (errors.Count > 0)
 }
 
 return 0;
+
+static async Task<int> FillLanguagesAsync(string output, string cache)
+{
+    if (!File.Exists(output))
+    {
+        Console.WriteLine($"No catalog at {output}");
+        return 2;
+    }
+
+    await using var stream = File.OpenRead(output);
+    var existing = await JsonSerializer.DeserializeAsync(stream, CatalogJsonContext.Default.CatalogDocument)
+        ?? throw new InvalidOperationException("Catalog did not parse.");
+    using var http = new CachedHttp(cache);
+    var filled = await LanguageBackfill.ApplyAsync(existing, http, CancellationToken.None) with { GeneratedAt = existing.GeneratedAt };
+    var errors = CatalogValidator.Validate(filled);
+    if (errors.Count > 0)
+    {
+        foreach (var error in errors.Take(20))
+        {
+            Console.WriteLine(error);
+        }
+
+        return 2;
+    }
+
+    if (CatalogMerge.SameShelf(existing, filled))
+    {
+        Console.WriteLine($"Languages already recorded ({filled.Entries.Length} entries).");
+        return 0;
+    }
+
+    await File.WriteAllTextAsync(output, JsonSerializer.Serialize(filled, CatalogJsonContext.Default.CatalogDocument));
+    Console.WriteLine($"Recorded original languages on {filled.Entries.Length} entries.");
+    return 0;
+}
 
 static async Task<int> CleanTitlesAsync(string output)
 {

@@ -1,3 +1,8 @@
+window.marqueeStore = {
+  read: (key) => localStorage.getItem(key),
+  write: (key, value) => localStorage.setItem(key, value)
+};
+
 window.marqueeSession = {
   get: (key) => sessionStorage.getItem(key),
   set: (key, value) => sessionStorage.setItem(key, value)
