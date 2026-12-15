@@ -119,23 +119,26 @@ public static class DiscoverFacets
         }
 
         var names = pool.SelectMany(Languages.Of)
+            .Select(Languages.Canonical)
             .Where(name => !name.Equals(Languages.English, StringComparison.OrdinalIgnoreCase))
             .Distinct(StringComparer.OrdinalIgnoreCase)
             .OrderBy(name => name, StringComparer.OrdinalIgnoreCase)
+            .Where(name => Has(engine, basis with { Language = name }))
             .ToList();
-        if (!string.IsNullOrWhiteSpace(selected)
-            && !selected.Equals(Languages.English, StringComparison.OrdinalIgnoreCase)
-            && !selected.Equals(Languages.International, StringComparison.OrdinalIgnoreCase)
-            && !names.Contains(selected, StringComparer.OrdinalIgnoreCase))
+        var selectedName = string.IsNullOrWhiteSpace(selected) ? null : Languages.Canonical(selected);
+        if (selectedName is not null
+            && !selectedName.Equals(Languages.English, StringComparison.OrdinalIgnoreCase)
+            && !selectedName.Equals(Languages.International, StringComparison.OrdinalIgnoreCase)
+            && !names.Contains(selectedName, StringComparer.OrdinalIgnoreCase))
         {
-            names.Add(selected);
+            names.Add(selectedName);
         }
 
-        if (!string.IsNullOrWhiteSpace(selected)
-            && (selected.Equals(Languages.English, StringComparison.OrdinalIgnoreCase) || selected.Equals(Languages.International, StringComparison.OrdinalIgnoreCase))
-            && !groups.Contains(selected, StringComparer.OrdinalIgnoreCase))
+        if (selectedName is not null
+            && (selectedName.Equals(Languages.English, StringComparison.OrdinalIgnoreCase) || selectedName.Equals(Languages.International, StringComparison.OrdinalIgnoreCase))
+            && !groups.Contains(selectedName, StringComparer.OrdinalIgnoreCase))
         {
-            groups.Add(selected);
+            groups.Add(selectedName);
         }
 
         return new LanguageChoices(groups, names);

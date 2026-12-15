@@ -34,8 +34,44 @@ public class LanguageFilterTests
     public void AmericanEnglishStaysInTheEnglishGroup()
     {
         var entry = Fixture.Title("Dialect") with { OriginalLanguages = ["American English"] };
+        Assert.Equal("American English", entry.OriginalLanguages.Single());
         Assert.True(Languages.IsEnglish(entry));
         Assert.False(Languages.IsInternational(entry));
+        Assert.Equal(Languages.English, Languages.Canonical("American English"));
+        Assert.Equal(Languages.English, Languages.Canonical("British English"));
+    }
+
+    [Fact]
+    public void RegionalVariantsFoldIntoTheBaseLanguageAndEmptyOptionsStayHidden()
+    {
+        var american = Fixture.Title("American Story", id: "american-story", genres: ["Comedy"]) with { OriginalLanguages = ["American English"] };
+        var brazilian = Fixture.Title("Brazilian Story", id: "brazilian-story", year: 2019, genres: ["Drama"]) with { OriginalLanguages = ["Brazilian Portuguese"] };
+        var mandarin = Fixture.Title("Mandarin Story", id: "mandarin-story", year: 2018, genres: ["Action"]) with { OriginalLanguages = ["Singaporean Mandarin"] };
+        var signed = Fixture.Title("Signed Story", id: "signed-story", year: 2017, genres: ["Thriller"]) with { OriginalLanguages = ["Japanese Sign Language"] };
+        Assert.Equal(["American English"], american.OriginalLanguages);
+        Assert.Equal("Portuguese", Languages.Canonical("Brazilian Portuguese"));
+        Assert.Equal("Mandarin", Languages.Canonical("Standard Taiwanese Mandarin"));
+        Assert.Equal("Japanese Sign Language", Languages.Canonical("Japanese Sign Language"));
+        Assert.Equal("Old English", Languages.Canonical("Old English"));
+
+        var engine = Engine(american, brazilian, mandarin, signed);
+        var portuguese = engine.Browse(new RecommendationQuery { Language = "Portuguese" });
+        Assert.Equal(["brazilian-story"], portuguese.Select(entry => entry.Id).ToArray());
+        var japanese = engine.Browse(new RecommendationQuery { Language = "Japanese" });
+        Assert.Empty(japanese);
+
+        var choices = DiscoverFacets.LanguageOptions(engine, new RecommendationQuery(), selected: null);
+        Assert.Contains(Languages.English, choices.Groups);
+        Assert.DoesNotContain("American English", choices.Names);
+        Assert.DoesNotContain(Languages.English, choices.Names);
+        Assert.Contains("Portuguese", choices.Names);
+        Assert.Contains("Mandarin", choices.Names);
+        Assert.Contains("Japanese Sign Language", choices.Names);
+        Assert.DoesNotContain("Singaporean Mandarin", choices.Names);
+
+        var dramaOnly = DiscoverFacets.LanguageOptions(engine, new RecommendationQuery { Genres = ["Drama"] }, selected: null);
+        Assert.Equal(["Portuguese"], dramaOnly.Names);
+        Assert.DoesNotContain("Mandarin", dramaOnly.Names);
     }
 
     [Fact]

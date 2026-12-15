@@ -41,9 +41,26 @@ public static partial class Languages
 
     public static IReadOnlyList<string> Of(TitleEntry entry) => entry.OriginalLanguages ?? [];
 
+    public static string Canonical(string name)
+    {
+        if (string.IsNullOrWhiteSpace(name) || SignLanguage().IsMatch(name) || Historical().IsMatch(name))
+        {
+            return name;
+        }
+
+        var space = name.LastIndexOf(' ');
+        if (space < 0 || space >= name.Length - 1)
+        {
+            return name;
+        }
+
+        var tail = name[(space + 1)..];
+        var known = RecognitionNames.FirstOrDefault(candidate => candidate.Equals(tail, StringComparison.OrdinalIgnoreCase));
+        return known ?? tail;
+    }
+
     public static bool IsEnglish(TitleEntry entry) =>
-        Of(entry).Any(name => name.Equals(English, StringComparison.OrdinalIgnoreCase)
-            || name.EndsWith(" English", StringComparison.OrdinalIgnoreCase));
+        Of(entry).Any(name => Canonical(name).Equals(English, StringComparison.OrdinalIgnoreCase));
 
     public static bool IsInternational(TitleEntry entry) =>
         Of(entry).Count > 0 && !IsEnglish(entry);
@@ -65,7 +82,9 @@ public static partial class Languages
             return IsInternational(entry);
         }
 
-        return Of(entry).Any(name => SameName(name, filter));
+        return Of(entry).Any(name =>
+            name.Equals(filter, StringComparison.OrdinalIgnoreCase)
+            || Canonical(name).Equals(filter, StringComparison.OrdinalIgnoreCase));
     }
 
     public static string? Mention(string? text)
@@ -84,7 +103,7 @@ public static partial class Languages
         {
             if (Regex.IsMatch(text, $@"\b{Regex.Escape(name)}\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant))
             {
-                return name;
+                return Canonical(name);
             }
         }
 
@@ -103,7 +122,7 @@ public static partial class Languages
         {
             if (Regex.IsMatch(text, $@"\b{Regex.Escape(name)}\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant))
             {
-                return name;
+                return Canonical(name);
             }
         }
 
@@ -132,10 +151,6 @@ public static partial class Languages
         return Space().Replace(stripped, " ").Trim();
     }
 
-    private static bool SameName(string catalog, string requested) =>
-        catalog.Equals(requested, StringComparison.OrdinalIgnoreCase)
-        || Regex.IsMatch(catalog, $@"\b{Regex.Escape(requested)}\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
-
     [GeneratedRegex(@"\s+")]
     private static partial Regex Space();
 
@@ -147,4 +162,10 @@ public static partial class Languages
 
     [GeneratedRegex(@"\b(international|foreign[ -]language|non-english|non english|not in english)\b", RegexOptions.IgnoreCase)]
     private static partial Regex InternationalPhrase();
+
+    [GeneratedRegex(@"sign language", RegexOptions.IgnoreCase)]
+    private static partial Regex SignLanguage();
+
+    [GeneratedRegex(@"^(old|middle) english$", RegexOptions.IgnoreCase)]
+    private static partial Regex Historical();
 }
