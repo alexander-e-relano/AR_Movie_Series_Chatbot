@@ -78,7 +78,7 @@ public class RatingAndMemeTests
         Assert.Contains("Surprise, motherf***er.", reply.Text);
         Assert.Contains("Sgt. James Doakes", reply.Text);
         Assert.Contains("Dexter", reply.Text);
-        Assert.Equal("VLljKzBZ2uPfYDpsNV", reply.MemeMediaId);
+        Assert.Equal("GrMRh6ukoIMhpkeTHM", reply.MemeMediaId);
         Assert.DoesNotContain("motherfucker", reply.Text, StringComparison.OrdinalIgnoreCase);
     }
 
