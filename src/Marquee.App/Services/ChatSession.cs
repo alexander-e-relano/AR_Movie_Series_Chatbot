@@ -12,6 +12,7 @@ public sealed class ChatSession(
     ITitleCatalog catalog,
     IRecommendationEngine engine,
     ViewerPreferences preferences,
+    WatchlistStore watchlist,
     TvmazeLookup lookup)
 {
     private readonly List<ChatTurn> _turns = [];
@@ -89,12 +90,14 @@ public sealed class ChatSession(
         Changed?.Invoke();
         try
         {
+            await watchlist.LoadAsync();
             var reply = await brain.ReplyAsync(new ChatRequest
             {
                 Message = text,
                 SpoilersRevealed = preferences.SpoilersRevealed,
                 IncludeAdult = preferences.IncludeAdult,
-                ShownTitleIds = _turns.SelectMany(turn => turn.Titles).Select(title => title.Id).Distinct(StringComparer.OrdinalIgnoreCase).ToArray()
+                ShownTitleIds = _turns.SelectMany(turn => turn.Titles).Select(title => title.Id).Distinct(StringComparer.OrdinalIgnoreCase).ToArray(),
+                WatchlistIds = watchlist.Ids
             });
             if (!reply.KnowsAnswer && !string.IsNullOrWhiteSpace(reply.UnresolvedTitle))
             {

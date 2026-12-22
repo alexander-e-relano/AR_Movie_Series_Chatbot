@@ -35,6 +35,19 @@ jobs:
       - name: Refresh the shelf
         run: dotnet run --project src/Marquee.CatalogBuilder/Marquee.CatalogBuilder.csproj --configuration Release -- --refresh src/Marquee.App/wwwroot/data/catalog.json
 
+      - name: Note quarantined entries
+        run: |
+          skipped="src/Marquee.App/wwwroot/data/catalog-skipped.txt"
+          if [ -s "$skipped" ]; then
+            {
+              echo "## Quarantined catalog entries"
+              echo
+              echo '```'
+              cat "$skipped"
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Commit a valid change
         run: |
           git add src/Marquee.App/wwwroot/data/catalog.json src/Marquee.CatalogBuilder/discovered-seeds.txt

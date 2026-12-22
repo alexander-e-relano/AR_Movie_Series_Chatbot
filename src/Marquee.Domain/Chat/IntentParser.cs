@@ -9,6 +9,11 @@ public sealed partial class IntentParser
     public ParsedIntent Parse(string? message)
     {
         var text = Normalize(message);
+        if (WatchlistPattern().IsMatch(text))
+        {
+            return new ParsedIntent { Kind = IntentKind.WatchlistPick };
+        }
+
         if (text.Length == 0 || HelpPattern().IsMatch(text))
         {
             return new ParsedIntent { Kind = IntentKind.Help };
@@ -277,6 +282,9 @@ public sealed partial class IntentParser
         text = Punctuation().Replace(text, " ");
         return Space().Replace(text, " ").Trim();
     }
+
+    [GeneratedRegex(@"^(pick from my watchlist|pick from watchlist|choose from my watchlist|what should i watch from my watchlist)$")]
+    private static partial Regex WatchlistPattern();
 
     [GeneratedRegex(@"^(help|what can you do|how does this work|how do you work|commands|what do you know|who are you)$")]
     private static partial Regex HelpPattern();

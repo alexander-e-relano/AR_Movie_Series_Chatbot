@@ -10,5 +10,7 @@ public sealed record ChatRequest
 
     public IReadOnlyList<string> ShownTitleIds { get; init; } = [];
 
+    public IReadOnlyList<string> WatchlistIds { get; init; } = [];
+
     public Random? Random { get; init; }
 }

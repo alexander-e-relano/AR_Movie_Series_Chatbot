@@ -10,7 +10,7 @@
 
 <div class="filters">
     <label>Type
-        <select @bind="_kind">
+        <select @bind="_kind" @bind:after="SyncUrl">
             <option value="">Any</option>
             @foreach (var kind in KindOptions)
             {
@@ -19,7 +19,7 @@
         </select>
     </label>
     <label>Genre
-        <select @bind="_genre">
+        <select @bind="_genre" @bind:after="SyncUrl">
             <option value="">Any</option>
             @foreach (var genre in GenreOptions)
             {
@@ -28,7 +28,7 @@
         </select>
     </label>
     <label>Mood
-        <select @bind="_mood">
+        <select @bind="_mood" @bind:after="SyncUrl">
             <option value="">Any</option>
             @foreach (var mood in MoodOptions)
             {
@@ -37,7 +37,7 @@
         </select>
     </label>
     <label>Decade
-        <select @bind="_decade">
+        <select @bind="_decade" @bind:after="SyncUrl">
             <option value="">Any</option>
             @foreach (var decade in DecadeOptions)
             {
@@ -46,7 +46,7 @@
         </select>
     </label>
     <label>Runtime
-        <select @bind="_runtime">
+        <select @bind="_runtime" @bind:after="SyncUrl">
             <option value="">Any</option>
             @foreach (var runtime in RuntimeOptions)
             {
@@ -55,7 +55,7 @@
         </select>
     </label>
     <label>Rating
-        <select @bind="_rating">
+        <select @bind="_rating" @bind:after="SyncUrl">
             <option value="">Any</option>
             @foreach (var rating in RatingOptions)
             {
@@ -64,7 +64,7 @@
         </select>
     </label>
     <label>Language
-        <select @bind="_language" aria-label="Language">
+        <select @bind="_language" @bind:after="SyncUrl" aria-label="Language">
             <option value="">Any</option>
             @if (LanguageOptions.Groups.Count > 0)
             {
@@ -87,7 +87,7 @@
         </select>
     </label>
     <label>Sort
-        <select @bind="_sort">
+        <select @bind="_sort" @bind:after="SyncUrl">
             <option value="">Shelf order</option>
             <option value="title">Title A–Z</option>
             <option value="year-desc">Year, newest</option>
@@ -101,7 +101,7 @@
         Include adult ratings
     </label>
     <label class="search">Search
-        <input @bind="_text" @bind:event="oninput" placeholder="Title" />
+        <input @bind="_text" @bind:event="oninput" @bind:after="SyncUrl" placeholder="Title" />
     </label>
 </div>
 
@@ -162,6 +162,8 @@ else
 @code {
     [Inject] private IRecommendationEngine Engine { get; set; } = default!;
     [Inject] private ViewerPreferences Preferences { get; set; } = default!;
+    [Inject] private NavigationManager Nav { get; set; } = default!;
+    [Inject] private ITitleCatalog Catalog { get; set; } = default!;
 
     private string _kind = "";
     private string _genre = "";
@@ -197,7 +199,72 @@ else
 
     private LanguageChoices LanguageOptions => DiscoverFacets.LanguageOptions(Engine, Basis(), _language);
 
-    protected override void OnInitialized() => Preferences.Changed += Refresh;
+    protected override void OnInitialized()
+    {
+        Preferences.Changed += Refresh;
+        Nav.LocationChanged += OnLocation;
+        ApplyQuery();
+    }
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!firstRender)
+        {
+            return;
+        }
+
+        await Preferences.LoadAsync();
+        var adult = DiscoverQuery.Parse(new Uri(Nav.Uri).Query).Adult;
+        if (adult is bool flag && Preferences.IncludeAdult != flag)
+        {
+            await Preferences.SetAdultAsync(flag);
+        }
+    }
+
+    private void OnLocation(object? sender, LocationChangedEventArgs change)
+    {
+        ApplyQuery();
+        _ = InvokeAsync(StateHasChanged);
+    }
+
+    private void ApplyQuery()
+    {
+        var state = DiscoverQuery.Parse(
+            new Uri(Nav.Uri).Query,
+            Catalog.All.SelectMany(entry => entry.Genres),
+            Catalog.All.SelectMany(entry => entry.OriginalLanguages ?? []).Concat(["English", "International", "Chinese"]));
+        _kind = state.Type;
+        _genre = state.Genre;
+        _mood = state.Mood;
+        _decade = state.Decade;
+        _runtime = state.Runtime;
+        _rating = state.Rating;
+        _language = state.Language;
+        _sort = state.Sort;
+        _text = state.Query;
+    }
+
+    private void SyncUrl()
+    {
+        var target = "discover" + DiscoverQuery.Format(new DiscoverState
+        {
+            Type = _kind,
+            Genre = _genre,
+            Mood = _mood,
+            Decade = _decade,
+            Runtime = _runtime,
+            Rating = _rating,
+            Language = _language,
+            Sort = _sort,
+            Query = _text,
+            Adult = Preferences.IncludeAdult ? true : null
+        });
+        var current = Nav.ToBaseRelativePath(Nav.Uri);
+        if (!string.Equals(current, target, StringComparison.Ordinal))
+        {
+            Nav.NavigateTo(target);
+        }
+    }
 
     private RecommendationQuery Query() => new()
     {
@@ -234,27 +301,33 @@ else
         _ => runtime
     };
 
-    private void ClearKind() => _kind = "";
-    private void ClearGenre() => _genre = "";
-    private void ClearMood() => _mood = "";
-    private void ClearDecade() => _decade = "";
-    private void ClearRuntime() => _runtime = "";
-    private void ClearRating() => _rating = "";
-    private void ClearLanguage() => _language = "";
-    private void ClearText() => _text = "";
+    private void ClearKind() { _kind = ""; SyncUrl(); }
+    private void ClearGenre() { _genre = ""; SyncUrl(); }
+    private void ClearMood() { _mood = ""; SyncUrl(); }
+    private void ClearDecade() { _decade = ""; SyncUrl(); }
+    private void ClearRuntime() { _runtime = ""; SyncUrl(); }
+    private void ClearRating() { _rating = ""; SyncUrl(); }
+    private void ClearLanguage() { _language = ""; SyncUrl(); }
+    private void ClearText() { _text = ""; SyncUrl(); }
 
     private void ClearFilters()
     {
         _kind = _genre = _mood = _decade = _runtime = _rating = _language = _text = "";
+        SyncUrl();
     }
 
     private async Task ToggleAdult(ChangeEventArgs change)
     {
         var value = change.Value is bool flag && flag;
         await Preferences.SetAdultAsync(value);
+        SyncUrl();
     }
 
     private void Refresh() => _ = InvokeAsync(StateHasChanged);
 
-    public void Dispose() => Preferences.Changed -= Refresh;
+    public void Dispose()
+    {
+        Preferences.Changed -= Refresh;
+        Nav.LocationChanged -= OnLocation;
+    }
 }

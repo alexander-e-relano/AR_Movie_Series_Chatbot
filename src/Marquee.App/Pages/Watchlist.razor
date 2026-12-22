@@ -8,6 +8,26 @@
     <p class="lede">Saved in this browser. It stays when you close the tab.</p>
 </section>
 
+<div class="watch-actions">
+    <button type="button" class="btn" disabled="@(Titles.Count == 0)" title="@(Titles.Count == 0 ? "Save a title first" : "Download this watchlist")" @onclick="Export">Export JSON</button>
+    <label class="btn">
+        Import JSON
+        <InputFile OnChange="Import" accept=".json,application/json" class="visually-hidden" />
+    </label>
+    @if (Titles.Count == 0)
+    {
+        <button type="button" class="btn" disabled title="Save a title first">Pick from my watchlist</button>
+    }
+    else
+    {
+        <a class="btn solid" href="./?ask=pick%20from%20my%20watchlist">Pick from my watchlist</a>
+    }
+</div>
+@if (!string.IsNullOrWhiteSpace(_status))
+{
+    <p role="status">@_status</p>
+}
+
 @if (Titles.Count == 0)
 {
     <p>Nothing saved yet. Add a title from Discover, or from its card.</p>
@@ -27,6 +47,9 @@ else
 @code {
     [Inject] private ITitleCatalog Catalog { get; set; } = default!;
     [Inject] private WatchlistStore Watch { get; set; } = default!;
+    [Inject] private IJSRuntime Js { get; set; } = default!;
+
+    private string? _status;
 
     private IReadOnlyList<TitleEntry> Titles => Watch.Ids
         .Select(id => Catalog.FindById(id))
@@ -35,6 +58,39 @@ else
         .ToArray();
 
     protected override void OnInitialized() => Watch.Changed += Refresh;
+
+    private async Task Export()
+    {
+        await Js.InvokeVoidAsync("marqueeDownload", "marquee-watchlist.json", WatchlistJson.Export(Watch.Ids));
+        _status = "Exported marquee-watchlist.json.";
+    }
+
+    private async Task Import(InputFileChangeEventArgs change)
+    {
+        try
+        {
+            await using var stream = change.File.OpenReadStream(1_000_000);
+            using var reader = new StreamReader(stream);
+            var json = await reader.ReadToEndAsync();
+            var shelf = Catalog.All.Select(entry => entry.Id).ToHashSet(StringComparer.OrdinalIgnoreCase);
+            var parsed = WatchlistJson.Parse(json, shelf);
+            if (!parsed.Ok)
+            {
+                _status = parsed.Error;
+                return;
+            }
+
+            var merged = WatchlistJson.Merge(Watch.Ids, parsed.Ids);
+            await Watch.ReplaceAsync(merged.Ids);
+            _status = merged.Added == 0 && merged.Already == 0
+                ? "No shelf titles were in that file."
+                : $"Imported {merged.Added} titles ({merged.Already} already saved).";
+        }
+        catch (Exception ex) when (ex is IOException or InvalidOperationException)
+        {
+            _status = "That file could not be read.";
+        }
+    }
 
     private void Refresh() => _ = InvokeAsync(StateHasChanged);
 

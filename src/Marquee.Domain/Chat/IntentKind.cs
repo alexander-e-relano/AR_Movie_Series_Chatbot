@@ -12,5 +12,6 @@ public enum IntentKind
     Trivia,
     RandomFact,
     Meme,
-    RevealSpoilers
+    RevealSpoilers,
+    WatchlistPick
 }

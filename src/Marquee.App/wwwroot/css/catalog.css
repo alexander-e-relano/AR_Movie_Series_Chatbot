@@ -243,6 +243,17 @@
     text-underline-offset: 0.16em;
 }
 
+.watch-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.4rem 0 0.8rem;
+}
+
+.watch-actions .btn {
+    position: relative;
+}
+
 .quiz-choices {
     display: grid;
     gap: 0.5rem;

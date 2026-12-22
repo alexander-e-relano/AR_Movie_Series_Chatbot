@@ -23,6 +23,7 @@ public sealed partial class RulesChatBrain(ITitleCatalog catalog, IRecommendatio
                 Text = ReplyTemplates.Redirect(request.Message)
             },
             IntentKind.RevealSpoilers => Text(IntentKind.RevealSpoilers, ReplyTemplates.Reveal(request.SpoilersRevealed)),
+            IntentKind.WatchlistPick => PickWatchlist(request),
             IntentKind.RandomFact => RandomFact(request),
             IntentKind.Meme => Meme(request, intent),
             IntentKind.MoreLike => MoreLike(request, intent),
@@ -30,6 +31,35 @@ public sealed partial class RulesChatBrain(ITitleCatalog catalog, IRecommendatio
             IntentKind.Trivia => Trivia(request, intent),
             IntentKind.Recommend or IntentKind.More => Recommend(request, intent),
             _ => Text(IntentKind.Help, ReplyTemplates.Help())
+        };
+    }
+
+    private ChatReply PickWatchlist(ChatRequest request)
+    {
+        var saved = request.WatchlistIds
+            .Select(catalog.FindById)
+            .Where(entry => entry is not null)
+            .Cast<TitleEntry>()
+            .ToArray();
+        if (saved.Length == 0)
+        {
+            return new ChatReply
+            {
+                Intent = IntentKind.WatchlistPick,
+                KnowsAnswer = false,
+                Text = "Your watchlist is empty. Save a title from Discover and ask me again."
+            };
+        }
+
+        var pick = saved[(request.Random ?? Random.Shared).Next(saved.Length)];
+        var facts = VisibleFacts(pick, request.SpoilersRevealed).Take(2).ToArray();
+        return new ChatReply
+        {
+            Intent = IntentKind.WatchlistPick,
+            KnowsAnswer = true,
+            Text = $"From your watchlist, I'd hand you {pick.Title} ({pick.Year}).",
+            Titles = [pick],
+            Facts = facts
         };
     }
 

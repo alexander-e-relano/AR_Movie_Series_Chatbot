@@ -43,6 +43,14 @@ public sealed class WatchlistStore(IJSRuntime js)
         Changed?.Invoke();
     }
 
+    public async Task ReplaceAsync(IEnumerable<string> ids)
+    {
+        _ids.Clear();
+        _ids.AddRange(ids.Where(id => !string.IsNullOrWhiteSpace(id)).Distinct(StringComparer.OrdinalIgnoreCase));
+        await SaveAsync();
+        Changed?.Invoke();
+    }
+
     public async Task ToggleAsync(string id)
     {
         var next = Watchlist.Toggle(_ids, id);

@@ -83,6 +83,7 @@
 @code {
     [Inject] private ChatSession Session { get; set; } = default!;
     [Inject] private IJSRuntime Js { get; set; } = default!;
+    [Inject] private NavigationManager Nav { get; set; } = default!;
 
     private string _draft = "";
     private bool _ready;
@@ -98,6 +99,13 @@
             await Session.LoadAsync();
             _ready = true;
             StateHasChanged();
+            var ask = QueryValue("ask");
+            if (!string.IsNullOrWhiteSpace(ask))
+            {
+                await Session.SendAsync(ask);
+                Nav.NavigateTo("./", replace: true);
+            }
+
             return;
         }
 
@@ -120,6 +128,21 @@
     }
 
     private async Task AskMore(TitleEntry entry) => await Session.SendAsync($"more like {entry.Title}");
+
+    private string? QueryValue(string key)
+    {
+        var query = new Uri(Nav.Uri).Query.TrimStart('?');
+        foreach (var piece in query.Split('&', StringSplitOptions.RemoveEmptyEntries))
+        {
+            var split = piece.Split('=', 2);
+            if (Uri.UnescapeDataString(split[0]).Equals(key, StringComparison.OrdinalIgnoreCase))
+            {
+                return split.Length == 2 ? Uri.UnescapeDataString(split[1].Replace('+', ' ')) : "";
+            }
+        }
+
+        return null;
+    }
 
     private static string FactHref(ChatTurn turn) =>
         string.IsNullOrWhiteSpace(turn.FactTitleId) ? "discover" : $"title/{turn.FactTitleId}";

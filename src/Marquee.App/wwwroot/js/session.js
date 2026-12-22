@@ -1,3 +1,13 @@
+window.marqueeDownload = (name, text) => {
+  const blob = new Blob([text], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = name;
+  link.click();
+  URL.revokeObjectURL(url);
+};
+
 window.marqueeStore = {
   read: (key) => localStorage.getItem(key),
   write: (key, value) => localStorage.setItem(key, value)

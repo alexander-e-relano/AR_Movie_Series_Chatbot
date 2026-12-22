@@ -177,7 +177,31 @@ var entries = new CatalogAssembler().Build(seeds, pages, entities, labels, shows
 var document = CatalogHygiene.Apply(DisplayTitles.Apply(existing is null
     ? new CatalogDocument { GeneratedAt = DateTimeOffset.UtcNow, Entries = entries.ToArray() }
     : CatalogMerge.Merge(existing, entries)));
+var quarantine = CatalogQuarantine.Apply(document.Entries, existing?.Entries.Length);
+foreach (var line in quarantine.Skipped)
+{
+    skipped.Add(line);
+    Console.WriteLine("Quarantined " + line);
+}
+
+document = document with { Entries = quarantine.Kept };
 var errors = CatalogValidator.Validate(document);
+var skipPath = Path.Combine(cache, "skipped.txt");
+await File.WriteAllLinesAsync(skipPath, skipped, cancellation.Token);
+var quarantinePath = Path.Combine(Path.GetDirectoryName(output)!, "catalog-skipped.txt");
+await File.WriteAllLinesAsync(quarantinePath, quarantine.Skipped, cancellation.Token);
+Console.WriteLine($"Skipped {skipped.Count}. Details: {skipPath}");
+if (quarantine.Skipped.Length > 0)
+{
+    Console.WriteLine($"Quarantined {quarantine.Skipped.Length} entries. Details: {quarantinePath}");
+}
+
+if (quarantine.Catastrophic)
+{
+    Console.WriteLine("Refused to write the shelf. " + quarantine.Failure);
+    return 2;
+}
+
 if (existing is not null && CatalogMerge.SameShelf(existing, document))
 {
     Console.WriteLine($"Shelf unchanged ({document.Entries.Length} entries).");
@@ -190,12 +214,6 @@ else if (errors.Count == 0)
 else
 {
     Console.WriteLine($"Refused to write an invalid shelf ({document.Entries.Length} entries).");
-}
-var skipPath = Path.Combine(cache, "skipped.txt");
-await File.WriteAllLinesAsync(skipPath, skipped, cancellation.Token);
-Console.WriteLine($"Skipped {skipped.Count}. Details: {skipPath}");
-if (errors.Count > 0)
-{
     Console.WriteLine("Validation:");
     foreach (var error in errors.Take(40))
     {
