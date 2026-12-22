@@ -51,6 +51,12 @@ public static partial class GeminiGate
 
             foreach (var candidate in candidates.EnumerateArray())
             {
+                if (candidate.TryGetProperty("finishReason", out var finish)
+                    && string.Equals(finish.GetString(), "MAX_TOKENS", StringComparison.OrdinalIgnoreCase))
+                {
+                    continue;
+                }
+
                 if (!candidate.TryGetProperty("content", out var content)
                     || !content.TryGetProperty("parts", out var parts))
                 {
@@ -77,6 +83,12 @@ public static partial class GeminiGate
     public static bool IsGrounded(string? prose, ChatReply source)
     {
         if (string.IsNullOrWhiteSpace(prose) || prose.Length > 1600)
+        {
+            return false;
+        }
+
+        var ending = prose.TrimEnd();
+        if (ending.EndsWith('*') || ending.EndsWith('_') || ending.EndsWith('`'))
         {
             return false;
         }

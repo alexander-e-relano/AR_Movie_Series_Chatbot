@@ -46,7 +46,9 @@ public class GeminiFallbackTests
 
         Assert.False(GeminiGate.IsGrounded("He also said \"this quote was never sourced anywhere\".", rules));
         Assert.False(GeminiGate.IsGrounded("Read more at https://example.com/invented.", rules));
+        Assert.False(GeminiGate.IsGrounded("Ooh wee! Let me pull the case for *", rules));
         Assert.Null(GeminiGate.ReadCandidate("{\"error\":{\"status\":\"RESOURCE_EXHAUSTED\"}}"));
+        Assert.Null(GeminiGate.ReadCandidate("""{"candidates":[{"finishReason":"MAX_TOKENS","content":{"parts":[{"text":"Ooh wee! Let me pull the case for *"}]}}]}"""));
     }
 
     private static ChatReply Sample() => new()
