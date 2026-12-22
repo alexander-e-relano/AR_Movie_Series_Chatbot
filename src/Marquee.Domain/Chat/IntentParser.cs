@@ -255,8 +255,10 @@ public sealed partial class IntentParser
     {
         var text = value.Trim().Trim('"', '\'', '“', '”');
         text = Polite().Replace(text, " ");
+        text = TitleQuery.Peel(text);
         text = LeadingKind().Replace(text, "");
         text = TrailingKind().Replace(text, "");
+        text = TitleQuery.Peel(text);
         text = TrailingConstraint().Replace(text, "");
         return Space().Replace(text, " ").Trim();
     }
@@ -306,13 +308,13 @@ public sealed partial class IntentParser
     [GeneratedRegex(@"(?:more like|similar to|something like|movies like|films like|shows like|series like)\s+(.+)$")]
     private static partial Regex MoreLikePattern();
 
-    [GeneratedRegex(@"(?:trivia|facts|a fact|fun facts)\s+(?:about|on|for)\s+(.+)$")]
+    [GeneratedRegex(@"(?:trivia|facts|a fact|fun facts|any facts)\s+(?:about|on|for)\s+(.+)$")]
     private static partial Regex TriviaPattern();
 
-    [GeneratedRegex(@"^(?:please\s+)?(?:tell me about|what is|what's|whats|who directed|who stars in|who is in|describe|info on|information about|details on|what about|should i watch|how do i watch|thoughts on|about)\s+(.+)$")]
+    [GeneratedRegex(@"^(?:please\s+)?(?:tell me about|what is|what's|whats|who is|who was|who directed|who stars in|who is in|do you know|do you have|have you got|have you heard of|have you seen|describe|info on|information about|details on|what about|should i watch|how do i watch|thoughts on|about)\s+(.+)$")]
     private static partial Regex AboutPattern();
 
-    [GeneratedRegex(@"^(more|another|another one|more options|something else|what else|keep going)$")]
+    [GeneratedRegex(@"^(more|another|another one|more options|something else|what else|keep going|tell me more|go on)$")]
     private static partial Regex MorePattern();
 
     [GeneratedRegex(@"\b(recommend|suggest|suggestion|should i watch|to watch|give me|find me|i want|i feel like|in the mood|pick a|pick me|something|anything|what to watch|watch next)\b")]
