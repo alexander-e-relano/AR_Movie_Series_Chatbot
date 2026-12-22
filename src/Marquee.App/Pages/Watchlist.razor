@@ -84,7 +84,7 @@ else
             await Watch.ReplaceAsync(merged.Ids);
             _status = merged.Added == 0 && merged.Already == 0
                 ? "No shelf titles were in that file."
-                : $"Imported {merged.Added} titles ({merged.Already} already saved).";
+                : $"Imported {merged.Added} {(merged.Added == 1 ? "title" : "titles")} ({merged.Already} already saved).";
         }
         catch (Exception ex) when (ex is IOException or InvalidOperationException)
         {
