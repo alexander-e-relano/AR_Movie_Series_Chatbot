@@ -285,7 +285,7 @@ internal sealed partial class CatalogAssembler
     {
         if (seed.Kind == TitleKind.Series)
         {
-            var name = Languages.Normalize(show?.Language);
+            var name = Languages.Stored(show?.Language);
             return name is null ? [] : [name];
         }
 
@@ -295,7 +295,7 @@ internal sealed partial class CatalogAssembler
         }
 
         return entity.Languages
-            .Select(id => labels.TryGetValue(id, out var label) ? Languages.Normalize(label) : null)
+            .Select(id => labels.TryGetValue(id, out var label) ? Languages.Stored(label) : null)
             .Where(name => name is not null)
             .Cast<string>()
             .Distinct(StringComparer.OrdinalIgnoreCase)
@@ -390,7 +390,7 @@ internal sealed partial class CatalogAssembler
             return names.Select(ContentRatings.FindIn).FirstOrDefault(rating => rating is "G" or "PG" or "PG-13" or "R" or "NC-17" or "NR") ?? "NR";
         }
 
-        return names.Select(ContentRatings.FindIn).FirstOrDefault(ContentRatings.IsTelevision);
+        return null;
     }
 
     private static IEnumerable<TriviaFact> WikidataFacts(WdEntity entity, IReadOnlyDictionary<string, string> labels, string qid, int? runtime, int? seasons)

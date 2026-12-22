@@ -626,8 +626,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Mandarin",
-        "Standard Taiwanese Mandarin"
+        "Chinese"
       ],
       "notability": 20216
     },
@@ -2066,7 +2065,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Putonghua"
+        "Chinese"
       ],
       "notability": 23769
     },
@@ -2735,7 +2734,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Standard Chinese"
+        "Chinese"
       ],
       "notability": 13483
     },
@@ -7850,7 +7849,7 @@
         "English",
         "Cantonese",
         "Malay",
-        "Singaporean Mandarin",
+        "Chinese",
         "Singaporean Hokkien"
       ],
       "notability": 186142
@@ -7978,9 +7977,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Chinese",
-        "Mandarin",
-        "Standard Chinese"
+        "Chinese"
       ],
       "notability": 89274
     },
@@ -8436,7 +8433,7 @@
       "aliases": [],
       "originalLanguages": [
         "Korean",
-        "Mandarin"
+        "Chinese"
       ],
       "notability": 96370
     },
@@ -9670,7 +9667,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Mandarin"
+        "Chinese"
       ],
       "notability": 30120
     },
@@ -10129,7 +10126,7 @@
       "originalLanguages": [
         "English",
         "Cantonese",
-        "Mandarin"
+        "Chinese"
       ],
       "notability": 114306
     },
@@ -10353,7 +10350,7 @@
         "English",
         "Japanese",
         "Cantonese",
-        "Mandarin"
+        "Chinese"
       ],
       "notability": 34953
     },
@@ -14488,8 +14485,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "English",
-        "parseltongue"
+        "English"
       ],
       "notability": 95655
     },
@@ -15222,7 +15218,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Mandarin"
+        "Chinese"
       ],
       "notability": 40790
     },
@@ -15734,7 +15730,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Standard Chinese"
+        "Chinese"
       ],
       "notability": 27481
     },
@@ -17619,7 +17615,7 @@
       "originalLanguages": [
         "English",
         "Korean",
-        "Mandarin"
+        "Chinese"
       ],
       "notability": 30885
     },
@@ -19947,7 +19943,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Standard Chinese"
+        "Chinese"
       ],
       "notability": 19606
     },
@@ -28947,7 +28943,7 @@
       "aliases": [],
       "originalLanguages": [
         "English",
-        "Mandarin"
+        "Chinese"
       ],
       "notability": 224635
     },
@@ -29009,7 +29005,7 @@
       "aliases": [],
       "originalLanguages": [
         "Cantonese",
-        "Mandarin"
+        "Chinese"
       ],
       "notability": 40109
     },
@@ -30164,8 +30160,7 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Standard Chinese",
-        "Putonghua"
+        "Chinese"
       ],
       "notability": 8827
     },
@@ -34640,7 +34635,7 @@
       "originalLanguages": [
         "English",
         "Japanese",
-        "Standard Chinese"
+        "Chinese"
       ],
       "notability": 41824
     },
@@ -43449,9 +43444,8 @@
       "aliases": [],
       "originalLanguages": [
         "English",
-        "Mandarin",
-        "Taiwanese Hokkien",
-        "Standard Taiwanese Mandarin"
+        "Chinese",
+        "Taiwanese Hokkien"
       ],
       "notability": 19686
     },

@@ -174,9 +174,9 @@ for (var index = 0; index < seriesSeeds.Length; index++)
 
 var skipped = new List<string>();
 var entries = new CatalogAssembler().Build(seeds, pages, entities, labels, shows, skipped);
-var document = DisplayTitles.Apply(existing is null
+var document = CatalogHygiene.Apply(DisplayTitles.Apply(existing is null
     ? new CatalogDocument { GeneratedAt = DateTimeOffset.UtcNow, Entries = entries.ToArray() }
-    : CatalogMerge.Merge(existing, entries));
+    : CatalogMerge.Merge(existing, entries)));
 var errors = CatalogValidator.Validate(document);
 if (existing is not null && CatalogMerge.SameShelf(existing, document))
 {
@@ -219,7 +219,7 @@ static async Task<int> FillLanguagesAsync(string output, string cache)
     var existing = await JsonSerializer.DeserializeAsync(stream, CatalogJsonContext.Default.CatalogDocument)
         ?? throw new InvalidOperationException("Catalog did not parse.");
     using var http = new CachedHttp(cache);
-    var filled = await LanguageBackfill.ApplyAsync(existing, http, CancellationToken.None) with { GeneratedAt = existing.GeneratedAt };
+    var filled = CatalogHygiene.Apply(await LanguageBackfill.ApplyAsync(existing, http, CancellationToken.None) with { GeneratedAt = existing.GeneratedAt });
     var errors = CatalogValidator.Validate(filled);
     if (errors.Count > 0)
     {

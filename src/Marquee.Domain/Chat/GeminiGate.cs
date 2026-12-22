@@ -67,7 +67,8 @@ public static partial class GeminiGate
                 {
                     if (part.TryGetProperty("text", out var text) && text.GetString() is { Length: > 0 } value)
                     {
-                        return value.Trim();
+                        var cleaned = StripEmphasis(value);
+                        return cleaned.Length == 0 ? null : cleaned;
                     }
                 }
             }
@@ -79,6 +80,9 @@ public static partial class GeminiGate
 
         return null;
     }
+
+    public static string StripEmphasis(string text) =>
+        text.Replace("**", "", StringComparison.Ordinal).Replace("*", "", StringComparison.Ordinal).Trim();
 
     public static bool IsGrounded(string? prose, ChatReply source)
     {

@@ -49,6 +49,8 @@ public class GeminiFallbackTests
         Assert.False(GeminiGate.IsGrounded("Ooh wee! Let me pull the case for *", rules));
         Assert.Null(GeminiGate.ReadCandidate("{\"error\":{\"status\":\"RESOURCE_EXHAUSTED\"}}"));
         Assert.Null(GeminiGate.ReadCandidate("""{"candidates":[{"finishReason":"MAX_TOKENS","content":{"parts":[{"text":"Ooh wee! Let me pull the case for *"}]}}]}"""));
+        Assert.Equal("now there's a fascinating study of Parasite.", GeminiGate.StripEmphasis("now *there's* a fascinating study of **Parasite**."));
+        Assert.Equal("now there's a fascinating study of Parasite.", GeminiGate.ReadCandidate("""{"candidates":[{"content":{"parts":[{"text":"now *there's* a fascinating study of **Parasite**."}]}}]}"""));
     }
 
     private static ChatReply Sample() => new()

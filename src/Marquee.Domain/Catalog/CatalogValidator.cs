@@ -80,7 +80,7 @@ public static partial class CatalogValidator
         {
             foreach (var language in entry.OriginalLanguages)
             {
-                if (!string.Equals(Languages.Normalize(language), language, StringComparison.Ordinal))
+                if (Languages.Stored(language) is null)
                 {
                     errors.Add($"{label}: language '{language}' is not a sourced language name.");
                 }
@@ -92,9 +92,9 @@ public static partial class CatalogValidator
             errors.Add($"{label}: movies need an MPA rating or NR.");
         }
 
-        if (entry.Kind == TitleKind.Series && !string.IsNullOrWhiteSpace(entry.ContentRating) && !ContentRatings.IsTelevision(entry.ContentRating))
+        if (entry.Kind == TitleKind.Series && !string.IsNullOrWhiteSpace(entry.ContentRating))
         {
-            errors.Add($"{label}: series ratings must be a TV Parental Guideline.");
+            errors.Add($"{label}: series do not carry a content rating.");
         }
 
         if (entry.Kind == TitleKind.Movie && !string.IsNullOrWhiteSpace(entry.PosterUrl))

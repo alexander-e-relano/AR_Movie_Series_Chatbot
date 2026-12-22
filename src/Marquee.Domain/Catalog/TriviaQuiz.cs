@@ -68,8 +68,21 @@ public static partial class TriviaQuiz
             text = Regex.Replace(text, $@"\b{Regex.Escape(name)}\b", "this title", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
         }
 
-        return text.Trim();
+        return CapitalizeSentences(text.Trim());
     }
+
+    private static string CapitalizeSentences(string text)
+    {
+        if (text.StartsWith("this title", StringComparison.Ordinal))
+        {
+            text = "This title" + text["this title".Length..];
+        }
+
+        return SentenceStart().Replace(text, match => match.Groups[1].Value + "This title");
+    }
+
+    [GeneratedRegex(@"([.!?]\s+)this title")]
+    private static partial Regex SentenceStart();
 
     private static bool Usable(TriviaFact fact, bool includeSpoilers)
     {

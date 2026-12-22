@@ -76,7 +76,7 @@ internal static partial class LanguageBackfill
             foreach (var row in bindings.EnumerateArray())
             {
                 var item = Value(row, "item");
-                var label = Languages.Normalize(Value(row, "langLabel"));
+                var label = Languages.Stored(Value(row, "langLabel"));
                 var id = item is null ? null : Qid(item);
                 if (id is null || label is null)
                 {
@@ -133,7 +133,7 @@ internal static partial class LanguageBackfill
 
             using var document = JsonDocument.Parse(json);
             var language = document.RootElement.TryGetProperty("language", out var element) && element.ValueKind == JsonValueKind.String
-                ? Languages.Normalize(element.GetString())
+                ? Languages.Stored(element.GetString())
                 : null;
             result[id] = language is null ? [] : [language];
         }

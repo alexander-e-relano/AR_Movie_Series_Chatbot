@@ -31,13 +31,34 @@ public static partial class Languages
         }
 
         var text = Space().Replace(value.Trim(), " ");
-        if (text.Length is < 3 or > 40 || !Name().IsMatch(text) || Rejected().IsMatch(text))
+        if (text.Length is < 3 or > 40 || !Name().IsMatch(text) || Rejected().IsMatch(text) || Fictional().IsMatch(text))
         {
             return null;
         }
 
         return text;
     }
+
+    public static string? Stored(string? value)
+    {
+        var normalized = Normalize(value);
+        if (normalized is null)
+        {
+            return null;
+        }
+
+        return ChineseName().IsMatch(normalized) || normalized.EndsWith(" Mandarin", StringComparison.OrdinalIgnoreCase)
+            ? "Chinese"
+            : normalized;
+    }
+
+    public static string[] CleanList(IEnumerable<string>? languages) =>
+        (languages ?? [])
+            .Select(Stored)
+            .Where(name => name is not null)
+            .Cast<string>()
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .ToArray();
 
     public static IReadOnlyList<string> Of(TitleEntry entry) => entry.OriginalLanguages ?? [];
 
@@ -48,6 +69,11 @@ public static partial class Languages
             return name;
         }
 
+        if (ChineseName().IsMatch(name))
+        {
+            return "Chinese";
+        }
+
         var space = name.LastIndexOf(' ');
         if (space < 0 || space >= name.Length - 1)
         {
@@ -56,7 +82,13 @@ public static partial class Languages
 
         var tail = name[(space + 1)..];
         var known = RecognitionNames.FirstOrDefault(candidate => candidate.Equals(tail, StringComparison.OrdinalIgnoreCase));
-        return known ?? tail;
+        var folded = known ?? tail;
+        if (folded.Equals("Chinese", StringComparison.OrdinalIgnoreCase) && !ChineseName().IsMatch(name))
+        {
+            return name;
+        }
+
+        return ChineseName().IsMatch(folded) ? "Chinese" : folded;
     }
 
     public static bool IsEnglish(TitleEntry entry) =>
@@ -168,4 +200,10 @@ public static partial class Languages
 
     [GeneratedRegex(@"^(old|middle) english$", RegexOptions.IgnoreCase)]
     private static partial Regex Historical();
+
+    [GeneratedRegex(@"^(chinese|mandarin|putonghua|mandarin chinese|standard chinese)$", RegexOptions.IgnoreCase)]
+    private static partial Regex ChineseName();
+
+    [GeneratedRegex(@"^(parseltongue|klingon)$", RegexOptions.IgnoreCase)]
+    private static partial Regex Fictional();
 }

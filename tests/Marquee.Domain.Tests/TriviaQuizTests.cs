@@ -30,7 +30,8 @@ public class TriviaQuizTests
         Assert.Equal(safe.SourceName, round.SourceName);
         Assert.Equal(safe.Text, round.FactText);
         Assert.Equal("quiet-room", round.CorrectId);
-        Assert.Contains("this title", round.Prompt);
+        Assert.StartsWith("This title", round.Prompt);
+        Assert.DoesNotContain("this title", round.Prompt);
         Assert.DoesNotContain("Quiet Room", round.Prompt);
         Assert.DoesNotContain("locked door", round.Prompt);
         Assert.Contains(round.Choices, choice => choice.Id == "quiet-room");

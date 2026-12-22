@@ -50,7 +50,10 @@ public class LanguageFilterTests
         var signed = Fixture.Title("Signed Story", id: "signed-story", year: 2017, genres: ["Thriller"]) with { OriginalLanguages = ["Japanese Sign Language"] };
         Assert.Equal(["American English"], american.OriginalLanguages);
         Assert.Equal("Portuguese", Languages.Canonical("Brazilian Portuguese"));
-        Assert.Equal("Mandarin", Languages.Canonical("Standard Taiwanese Mandarin"));
+        Assert.Equal("Chinese", Languages.Canonical("Standard Taiwanese Mandarin"));
+        Assert.Equal("Chinese", Languages.Canonical("Mandarin"));
+        Assert.Equal("Chinese", Languages.Canonical("Putonghua"));
+        Assert.Null(Languages.Stored("parseltongue"));
         Assert.Equal("Japanese Sign Language", Languages.Canonical("Japanese Sign Language"));
         Assert.Equal("Old English", Languages.Canonical("Old English"));
 
@@ -65,13 +68,14 @@ public class LanguageFilterTests
         Assert.DoesNotContain("American English", choices.Names);
         Assert.DoesNotContain(Languages.English, choices.Names);
         Assert.Contains("Portuguese", choices.Names);
-        Assert.Contains("Mandarin", choices.Names);
+        Assert.Contains("Chinese", choices.Names);
+        Assert.DoesNotContain("Mandarin", choices.Names);
         Assert.Contains("Japanese Sign Language", choices.Names);
         Assert.DoesNotContain("Singaporean Mandarin", choices.Names);
 
         var dramaOnly = DiscoverFacets.LanguageOptions(engine, new RecommendationQuery { Genres = ["Drama"] }, selected: null);
         Assert.Equal(["Portuguese"], dramaOnly.Names);
-        Assert.DoesNotContain("Mandarin", dramaOnly.Names);
+        Assert.DoesNotContain("Chinese", dramaOnly.Names);
     }
 
     [Fact]
