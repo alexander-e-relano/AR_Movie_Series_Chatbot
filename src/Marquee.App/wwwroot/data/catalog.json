@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:15:58.7352235+00:00",
+  "generatedAt": "2026-12-28T17:38:18.3051121+00:00",
   "entries": [
     {
       "id": "10-things-i-hate-about-you",
@@ -956,6 +956,69 @@
       "notability": 64118
     },
     {
+      "id": "a-talent-for-murder",
+      "title": "A Talent for Murder",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "runtimeMinutes": 106,
+      "contentRating": "R",
+      "synopsis": "A Talent for Murder is a 2026 thriller film about acclaimed novelist Patricia Highsmith, directed by Anton Corbijn and adapted by Joanna Murray-Smith from her 2014 play Switzerland. It stars Helen Mirren, Alden Ehrenreich and Olivia Cooke.",
+      "people": [
+        "Anton Corbijn",
+        "Helen Mirren",
+        "Alden Ehrenreich",
+        "Olivia Cooke",
+        "Juliet Stevenson",
+        "Joanna Murray-Smith"
+      ],
+      "trivia": [
+        {
+          "text": "The film was released theatrically in the United States on October 23, 2026, by Bleecker Street and LD Entertainment.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/A_Talent_for_Murder_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Anton Corbijn.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131935663#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Joanna Murray-Smith.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131935663#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Music by Dickon Hinchliffe.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131935663#P86",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 106 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q131935663#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Talent_for_Murder_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q131935663",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "A Talent for Murder (2026 film)"
+      ],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 17916
+    },
+    {
       "id": "abbott-elementary",
       "title": "Abbott Elementary",
       "kind": "Series",
@@ -1812,8 +1875,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish",
-        "English"
+        "English",
+        "Spanish"
       ],
       "notability": 62886
     },
@@ -2697,6 +2760,71 @@
       "notability": 35610
     },
     {
+      "id": "artificial",
+      "title": "Artificial",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Biography"
+      ],
+      "runtimeMinutes": 141,
+      "contentRating": "PG-13",
+      "synopsis": "Artificial is a 2026 biographical film directed and co-produced by Luca Guadagnino and written by Simon Rich. The film stars Andrew Garfield as OpenAI CEO Sam Altman and Yura Borisov as co-founder Ilya Sutskever; it follows the rise of OpenAI and culminates in Sutskever\u0027s involvement in the controversial firing and rehiring of Altman in 2023.",
+      "people": [
+        "Luca Guadagnino",
+        "Andrew Garfield",
+        "Monica Barbaro",
+        "Yura Borisov",
+        "Ike Barinholtz",
+        "Cooper Koch",
+        "Simon Rich"
+      ],
+      "trivia": [
+        {
+          "text": "Damon Albarn of Blur and Gorillaz composed its soundtrack during post-production.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "In June 2026, it was revealed that Amazon MGM would no longer serve as distributor of the film, coming shortly after its parent company signed a deal with OpenAI for $50 billion; Altman denied involvement behind Amazon\u0027s decision to drop Artificial.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Artificial premiered at the 2026 New York Film Festival on October 5.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Garfield received several accolades for his performance, including nominations for the Golden Globe Award for Best Supporting Actor \u2013 Motion Picture and the Critics\u0027 Choice Movie Award for Best Supporting Actor.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The film also received additional nominations at the Golden Globe Awards, including Best Actor in a Motion Picture \u2013 Musical or Comedy for Borisov and Best Original Score for Albarn.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q135267913",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Artificial (2026 film)"
+      ],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 97534
+    },
+    {
       "id": "ash-is-purest-white",
       "title": "Ash Is Purest White",
       "kind": "Movie",
@@ -2737,6 +2865,54 @@
         "Chinese"
       ],
       "notability": 13483
+    },
+    {
+      "id": "athimanoharam",
+      "title": "Athimanoharam",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Drama"
+      ],
+      "runtimeMinutes": 177,
+      "contentRating": "NR",
+      "synopsis": "Athimanoharam (transl. Extremely Beautiful) is a 2026 Indian Malayalam-language police procedural psychological thriller film directed by Tharun Moorthy and written by Ratheesh Ravi.",
+      "people": [
+        "Tharun Moorthy",
+        "Mohanlal",
+        "Meera Jasmine",
+        "Namitha Pramod",
+        "Jagadish",
+        "Sidhique"
+      ],
+      "trivia": [
+        {
+          "text": "Produced by Ashiq Usman under the banner of Ashiq Usman Productions, the film stars Mohanlal as Sub-Inspector T.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Athimanoharam",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The film features music composed by Jakes Bejoy, cinematography by Shaji Kumar, and editing by Shafeeque V.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Athimanoharam",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It released worldwide in theaters on 24 December 2026, coinciding with the release of King on Christmas eve.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Athimanoharam",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Athimanoharam",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q142435951",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "originalLanguages": [
+        "Malayalam"
+      ],
+      "notability": 17165
     },
     {
       "id": "atlanta",
@@ -2851,6 +3027,70 @@
         "English"
       ],
       "notability": 121992
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtimeMinutes": 150,
+      "contentRating": "PG-13",
+      "synopsis": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team, the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU).",
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Chris Hemsworth",
+        "Sebastian Stan",
+        "Wyatt Russell",
+        "Tenoch Huerta",
+        "Ebon Moss-Bachrach",
+        "Stephen McFeely"
+      ],
+      "trivia": [
+        {
+          "text": "Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "With an estimated budget of $400\u2013500 million, Doomsday is one of the most expensive films ever produced.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Avengers: Doomsday premiered at the Intuit Dome in Los Angeles on December 14, 2026, and was released in the United States on December 18, as part of Phase Six of the MCU.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "It has grossed $1.545 billion worldwide, becoming the third-highest-grossing film of 2026, and broke multiple box office records, including for the biggest opening weekend in the United States and Canada.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The sequel, Avengers: Secret Wars, is set to be released on December 17, 2027.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q113244839",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 202658
     },
     {
       "id": "avengers-endgame",
@@ -3099,8 +3339,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Tamil",
-        "Telugu"
+        "Telugu",
+        "Tamil"
       ],
       "notability": 101365
     },
@@ -3167,6 +3407,64 @@
         "English"
       ],
       "notability": 211027
+    },
+    {
+      "id": "bad-day",
+      "title": "Bad Day",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "runtimeMinutes": 103,
+      "contentRating": "NR",
+      "synopsis": "Bad Day is a 2026 American action comedy film directed by Jake Szymanski, written by Laura Solon and starring Cameron Diaz, Danielle Brooks, Rhenzy Feliz, John Higgins of Please Don\u0027t Destroy, Mark Duplass, Jessica Belkin, and Ed O\u0027Neill. The film tells the story of a single mother who struggles to get to the soccer game of one of her daughters as various mishaps occur.",
+      "people": [
+        "Jake Szymanski",
+        "Cameron Diaz",
+        "Ed O\u0027Neill",
+        "Danielle Brooks",
+        "Rhenzy Feliz",
+        "Sam Richardson",
+        "Laura Solon"
+      ],
+      "trivia": [
+        {
+          "text": "It was released on Netflix on December 11, 2026, and received negative reviews from critics.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bad_Day_(2026_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Jake Szymanski.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136410908#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Laura Solon.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136410908#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 103 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136410908#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bad_Day_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q136410908",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Bad Day (2026 film)"
+      ],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 10683
     },
     {
       "id": "bambi",
@@ -4000,10 +4298,10 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "German",
-        "Hindi",
         "English",
-        "Punjabi"
+        "Hindi",
+        "Punjabi",
+        "German"
       ],
       "notability": 42358
     },
@@ -5886,8 +6184,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish",
-        "English"
+        "English",
+        "Spanish"
       ],
       "notability": 46715
     },
@@ -5937,9 +6235,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
+        "English",
         "French",
-        "Italian",
-        "English"
+        "Italian"
       ],
       "notability": 226633
     },
@@ -7093,8 +7391,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "German",
         "English",
+        "German",
         "Portuguese"
       ],
       "notability": 45638
@@ -7270,8 +7568,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish",
-        "English"
+        "English",
+        "Spanish"
       ],
       "notability": 105288
     },
@@ -7845,12 +8143,12 @@
         "Crazy Rich Asians"
       ],
       "originalLanguages": [
-        "French",
         "English",
-        "Cantonese",
-        "Malay",
         "Chinese",
-        "Singaporean Hokkien"
+        "Cantonese",
+        "Singaporean Hokkien",
+        "French",
+        "Malay"
       ],
       "notability": 186142
     },
@@ -8965,8 +9263,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Italian",
         "Spanish",
+        "Italian",
         "English"
       ],
       "notability": 64846
@@ -9553,9 +9851,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
+        "English",
         "French",
-        "German",
-        "English"
+        "German"
       ],
       "notability": 158438
     },
@@ -10125,8 +10423,8 @@
       "aliases": [],
       "originalLanguages": [
         "English",
-        "Cantonese",
-        "Chinese"
+        "Chinese",
+        "Cantonese"
       ],
       "notability": 114306
     },
@@ -10347,10 +10645,10 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "English",
-        "Japanese",
         "Cantonese",
-        "Chinese"
+        "Chinese",
+        "Japanese",
+        "English"
       ],
       "notability": 34953
     },
@@ -10529,61 +10827,6 @@
       "notability": 53849
     },
     {
-      "id": "fargo",
-      "title": "Fargo",
-      "kind": "Series",
-      "year": 2014,
-      "genres": [
-        "Thriller",
-        "Comedy",
-        "Drama",
-        "Crime"
-      ],
-      "runtimeMinutes": 60,
-      "seasonCount": 5,
-      "synopsis": "Fargo is an American black comedy crime drama television series created by Noah Hawley for FX. It is based on the 1996 film written and directed by Joel and Ethan Coen.",
-      "people": [
-        "Noah Hawley",
-        "Billy Bob Thornton",
-        "Allison Tolman",
-        "Colin Hanks",
-        "Martin Freeman",
-        "Bob Odenkirk"
-      ],
-      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/487/1219631.jpg",
-      "trivia": [
-        {
-          "text": "The Coens, whose other films also heavily influenced the series, were originally uninvolved but joined as executive producers after being impressed by Hawley\u0027s script for the first season.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        },
-        {
-          "text": "Five seasons of the show have been released between 2014 and 2024, each with a different setting, cast and characters; the time periods also largely vary, ranging from 1950 in season four to 2019 in season five, although they all take place in the American Midwest, primarily Minnesota.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        },
-        {
-          "text": "The storylines differ with each season, but typically follow large casts of characters made up of organized criminals, law enforcement and regular civilians, who stumble into a seemingly minor conflict that quickly spirals into chaos and bloodshed.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        }
-      ],
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
-      "wikidataUrl": "https://www.wikidata.org/wiki/Q15931555",
-      "tvmazeUrl": "https://www.tvmaze.com/shows/32/fargo",
-      "synopsisFromWikipedia": true,
-      "aliases": [
-        "Fargo (TV series)"
-      ],
-      "originalLanguages": [
-        "English"
-      ],
-      "notability": 63715
-    },
-    {
       "id": "fargo-1996-film",
       "title": "Fargo",
       "kind": "Movie",
@@ -10647,6 +10890,61 @@
         "English"
       ],
       "notability": 71451
+    },
+    {
+      "id": "fargo",
+      "title": "Fargo",
+      "kind": "Series",
+      "year": 2014,
+      "genres": [
+        "Thriller",
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "runtimeMinutes": 60,
+      "seasonCount": 5,
+      "synopsis": "Fargo is an American black comedy crime drama television series created by Noah Hawley for FX. It is based on the 1996 film written and directed by Joel and Ethan Coen.",
+      "people": [
+        "Noah Hawley",
+        "Billy Bob Thornton",
+        "Allison Tolman",
+        "Colin Hanks",
+        "Martin Freeman",
+        "Bob Odenkirk"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/487/1219631.jpg",
+      "trivia": [
+        {
+          "text": "The Coens, whose other films also heavily influenced the series, were originally uninvolved but joined as executive producers after being impressed by Hawley\u0027s script for the first season.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Five seasons of the show have been released between 2014 and 2024, each with a different setting, cast and characters; the time periods also largely vary, ranging from 1950 in season four to 2019 in season five, although they all take place in the American Midwest, primarily Minnesota.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The storylines differ with each season, but typically follow large casts of characters made up of organized criminals, law enforcement and regular civilians, who stumble into a seemingly minor conflict that quickly spirals into chaos and bloodshed.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q15931555",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/32/fargo",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Fargo (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 63715
     },
     {
       "id": "father-brown",
@@ -11210,8 +11508,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "English",
-        "Danish"
+        "Danish",
+        "English"
       ],
       "notability": 59060
     },
@@ -14182,8 +14480,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish",
-        "Cantonese"
+        "Cantonese",
+        "Spanish"
       ],
       "notability": 42097
     },
@@ -16208,9 +16506,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "French",
         "English",
-        "Japanese"
+        "Japanese",
+        "French"
       ],
       "notability": 142664
     },
@@ -17676,6 +17974,68 @@
       "notability": 65071
     },
     {
+      "id": "jumanji-open-world",
+      "title": "Jumanji: Open World",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "runtimeMinutes": 121,
+      "contentRating": "NR",
+      "synopsis": "Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg. It is the fifth and final installment in the Jumanji film series and the sequel to Jumanji: The Next Level (2019).",
+      "people": [
+        "Jake Kasdan",
+        "Jack Black",
+        "Kevin Hart",
+        "Karen Gillan",
+        "Nick Jonas",
+        "Awkwafina",
+        "Jeff Pinkner"
+      ],
+      "trivia": [
+        {
+          "text": "The film premiered in Paris on December 12, 2026, and was theatrically released in the United States on December 25.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Jake Kasdan.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136766457#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Jake Kasdan and Jeff Pinkner.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136766457#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Music by Henry Jackman.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136766457#P86",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 121 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136766457#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q136766457",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 24983
+    },
+    {
       "id": "juno-film",
       "title": "Juno",
       "kind": "Movie",
@@ -18937,7 +19297,10 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish"
+        "Spanish",
+        "English",
+        "Italian",
+        "Greek"
       ],
       "notability": 154574
     },
@@ -19510,8 +19873,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "German",
-        "Italian"
+        "Italian",
+        "German"
       ],
       "notability": 48970
     },
@@ -20065,10 +20428,10 @@
         "Lost in Translation"
       ],
       "originalLanguages": [
-        "French",
-        "German",
         "English",
-        "Japanese"
+        "Japanese",
+        "French",
+        "German"
       ],
       "notability": 139412
     },
@@ -20084,7 +20447,7 @@
         "Comedy"
       ],
       "runtimeMinutes": 124,
-      "contentRating": "NR",
+      "contentRating": "PG-13",
       "synopsis": "Love \u0026 Basketball is a 2000 American romantic sports drama film written and directed by Gina Prince-Bythewood in her feature film directorial debut. It was produced by Spike Lee and Sam Kit and stars Sanaa Lathan, Omar Epps, and Alfre Woodard, with Regina Hall, Gabrielle Union and Debbi Morgan in supporting roles.",
       "people": [
         "Gina Prince-Bythewood",
@@ -20632,8 +20995,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "French",
-        "English"
+        "English",
+        "French"
       ],
       "notability": 22492
     },
@@ -21396,8 +21759,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "French",
-        "English"
+        "English",
+        "French"
       ],
       "notability": 186693
     },
@@ -23056,8 +23419,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish",
-        "English"
+        "English",
+        "Spanish"
       ],
       "notability": 151164
     },
@@ -23167,8 +23530,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish",
-        "English"
+        "English",
+        "Spanish"
       ],
       "notability": 47625
     },
@@ -24397,6 +24760,62 @@
       "notability": 81397
     },
     {
+      "id": "paper-tiger",
+      "title": "Paper Tiger",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "runtimeMinutes": 115,
+      "contentRating": "R",
+      "synopsis": "Paper Tiger is a 2026 crime drama film written and directed by James Gray. A co-production by Brazil, Italy, and the United States, it stars Adam Driver, Scarlett Johansson, and Miles Teller.",
+      "people": [
+        "James Gray",
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Miles Teller"
+      ],
+      "trivia": [
+        {
+          "text": "Directed by James Gray.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134708172#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by James Gray.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134708172#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 115 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134708172#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Filming location: Denville.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q134708172#P915",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paper_Tiger_(2026_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q134708172",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Paper Tiger (2026 film)"
+      ],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 39515
+    },
+    {
       "id": "paprika-2006-film",
       "title": "Paprika",
       "kind": "Movie",
@@ -25451,9 +25870,9 @@
       "aliases": [],
       "originalLanguages": [
         "Hindi",
-        "Urdu",
+        "Bhojpuri",
         "Rajasthani",
-        "Bhojpuri"
+        "Urdu"
       ],
       "notability": 119841
     },
@@ -27130,8 +27549,8 @@
       "aliases": [],
       "originalLanguages": [
         "Hindi",
-        "English",
-        "Punjabi"
+        "Punjabi",
+        "English"
       ],
       "notability": 115385
     },
@@ -27238,8 +27657,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "French",
-        "English"
+        "English",
+        "French"
       ],
       "notability": 104572
     },
@@ -30036,8 +30455,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Hindi",
-        "English"
+        "English",
+        "Hindi"
       ],
       "notability": 94367
     },
@@ -33412,10 +33831,10 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "German",
-        "Spanish",
         "English",
-        "Hebrew"
+        "German",
+        "Hebrew",
+        "Spanish"
       ],
       "notability": 78162
     },
@@ -33889,68 +34308,6 @@
       "notability": 75975
     },
     {
-      "id": "the-color-purple-1985-film",
-      "title": "The Color Purple",
-      "kind": "Movie",
-      "year": 1985,
-      "genres": [
-        "Drama"
-      ],
-      "runtimeMinutes": 154,
-      "contentRating": "NR",
-      "synopsis": "The Color Purple is a 1985 American epic period drama film, directed by Steven Spielberg and written by Menno Meyjes, based on the 1982 novel by Alice Walker. Spielberg\u0027s eighth film as a director, it marked a turning point in his career as it was a departure from the summer blockbusters for which he had become known.",
-      "people": [
-        "Steven Spielberg",
-        "Danny Glover",
-        "Whoopi Goldberg",
-        "Margaret Avery",
-        "Oprah Winfrey",
-        "Adolph Caesar",
-        "Menno Meyjes",
-        "Alice Walker"
-      ],
-      "trivia": [
-        {
-          "text": "It is the first film directed by Spielberg for which John Williams did not compose the score, which was done by Quincy Jones instead.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        },
-        {
-          "text": "Jones also produced the film alongside Spielberg, Kathleen Kennedy and Frank Marshall.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        },
-        {
-          "text": "The film stars Whoopi Goldberg in her breakthrough role, along with Danny Glover, Oprah Winfrey (in her film debut), Margaret Avery, and Adolph Caesar.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        },
-        {
-          "text": "Filmed in Anson and Union counties in North Carolina, The Color Purple tells the coming-of-age story of a young African-American girl named Celie Harris and the brutal experiences she endured including domestic violence, incest, child sexual abuse, poverty, racism, and sexism.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        },
-        {
-          "text": "Upon its release by Warner Bros. on December 18, 1985, The Color Purple was a box office success, grossing $98.4 million against a budget of $15 million.",
-          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
-          "sourceName": "Wikipedia",
-          "spoiler": false
-        }
-      ],
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
-      "wikidataUrl": "https://www.wikidata.org/wiki/Q223299",
-      "synopsisFromWikipedia": true,
-      "aliases": [],
-      "originalLanguages": [
-        "English"
-      ],
-      "notability": 48325
-    },
-    {
       "id": "the-color-purple-2023-film",
       "title": "The Color Purple",
       "kind": "Movie",
@@ -34012,6 +34369,68 @@
         "English"
       ],
       "notability": 77372
+    },
+    {
+      "id": "the-color-purple-1985-film",
+      "title": "The Color Purple",
+      "kind": "Movie",
+      "year": 1985,
+      "genres": [
+        "Drama"
+      ],
+      "runtimeMinutes": 154,
+      "contentRating": "NR",
+      "synopsis": "The Color Purple is a 1985 American epic period drama film, directed by Steven Spielberg and written by Menno Meyjes, based on the 1982 novel by Alice Walker. Spielberg\u0027s eighth film as a director, it marked a turning point in his career as it was a departure from the summer blockbusters for which he had become known.",
+      "people": [
+        "Steven Spielberg",
+        "Danny Glover",
+        "Whoopi Goldberg",
+        "Margaret Avery",
+        "Oprah Winfrey",
+        "Adolph Caesar",
+        "Menno Meyjes",
+        "Alice Walker"
+      ],
+      "trivia": [
+        {
+          "text": "It is the first film directed by Spielberg for which John Williams did not compose the score, which was done by Quincy Jones instead.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Jones also produced the film alongside Spielberg, Kathleen Kennedy and Frank Marshall.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "The film stars Whoopi Goldberg in her breakthrough role, along with Danny Glover, Oprah Winfrey (in her film debut), Margaret Avery, and Adolph Caesar.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Filmed in Anson and Union counties in North Carolina, The Color Purple tells the coming-of-age story of a young African-American girl named Celie Harris and the brutal experiences she endured including domestic violence, incest, child sexual abuse, poverty, racism, and sexism.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Upon its release by Warner Bros. on December 18, 1985, The Color Purple was a box office success, grossing $98.4 million against a budget of $15 million.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Color_Purple_(1985_film)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q223299",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 48325
     },
     {
       "id": "the-crown",
@@ -34634,8 +35053,8 @@
       "aliases": [],
       "originalLanguages": [
         "English",
-        "Japanese",
-        "Chinese"
+        "Chinese",
+        "Japanese"
       ],
       "notability": 41824
     },
@@ -34988,8 +35407,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Italian",
-        "English"
+        "English",
+        "Italian"
       ],
       "notability": 174427
     },
@@ -35422,8 +35841,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Japanese",
-        "Korean"
+        "Korean",
+        "Japanese"
       ],
       "notability": 53623
     },
@@ -37400,8 +37819,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "English",
         "Arabic",
+        "English",
         "Egyptian"
       ],
       "notability": 69595
@@ -39646,8 +40065,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "French",
-        "English"
+        "English",
+        "French"
       ],
       "notability": 52247
     },
@@ -41006,8 +41425,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish",
-        "English"
+        "English",
+        "Spanish"
       ],
       "notability": 128079
     },
@@ -41112,8 +41531,8 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "Spanish",
-        "English"
+        "English",
+        "Spanish"
       ],
       "notability": 105891
     },
@@ -41587,6 +42006,57 @@
       "notability": 147817
     },
     {
+      "id": "unaccustomed-earth",
+      "title": "Unaccustomed Earth",
+      "kind": "Series",
+      "year": 2026,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "seasonCount": 1,
+      "synopsis": "Unaccustomed Earth is an American drama television series developed by Madhuri Shekar. Based on the 2008 short story collection by Jhumpa Lahiri, it released on Netflix on December 17, 2026.",
+      "people": [
+        "Freida Pinto",
+        "Siddharth",
+        "Indraneil Sengupta",
+        "Parveen Kaur",
+        "Sarayu Blue"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646032.jpg",
+      "trivia": [
+        {
+          "text": "Based on Unaccustomed Earth.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q142466136#P144",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Wikidata lists 1 seasons.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q142466136#P2437",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Filming location: Rye.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q142466136#P915",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q142466136",
+      "tvmazeUrl": "https://www.tvmaze.com/shows/84274/unaccustomed-earth",
+      "synopsisFromWikipedia": true,
+      "aliases": [
+        "Unaccustomed Earth (TV series)"
+      ],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 11689
+    },
+    {
       "id": "up-2009-film",
       "title": "Up",
       "kind": "Movie",
@@ -41985,6 +42455,69 @@
         "Korean"
       ],
       "notability": 87492
+    },
+    {
+      "id": "violent-night-2",
+      "title": "Violent Night 2",
+      "kind": "Movie",
+      "year": 2026,
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "runtimeMinutes": 110,
+      "contentRating": "R",
+      "synopsis": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller. It is a sequel to Violent Night (2022).",
+      "people": [
+        "Tommy Wirkola",
+        "Daniela Melchior",
+        "Kristen Bell",
+        "Jared Harris",
+        "Joe Pantoliano",
+        "Maxwell Jacob Friedman",
+        "Patrick Casey",
+        "Josh Miller"
+      ],
+      "trivia": [
+        {
+          "text": "Violent Night 2 premiered at AMC The Grove 14 in Los Angeles, California, on November 30, 2026, and was theatrically released in the United States by Universal Pictures on December 4, 2026.",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Violent_Night_2",
+          "sourceName": "Wikipedia",
+          "spoiler": false
+        },
+        {
+          "text": "Directed by Tommy Wirkola.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136108814#P57",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Written by Patrick Casey and Josh Miller.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136108814#P58",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "Music by Dominic Lewis.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136108814#P86",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        },
+        {
+          "text": "The listed running time is 110 minutes.",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q136108814#P2047",
+          "sourceName": "Wikidata",
+          "spoiler": false
+        }
+      ],
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Violent_Night_2",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q136108814",
+      "synopsisFromWikipedia": true,
+      "aliases": [],
+      "originalLanguages": [
+        "English"
+      ],
+      "notability": 24430
     },
     {
       "id": "waiting-to-exhale",
@@ -43443,9 +43976,9 @@
       "synopsisFromWikipedia": true,
       "aliases": [],
       "originalLanguages": [
-        "English",
         "Chinese",
-        "Taiwanese Hokkien"
+        "Taiwanese Hokkien",
+        "English"
       ],
       "notability": 19686
     },
