@@ -4,6 +4,13 @@
 
 <article class="about-page">
     <h1>Credits</h1>
+    @if (Catalog.Freshness is { } freshness)
+    {
+        <section class="freshness" aria-label="Catalog freshness">
+            <h2>Catalog freshness</h2>
+            <p>@freshness.Summary</p>
+        </section>
+    }
     <p>@Persona.Name is the night clerk: warm like the person who used to know your usual rental, a little professorial when the history matters, and playful when a line is famous enough to quote. The name nods at a Rick and Morty character, and the portrait is the picture supplied for this counter. The voice is a template.</p>
     <p>The conversation sits behind <code>IChatBrain</code>. The rules brain picks the titles and the facts. If a Gemini key was provided when the site was built, Gemini may rewrite that answer in his voice only: it cannot add titles, trivia, or links. The key is not in the repository. If that rewrite is missing or rejected, the rules answer is what you see.</p>
 
@@ -29,3 +36,7 @@
         </ul>
     </section>
 </article>
+
+@code {
+    [Inject] private CatalogState Catalog { get; set; } = default!;
+}

@@ -23,6 +23,15 @@
             <button type="button" class="btn" @onclick="() => MoreLike.InvokeAsync(Entry)">More like this</button>
         }
         <button type="button" class="btn ghost" aria-pressed="@(_saved ? "true" : "false")" @onclick="ToggleWatch">@(_saved ? "On watchlist" : "Add to watchlist")</button>
+        @if (ShowSimilar && Similar.Count > 0)
+        {
+            <div class="similar-chips" aria-label="Similar titles">
+                @foreach (var similar in Similar)
+                {
+                    <a class="chip" href="@TitleText.Href(similar)">@similar.Title</a>
+                }
+            </div>
+        }
     </div>
 </article>
 
@@ -30,7 +39,14 @@
     [Parameter, EditorRequired] public TitleEntry Entry { get; set; } = default!;
     [Parameter] public bool ShowSynopsis { get; set; } = true;
     [Parameter] public EventCallback<TitleEntry> MoreLike { get; set; }
+    [Parameter] public bool ShowSimilar { get; set; }
     [Inject] private WatchlistStore Watch { get; set; } = default!;
+    [Inject] private ITitleCatalog Catalog { get; set; } = default!;
+    [Inject] private ViewerPreferences Preferences { get; set; } = default!;
+
+    private IReadOnlyList<TitleEntry> Similar => ShowSimilar
+        ? SimilarTitles.For(Entry, Catalog.All, Preferences.IncludeAdult, 3)
+        : [];
 
     private bool _saved;
 

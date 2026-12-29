@@ -284,6 +284,31 @@
     color: var(--ink-soft);
 }
 
+.freshness {
+    margin: 0.8rem 0 0.2rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.9rem;
+    background: var(--bg-raised);
+}
+
+.freshness h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.15rem;
+}
+
+.freshness p {
+    margin: 0;
+    color: var(--ink-soft);
+}
+
+.similar-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.55rem;
+}
+
 .about-page section {
     margin-top: 1.2rem;
 }

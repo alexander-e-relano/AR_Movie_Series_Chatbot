@@ -24,6 +24,10 @@ else
                     }
                 </p>
                 <p class="genres">@string.Join(" · ", _entry.Genres)</p>
+                @if (Moods.Count > 0)
+                {
+                    <p class="source-note">Mood: @string.Join(" · ", Moods)</p>
+                }
                 @if (_entry.OriginalLanguages.Length > 0)
                 {
                     <p class="source-note">
@@ -40,6 +44,7 @@ else
                 }
                 <p>@_entry.Synopsis</p>
                 <button type="button" class="btn ghost" aria-pressed="@(_saved ? "true" : "false")" @onclick="ToggleWatch">@(_saved ? "On watchlist" : "Add to watchlist")</button>
+                <p><a class="btn" href="@AskHref">Ask Mr. Poopybutthole about this</a></p>
                 @if (_entry.SynopsisFromWikipedia && !string.IsNullOrWhiteSpace(_entry.WikipediaUrl))
                 {
                     <p class="source-note">Synopsis shortened from the <a href="@_entry.WikipediaUrl" target="_blank" rel="noopener noreferrer">Wikipedia introduction</a>.</p>
@@ -78,11 +83,11 @@ else
             }
         </section>
         <section>
-            <h2>More like this</h2>
-            <div class="catalog-grid">
+            <h2>Similar titles</h2>
+            <div class="similar-chips" aria-label="Similar titles">
                 @foreach (var neighbor in Neighbors)
                 {
-                    <TitleCard Entry="neighbor" ShowSynopsis="false" />
+                    <a class="chip" href="@TitleText.Href(neighbor)">@neighbor.Title</a>
                 }
             </div>
         </section>
@@ -92,7 +97,6 @@ else
 @code {
     [Parameter] public string Id { get; set; } = "";
     [Inject] private ITitleCatalog Catalog { get; set; } = default!;
-    [Inject] private IRecommendationEngine Engine { get; set; } = default!;
     [Inject] private ViewerPreferences Preferences { get; set; } = default!;
     [Inject] private WatchlistStore Watch { get; set; } = default!;
 
@@ -107,9 +111,15 @@ else
     private IReadOnlyList<MemeLine> IconicLines =>
         _entry is null ? [] : MemeBank.LinesFor(_entry.Title, _entry.Aliases);
 
+    private IReadOnlyList<string> Moods => _entry is null ? [] : SimilarTitles.MoodsFor(_entry);
+
     private IReadOnlyList<TitleEntry> Neighbors => _entry is null
         ? []
-        : Engine.MoreLike(_entry, new RecommendationQuery { IncludeAdult = Preferences.IncludeAdult }, 4);
+        : SimilarTitles.For(_entry, Catalog.All, Preferences.IncludeAdult, 3);
+
+    private string AskHref => _entry is null
+        ? "./"
+        : $"./?ask={Uri.EscapeDataString("tell me about " + _entry.Title)}";
 
     protected override void OnInitialized()
     {

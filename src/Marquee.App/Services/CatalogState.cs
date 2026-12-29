@@ -11,7 +11,13 @@ public sealed class CatalogState : ITitleCatalog
 
     public string? Error { get; private set; }
 
+    public DateTimeOffset? GeneratedAt { get; private set; }
+
     public IReadOnlyList<TitleEntry> All => _inner.All;
+
+    public CatalogFreshness? Freshness => GeneratedAt is null
+        ? null
+        : CatalogFreshness.From(new CatalogDocument { GeneratedAt = GeneratedAt.Value, Entries = All.ToArray() });
 
     public async Task LoadAsync(HttpClient http)
     {
@@ -19,6 +25,7 @@ public sealed class CatalogState : ITitleCatalog
         {
             var document = await http.GetFromJsonAsync("data/catalog.json", CatalogJsonContext.Default.CatalogDocument);
             _inner = new InMemoryTitleCatalog(document?.Entries ?? []);
+            GeneratedAt = document?.GeneratedAt;
             IsLoaded = true;
         }
         catch (Exception ex)
