@@ -50,8 +50,7 @@ public sealed class SwitchingChatBrain(RulesChatBrain rules, HttpClient http) : 
         }
 
         var synopsis = reply.Titles[0].Synopsis.Trim();
-        var slice = synopsis.Length <= 48 ? synopsis : synopsis[..48];
-        return prose.Contains(slice, StringComparison.Ordinal);
+        return synopsis.Length == 0 || prose.Contains(synopsis, StringComparison.Ordinal);
     }
 
     private static string Prompt(ChatReply reply)
