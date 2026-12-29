@@ -25,9 +25,19 @@ public static class CatalogMerge
                 ? entry.OriginalLanguages
                 : current.OriginalLanguages ?? [];
             var languageChanged = !(current.OriginalLanguages ?? []).SequenceEqual(languages, StringComparer.Ordinal);
-            if (!string.Equals(rating, current.ContentRating, StringComparison.Ordinal) || languageChanged)
+            var refreshed = entry with
             {
-                kept[index] = current with { ContentRating = rating, OriginalLanguages = languages };
+                Id = current.Id,
+                ContentRating = rating,
+                OriginalLanguages = languages
+            };
+            if (!string.Equals(rating, current.ContentRating, StringComparison.Ordinal)
+                || languageChanged
+                || !string.Equals(current.Synopsis, refreshed.Synopsis, StringComparison.Ordinal)
+                || current.Trivia.Length != refreshed.Trivia.Length
+                || !current.Trivia.Select(fact => fact.Text).SequenceEqual(refreshed.Trivia.Select(fact => fact.Text), StringComparer.Ordinal))
+            {
+                kept[index] = refreshed;
             }
         }
 

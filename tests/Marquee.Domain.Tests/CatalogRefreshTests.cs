@@ -13,7 +13,7 @@ public class CatalogRefreshTests
         var rated = Fixture.Title("Known Rating", year: 2001, rating: "R", id: "known-rating");
         var unrated = Fixture.Title("Was Unrated", year: 2010, rating: "NR", id: "was-unrated");
         var existing = Document(kept, rated, unrated);
-        var rebuiltKnown = rated with { ContentRating = "NR", Synopsis = "A different synopsis that must not replace the shelf." };
+        var rebuiltKnown = rated with { ContentRating = "NR", Synopsis = "A rebuilt synopsis from the latest Wikipedia lead, still sourced." };
         var learned = unrated with { ContentRating = "PG-13" };
         var added = Fixture.Title("Brand New", year: 2025, rating: "NC-17", id: "brand-new", genres: ["Thriller"]);
 
@@ -22,7 +22,7 @@ public class CatalogRefreshTests
         Assert.Equal(4, merged.Entries.Length);
         Assert.Contains(merged.Entries, entry => entry.Id == "kept-classic");
         Assert.Equal("R", merged.Entries.Single(entry => entry.Id == "known-rating").ContentRating);
-        Assert.Equal(rated.Synopsis, merged.Entries.Single(entry => entry.Id == "known-rating").Synopsis);
+        Assert.Equal(rebuiltKnown.Synopsis, merged.Entries.Single(entry => entry.Id == "known-rating").Synopsis);
         Assert.Equal("PG-13", merged.Entries.Single(entry => entry.Id == "was-unrated").ContentRating);
         Assert.Contains(merged.Entries, entry => entry.Id == "brand-new");
     }

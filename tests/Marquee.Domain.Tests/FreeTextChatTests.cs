@@ -49,6 +49,26 @@ public class FreeTextChatTests
         Assert.Contains(reply.Titles, entry => entry.Title == title);
     }
 
+    [Theory]
+    [InlineData("what is Dexter about", "Dexter", "Michael C. Hall")]
+    [InlineData("what is Parasite about", "Parasite", "Parasite")]
+    public void AboutQuestionsLeadWithTheSynopsis(string message, string title, string mustInclude)
+    {
+        var reply = Brain.Value.Reply(new ChatRequest { Message = message, IncludeAdult = false });
+        var entry = reply.Titles.Single(item => item.Title == title);
+
+        Assert.True(reply.KnowsAnswer, reply.Text);
+        Assert.StartsWith(entry.Synopsis, reply.Text);
+        Assert.Contains(mustInclude, reply.Text);
+        Assert.DoesNotContain("(Michael C.", reply.Text.Replace("Michael C. Hall", "", StringComparison.Ordinal));
+        Assert.Contains("https://en.wikipedia.org/", reply.Text);
+        if (reply.Facts.Length > 0)
+        {
+            Assert.True(reply.Text.IndexOf(entry.Synopsis, StringComparison.Ordinal) < reply.Text.Length);
+            Assert.DoesNotContain(reply.Facts[0].Text, reply.Text);
+        }
+    }
+
     [Fact]
     public void NamingAnAdultTitleIsAnExplicitRequest()
     {

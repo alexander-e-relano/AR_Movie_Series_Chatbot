@@ -72,7 +72,8 @@ public static class ReplyTemplates
             $"Let me pull the case.",
             $"I've seen this one go out the door a lot.",
             $"Here's the card on the box.");
-        return $"{opener} {title.Title} ({title.Year}).{rating} {synopsis}".Trim();
+        var source = string.IsNullOrWhiteSpace(title.WikipediaUrl) ? "" : $" Source: {title.WikipediaUrl}";
+        return $"{synopsis} {opener} {title.Title} ({title.Year}).{rating}{source}".Trim();
     }
 
     public static string TriviaIntro(string seed, string title) => Pick(

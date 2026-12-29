@@ -15,6 +15,7 @@ public static partial class SpoilerGuard
         }
 
         var protectedText = Abbreviation().Replace(text, match => match.Value.Replace(".", "\u0001"));
+        protectedText = Initial().Replace(protectedText, match => match.Value.Replace(".", "\u0001"));
         protectedText = Whitespace().Replace(protectedText, " ").Trim();
         return SentenceBoundary()
             .Split(protectedText)
@@ -50,8 +51,11 @@ public static partial class SpoilerGuard
         RegexOptions.IgnoreCase)]
     private static partial Regex Cue();
 
-    [GeneratedRegex(@"\b(?:Mr|Mrs|Ms|Dr|Jr|Sr|St|vs|etc|U\.S|U\.K|e\.g|i\.e)\.")]
+    [GeneratedRegex(@"\b(?:Mr|Mrs|Ms|Dr|Jr|Sr|St|vs|etc|U\.S|U\.K|e\.g|i\.e)\.", RegexOptions.IgnoreCase)]
     private static partial Regex Abbreviation();
+
+    [GeneratedRegex(@"(?<![A-Za-z])[A-Z]\.")]
+    private static partial Regex Initial();
 
     [GeneratedRegex(@"(?<=[.!?])\s+(?=[""“A-Z])")]
     private static partial Regex SentenceBoundary();

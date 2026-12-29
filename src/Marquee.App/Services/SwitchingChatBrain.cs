@@ -29,7 +29,7 @@ public sealed class SwitchingChatBrain(RulesChatBrain rules, HttpClient http) : 
             }
 
             var prose = GeminiGate.ReadCandidate(body);
-            if (!GeminiGate.IsGrounded(prose, grounded))
+            if (!GeminiGate.IsGrounded(prose, grounded) || !KeepsSynopsis(grounded, prose))
             {
                 return grounded;
             }
@@ -40,6 +40,18 @@ public sealed class SwitchingChatBrain(RulesChatBrain rules, HttpClient http) : 
         {
             return grounded;
         }
+    }
+
+    private static bool KeepsSynopsis(ChatReply reply, string? prose)
+    {
+        if (reply.Intent != IntentKind.AboutTitle || reply.Titles.Length == 0 || string.IsNullOrWhiteSpace(prose))
+        {
+            return reply.Intent != IntentKind.AboutTitle;
+        }
+
+        var synopsis = reply.Titles[0].Synopsis.Trim();
+        var slice = synopsis.Length <= 48 ? synopsis : synopsis[..48];
+        return prose.Contains(slice, StringComparison.Ordinal);
     }
 
     private static string Prompt(ChatReply reply)
@@ -54,7 +66,9 @@ public sealed class SwitchingChatBrain(RulesChatBrain rules, HttpClient http) : 
 
     private static string Instructions(ChatReply reply, string titles, string facts) =>
         "You are Mr. Poopybutthole, the night clerk. Rewrite the draft in his voice: warm, a little professorial, playful, he/him. " +
-        "Write two or three sentences only. Name the given titles, and do not paste their synopses or turn them into a list. " +
+        (reply.Intent == IntentKind.AboutTitle
+            ? "This is a synopsis question. Lead with the title's synopsis, copied from the draft, before any other sentence. Do not replace the synopsis with trivia. "
+            : "Write two or three sentences only. Name the given titles, and do not paste their synopses or turn them into a list. ") +
         "Use only the titles, ratings, synopses, and sourced facts given here. Do not add titles, trivia, quotes, spoilers, or links. " +
         "Do not mention adult-rated titles that are not in the list. Stay on movies and television. " +
         "If the draft already says he does not know, keep that refusal.\n\n" +

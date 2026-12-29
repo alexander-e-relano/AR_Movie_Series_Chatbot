@@ -6,6 +6,20 @@ namespace Marquee.Domain.Tests;
 
 public class SpoilerGuardTests
 {
+    [Theory]
+    [InlineData("Dexter Morgan (Michael C. Hall) is the lead. The series premiered in 2006.", "Michael C. Hall")]
+    [InlineData("The books are by J. K. Rowling. They were published in Britain.", "J. K. Rowling")]
+    [InlineData("George R. R. Martin wrote the novels. The show followed later.", "George R. R. Martin")]
+    [InlineData("Dr. Who is a nickname in the credits. The episode aired later.", "Dr. Who")]
+    [InlineData("The story is set in St. Louis. Filming happened nearby.", "St. Louis")]
+    [InlineData("Sammy Davis Jr. appears in the cast list. The film opened in June.", "Sammy Davis Jr.")]
+    public void InitialsAndAbbreviationsAreNotSentenceBreaks(string text, string kept)
+    {
+        var sentences = SpoilerGuard.Sentences(text);
+        Assert.Contains(sentences, sentence => sentence.Contains(kept, StringComparison.Ordinal));
+        Assert.DoesNotContain(sentences, sentence => sentence.EndsWith(" C.", StringComparison.Ordinal) || sentence.EndsWith(" J.", StringComparison.Ordinal) || sentence.EndsWith(" R.", StringComparison.Ordinal));
+    }
+
     [Fact]
     public void SplitsSafeSentencesAndHidesSpoilerCues()
     {
