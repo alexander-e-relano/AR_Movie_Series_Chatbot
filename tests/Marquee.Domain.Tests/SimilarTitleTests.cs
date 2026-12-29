@@ -60,4 +60,16 @@ public class SimilarTitleTests
         Assert.Contains("29 December 2026", freshness.Summary);
         Assert.Contains("2 titles", freshness.Summary);
     }
+
+    [Fact]
+    public void MoodsForATitleStayTiedToItsPrimaryGenres()
+    {
+        var parasite = Fixture.Title("Parasite", year: 2019, genres: ["Comedy", "Drama", "Thriller"], rating: "R", id: "parasite-2019-film");
+        var moods = SimilarTitles.MoodsFor(parasite);
+
+        Assert.NotEmpty(moods);
+        Assert.True(moods.Count <= 4);
+        Assert.Contains("Funny", moods);
+        Assert.DoesNotContain("Epic", moods);
+    }
 }

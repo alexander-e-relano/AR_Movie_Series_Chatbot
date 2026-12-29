@@ -60,6 +60,15 @@ else
                 }
             </div>
         </div>
+        <section>
+            <h2>Similar titles</h2>
+            <div class="similar-chips" aria-label="Similar titles">
+                @foreach (var neighbor in Neighbors)
+                {
+                    <a class="chip" href="@TitleText.Href(neighbor)">@neighbor.Title</a>
+                }
+            </div>
+        </section>
         @if (IconicLines.Count > 0)
         {
             <section>
@@ -81,15 +90,6 @@ else
             {
                 <button type="button" class="btn" @onclick="Reveal">Reveal @HiddenSpoilers spoiler note@(HiddenSpoilers == 1 ? "" : "s")</button>
             }
-        </section>
-        <section>
-            <h2>Similar titles</h2>
-            <div class="similar-chips" aria-label="Similar titles">
-                @foreach (var neighbor in Neighbors)
-                {
-                    <a class="chip" href="@TitleText.Href(neighbor)">@neighbor.Title</a>
-                }
-            </div>
         </section>
     </article>
 }

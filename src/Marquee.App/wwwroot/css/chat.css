@@ -208,6 +208,9 @@
         z-index: 7;
         flex-wrap: nowrap;
         overflow-x: auto;
+        max-width: 100%;
+        width: 100%;
+        box-sizing: border-box;
         padding: 0.35rem 0.7rem;
         background: var(--bg);
     }

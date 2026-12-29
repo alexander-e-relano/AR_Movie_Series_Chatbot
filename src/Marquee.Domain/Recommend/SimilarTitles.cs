@@ -25,8 +25,10 @@ public static class SimilarTitles
 
     public static IReadOnlyList<string> MoodsFor(TitleEntry entry) =>
         MoodMap.All
-            .Where(mood => entry.Genres.Any(genre => mood.Genres.Contains(genre, StringComparer.OrdinalIgnoreCase)))
+            .Where(mood => mood.Genres.Length > 0
+                && entry.Genres.Contains(mood.Genres[0], StringComparer.OrdinalIgnoreCase))
             .Select(mood => mood.Label)
+            .Take(4)
             .ToArray();
 
     public static double Score(TitleEntry left, TitleEntry right)
